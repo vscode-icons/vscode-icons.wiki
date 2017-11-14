@@ -8,6 +8,7 @@ There are several different `presets`:
 - `vsicons.presets.jsonOfficial` (false by default)
 - `vsicons.presets.hideFolders` (false by default)
 - `vsicons.presets.foldersAllDefaultIcon` (false by default)
+- `vsicons.presets.hideExplorerArrows` (false by default)
 
 These `presets` can be changed manually by using a `settings.json` file inside your project's `.vscode` folder or by changing `vscode user settings`. Take into account that the place where you set these presets, or for that matter, any configuration, will be very important. `User settings` are global so all your projects will be affected by them while `workspace's settings` are specific to the project and you will be able to switch presets by project. This can be interesting for the `angular` preset, for example.
 
@@ -19,6 +20,7 @@ These `presets` can also be automatically set by leveraging a new set of command
 - `Toggle Official JSON Preset (User Level)`: This command will enable/disable the `Official JSON icon`.
 - `Toggle Folder Icons Visibility (User Level)`: This command will enable/disable the `Visibility of the folder icons`.
 - `Toggle Specific Folder Icons (User Level)`: This command will enable/disable the `Specific folder icons`.
+- `Toggle Explorer Folder Arrows Visibility (User Level)`: This command will enable/disable the `Visibility of the folder arrows in the Explorer`.
 
 Note that some of the `preset commands` will modify your `settings` at a different level. If you choose to modify them manually then you can also choose what `setting` are you going to use.
 
