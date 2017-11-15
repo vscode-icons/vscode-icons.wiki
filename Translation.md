@@ -2,7 +2,25 @@
 
 We're looking for people willing to help us translate the extension's messages into [all the languages that `vscode` supports](https://code.visualstudio.com/docs/customization/locales).
 
-We're currently supporting `English` :us:, `French` :fr:, `German` :de:, `Italian` :it:, `Japanese` :jp:, `Russian` :ru:, `Simplified Chinese` :cn: and `Spanish` :es:.
+We're currently supporting:
+
+- :us: `English`
+- :fr: `French`
+- :de: `German`
+- :it: `Italian`
+- :jp: `Japanese`
+- :ru: `Russian`
+- :cn: `Simplified Chinese`
+- :es: `Spanish`
+
+----
+
+Missing Languages:
+
+- :kr: Korean
+- :taiwan: Traditional Chinese
+
+----
 
 If you're willing to help with the translations of the missing languages take a look at [#526](https://github.com/vscode-icons/vscode-icons/issues/526) and get your hands dirty.
 
