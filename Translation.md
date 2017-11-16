@@ -22,7 +22,9 @@ Missing Languages:
 
 ----
 
-If you're willing to help with the translations of the missing languages take a look at [#526](https://github.com/vscode-icons/vscode-icons/issues/526) and get your hands dirty.
+If you're willing to help with the translations of the missing languages, visit our [project](https://crowdin.com/project/vscode-icons-i18n) at [Crowdin](https://crowdin.com).
+
+If you don't have an account there yet, don't worry, [sign up](https://crowdin.com/join) using your `GitHub` account, and you are ready to roll.
 
 We'll really appreciate it! :stuck_out_tongue_winking_eye:
 
