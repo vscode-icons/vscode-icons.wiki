@@ -91,6 +91,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>cabal</sub> | <sub>`cabal`</sub> | ![cabal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cabal.svg) | | |
 | <sub>cake</sub> | <sub>cake</sub> | ![cake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cake.svg) | | |
 | <sub>cakephp</sub> | <sub></sub> | ![cakephp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cakephp.svg) | | |
+| <sub>cargo</sub> | <sub>**cargo.toml**, **cargo.lock**</sub> | ![cargo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cargo.svg) | | |
 | <sub>cert</sub> | <sub>csr, crt, cer, der, pfx, p12, p7b, p7r, src, crl, sst, stl</sub> | ![cert_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cert.svg) | | |
 | <sub>cf</sub> | <sub>lucee, `cfml`, `lang-cfml`</sub> | ![cf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cf.svg) | | |
 | <sub>cf2</sub> | <sub>lucee, `cfml`, `lang-cfml`</sub> | ![cf2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cf2.svg) | | |
