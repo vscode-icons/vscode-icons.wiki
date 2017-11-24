@@ -129,6 +129,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>csslint</sub> | <sub>**.csslintrc**</sub> | ![csslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csslint.svg) | | |
 | <sub>cssmap</sub> | <sub>css.map</sub> | ![cssmap_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cssmap.svg) | | |
 | <sub>cucumber</sub> | <sub>`feature`</sub> | ![cucumber_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cucumber.svg) | | |
+| <sub>cypress</sub> | <sub>**cypress.json**, **cypress.env.json**</sub> | ![cypress_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cypress.svg) | | |
 | <sub>cvs</sub> | <sub>**.cvsignore**</sub> | ![cvs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cvs.svg) | | |
 | <sub>dal</sub> | <sub>`dal`</sub> | ![dal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dal.svg) | | |
 | <sub>darcs</sub> | <sub>**.boringignore**</sub> | ![darcs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_darcs.svg) | | |
