@@ -78,6 +78,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>babel2</sub> | <sub>**.babelrc**, **babelrc.js**</sub> | ![babel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel2.svg) | ![babel2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel2.svg) |
 | <sub>bat</sub> | <sub>`bat`</sub> | ![bat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bat.svg) | | |
 | <sub>bazaar</sub> | <sub>**.bzrignore**</sub> | ![bazaar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazaar.svg) | | |
+| <sub>bazel</sub> | <sub>`bazel`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
 | <sub>binary</sub> | <sub>a, app, bin, cmo, cmx, cma, cmxa, cmi, dll, exe, hl, ilk, lib, n, ndll, o, obj, pyc, pyd, pyo, pdb, scpt, scptd, so</sub> | ![binary_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_binary.svg) | | |
 | <sub>bithound</sub> | <sub>**.bithoundrc**</sub> | ![bithound_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bithound.svg) | | |
 | <sub>blade</sub> | <sub>`blade`, `laravel-blade`</sub> | ![blade_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_blade.svg) | | |
@@ -247,6 +248,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>key</sub> | <sub>key, pem</sub> | ![key_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_key.svg) | | |
 | <sub>kite</sub> | <sub>**.kiteignore**</sub> | ![kite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kite.svg) | ![kite_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_kite.svg) |
 | <sub>kitchenci</sub> | <sub>**.kitchen.yml**</sub> | ![kitchenci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kitchenci.svg) | | |
+| <sub>kivy</sub> | <sub>`kivy`</sub> | ![kivy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kivy.svg) | | |
 | <sub>kos</sub> | <sub>`kos`</sub> | ![kos_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kos.svg) | | |
 | <sub>kotlin</sub> | <sub>`kotlin`</sub> | ![kotlin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kotlin.svg) | | |
 | <sub>layout</sub> | <sub>master, layout.html, layout.htm</sub> | ![layout_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_layout.svg) | | |
