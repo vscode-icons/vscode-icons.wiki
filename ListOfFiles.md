@@ -319,6 +319,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>php2</sub> | <sub>php1, php2, php3, php4, php5, php6, phps, phpsa, phpt, phtml, phar, `php`</sub> | ![php2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_php2.svg) | | |
 | <sub>php3</sub> | <sub>php1, php2, php3, php4, php5, php6, phps, phpsa, phpt, phtml, phar, `php`</sub> | ![php3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_php3.svg) | | |
 | <sub>phpunit</sub> | <sub>**phpunit**, **phpunit.xml**, **phpunit.xml.dist**</sub> | ![phpunit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpunit.svg) | | |
+| <sub>pip</sub> | <sub>**pipfile**, **pipfile.lock**</sub> | ![pip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pip.svg) | | |
 | <sub>plantuml</sub> | <sub>pu, plantuml, iuml, puml</sub> | ![plantuml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plantuml.svg) | | |
 | <sub>plsql</sub> | <sub>`plsql`, `oracle`</sub> | ![plsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql.svg) | | |
 | <sub>plsql_package</sub> | <sub>pck</sub> | ![plsql_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package.svg) | | |
