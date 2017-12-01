@@ -5,7 +5,7 @@ In order to help you preview how the icon you are contributing will look in the 
 The syntax follows the pattern:
 
 ```sh
-npm run example -- [flag] [space separated file names | space separated folder names]
+npm run example -- <flag> [space separated icon names]
 ```
 
 Supported flags are `--all`, `--folders`, `--files`.
