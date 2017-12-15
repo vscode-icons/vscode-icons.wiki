@@ -7,7 +7,7 @@ Make sure that you have [Docker](https://www.docker.com/) installed.
 If you want to **build** the project you can do this:
 
 ```sh
-# First, build the image if not already build.
+# First, build the image if not already built.
 # This should be a one time command.
 docker build -t dev docker/development
 
