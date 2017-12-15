@@ -23,7 +23,7 @@ See [here the supported file extensions for an icon](https://github.com/vscode-i
 
 With **7.11.0**, we shipped a new feature allowing you to provide your own specific `custom icons folder` path. This can be useful if you have a network share with your team or you want to deliver your own icons along your own repository.
 
-If you want to take advantadge of this feature, just go to your settings and set `vsicons.customIconFolderPath` with the path to the folder containing the `vscode-custom-icons` folder.
+If you want to take advantage of this feature, just go to your settings and set `vsicons.customIconFolderPath` with the path to the folder containing the `vscode-custom-icons` folder.
 
 **Note that the name of the folder containing the icons must be `vscode-custom-icons`**.
 
