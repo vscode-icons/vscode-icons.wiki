@@ -23,7 +23,7 @@ docker volume rm $(docker volume ls -qf dangling=true)
 If you want to use `Docker` in order to **develop** you can do this:
 
 ```sh
-# First, build the image if not already build.
+# First, build the image if not already built.
 # This should be a one time command.
 docker build -t dev docker/development
 
