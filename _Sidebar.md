@@ -17,3 +17,6 @@
 * [Translations](Translation)
 * [Building the extension](Build)
   * [Docker](Docker)
+* [How To](HowTo)
+  * [Submit an Issue](Issue)
+  * [Submit a Pull Request](PullRequest)
