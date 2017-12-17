@@ -8,7 +8,7 @@
 
 In order to submit a useful issue, we would highly appreciate if you fill the provided template according to the following instructions:
 
-- Use `[Icon Request] Support for ::place the name here::` as the issue title if you want to submit an icon request.
+- Use `[Icon Request] Support for ::place the name here::` as title if you want to submit an icon request, otherwise use a meaningful title.
 
 - Keep the proposed markdown format, where it exists, for the filled in info (i.e. ``).
 
@@ -17,7 +17,7 @@ In order to submit a useful issue, we would highly appreciate if you fill the pr
 
 - If you are not requesting an icon, remove all the lines following the "_not duplicate_" statement.
 
-- If you are requestion an icon, make sure to fill in these **mandatory** info:
+- If you are requesting an icon, make sure to fill in these **mandatory** info:
   - `Type:` <- use one or more of the following: `extension`, `filename`, `languageId` (see `APPENDIX` section)
   - `Icon Name:` <- suggest an icon name, usually this is the tool or language name
   - `Sample original Icon:` <- provide a link to the icon, preferable a 32x32, svg, transparent icon if possible, by placing the url inside the parenthesis
