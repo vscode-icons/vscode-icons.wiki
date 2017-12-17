@@ -5,7 +5,7 @@
 
 Reference the issue, if it exists. Use:
 
-- 'Fixes', if the request fixes an issue <https://help.github.com/articles/closing-issues-using-keywords/>.
+- 'Fixes', if the request fixes an issue (<https://help.github.com/articles/closing-issues-using-keywords/>).
 - 'References', if the request is about an issue but that issue should not be closed.
 
 > **Changes proposed:**
