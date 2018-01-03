@@ -243,6 +243,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>jsp</sub> | <sub>jsp</sub> | ![jsp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsp.svg) | | |
 | <sub>julia</sub> | <sub>`julia`, `juliamarkdown`</sub> | ![julia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia.svg) | | |
 | <sub>julia2</sub> | <sub>`julia`, `juliamarkdown`</sub> | ![julia2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia2.svg) | | |
+| <sub>jupyter</sub> | <sub>ipynb</sub> | ![jupyter_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jupyter.svg) | | |
 | <sub>io</sub> | <sub>`io`</sub> | ![io_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_io.svg) | ![io_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_io.svg) |
 | <sub>iodine</sub> | <sub>`iodine`</sub> | ![iodine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_iodine.svg) | | |
 | <sub>karma</sub> | <sub>**karma.conf.js**, **karma.conf.coffee**, **karma.conf.ts**</sub> | ![karma_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_karma.svg) | | |
