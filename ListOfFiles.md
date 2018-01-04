@@ -292,6 +292,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>monotone</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
 | <sub>mson</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
 | <sub>mustache</sub> | <sub>mustache, mst</sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | ![mustache_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mustache.svg) |
+| <sub>nginx</sub> | <sub>**nginx.conf**</sub> | ![nginx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nginx.svg) | | |
 | <sub>nim</sub> | <sub>`nim`, `nimble`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
 | <sub>njsproj</sub> | <sub>njsproj</sub> | ![njsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_njsproj.svg) | | |
 | <sub>node</sub> | <sub>**.node-version**, **.nvmrc**</sub> | ![node_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node.svg) | | |
