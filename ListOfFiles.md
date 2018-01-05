@@ -394,6 +394,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>smarty</sub> | <sub>`smarty`</sub> | ![smarty_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smarty.svg) | | |
 | <sub>snort</sub> | <sub>`snort`</sub> | ![snort_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snort.svg) | | |
 | <sub>snyk</sub> | <sub>**.snyk**</sub> | ![snyk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snyk.svg) | | |
+| <sub>solidarity</sub> | <sub>**.solidarity**, **.solidarity.json**</sub> | ![solidarity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_solidarity.svg) | | |
 | <sub>solidity</sub> | <sub>`solidity`</sub> | ![solidity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_solidity.svg) | ![solidity_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_solidity.svg) |
 | <sub>source</sub> | <sub></sub> | ![source_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_source.svg) | | |
 | <sub>sqf</sub> | <sub>`sqf`</sub> | ![sqf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqf.svg) | | |
