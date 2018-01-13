@@ -153,10 +153,11 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>editorconfig</sub> | <sub>**.editorconfig**</sub> | ![editorconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_editorconfig.svg) | | |
 | <sub>edge</sub> | <sub>`edge`</sub> | ![edge_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge.svg) | | |
 | <sub>edge2</sub> | <sub>`edge`</sub> | ![edge2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge2.svg) | | |
+| <sub>eex</sub> | <sub>`eex`, `html-eex`</sub> | ![eex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eex.svg) | | |
 | <sub>ejs</sub> | <sub>ejs</sub> | ![ejs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ejs.svg) | | |
 | <sub>elastic</sub> | <sub>`es`</sub> | ![elastic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elastic.svg) | | |
 | <sub>elasticbeanstalk</sub> | <sub></sub> | ![elasticbeanstalk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elasticbeanstalk.svg) | | |
-| <sub>elixir</sub> | <sub>`elixir`, `Eex`, `HTML (Eex)`</sub> | ![elixir_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elixir.svg) | | |
+| <sub>elixir</sub> | <sub>`elixir`</sub> | ![elixir_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elixir.svg) | | |
 | <sub>elm</sub> | <sub>**elm-package.json**, `elm`</sub> | ![elm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elm.svg) | | |
 | <sub>elm2</sub> | <sub>**elm-package.json**, `elm`</sub> | ![elm2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elm2.svg) | | |
 | <sub>emacs</sub> | <sub>el, elc</sub> | ![emacs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_emacs.svg) | | |
