@@ -145,6 +145,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>diff</sub> | <sub>`diff`</sub> | ![diff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_diff.svg) | | |
 | <sub>docker</sub> | <sub>**.dockerignore**, **docker-compose.yml**, **docker-compose.ci-build.yml**, **docker-compose.override.yml**, **docker-compose.vs.debug.yml**, **docker-compose.vs.release.yml**, **docker-cloud.yml**, `dockerfile`</sub> | ![docker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docker.svg) | | |
 | <sub>docker2</sub> | <sub>**.dockerignore**, **docker-compose.yml**, **docker-compose.ci-build.yml**, **docker-compose.override.yml**, **docker-compose.vs.debug.yml**, **docker-compose.vs.release.yml**, **docker-cloud.yml**, `dockerfile`</sub> | ![docker2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docker2.svg) | | |
+| <sub>dockertest</sub> | <sub>**docker-compose.test.yml**</sub> | ![dockertest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dockertest.svg) | | |
+| <sub>dockertest2</sub> | <sub>**docker-compose.test.yml**</sub> | ![dockertest2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dockertest2.svg) | | |
 | <sub>docpad</sub> | <sub>eco</sub> | ![docpad_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docpad.svg) | ![docpad_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_docpad.svg) |
 | <sub>doxygen</sub> | <sub>`doxygen`</sub> | ![doxygen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_doxygen.svg) | | |
 | <sub>drone</sub> | <sub>**.drone.yml**, **.drone.yml.sig**</sub> | ![drone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_drone.svg) | ![drone_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_drone.svg) |
@@ -416,6 +418,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>svg</sub> | <sub>svg</sub> | ![svg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svg.svg) | | |
 | <sub>swagger</sub> | <sub>`Swagger`, `swagger`</sub> | ![swagger_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swagger.svg) | | |
 | <sub>swift</sub> | <sub>**package.pins**, `swift`</sub> | ![swift_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swift.svg) | | |
+| <sub>systemverilog</sub> | <sub>`systemverilog`</sub> | ![systemverilog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_systemverilog.svg) | ![systemverilog_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_systemverilog.svg) |
 | <sub>tcl</sub> | <sub>tcl, exp</sub> | ![tcl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tcl.svg) | | |
 | <sub>terraform</sub> | <sub>tfstate, `terraform`</sub> | ![terraform_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_terraform.svg) | | |
 | <sub>test</sub> | <sub>tst</sub> | ![test_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_test.svg) | | |
@@ -443,6 +446,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>vbproj</sub> | <sub>vbproj</sub> | ![vbproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vbproj.svg) | | |
 | <sub>vcxproj</sub> | <sub>vcxproj</sub> | ![vcxproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vcxproj.svg) | | |
 | <sub>velocity</sub> | <sub>`velocity`</sub> | ![velocity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_velocity.svg) | | |
+| <sub>verilog</sub> | <sub>`verilog`</sub> | ![verilog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_verilog.svg) | | |
 | <sub>vhdl</sub> | <sub>`vhdl`</sub> | ![vhdl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vhdl.svg) | | |
 | <sub>video</sub> | <sub>3g2, 3gp, asf, amv, avi, divx, qt, f4a, f4b, f4p, f4v, flv, m2v, m4v, mkv, mk3d, mov, mp2, mp4, mpe, mpeg, mpeg2, mpg, mpv, nsv, ogv, rm, rmvb, svi, vob, webm, wmv</sub> | ![video_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_video.svg) | | |
 | <sub>view</sub> | <sub></sub> | ![view_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_view.svg) | | |
@@ -464,7 +468,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>xliff</sub> | <sub>xliff, xlf</sub> | ![xliff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xliff.svg) | | |
 | <sub>xml</sub> | <sub>pex, tmlanguage, `xml`</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
 | <sub>xsl</sub> | <sub>`xsl`</sub> | ![xsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xsl.svg) | | |
-| <sub>yaml</sub> | <sub>yml, `yaml`, `yaml-tmlanguage`</sub> | ![yaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yaml.svg) | ![yaml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_yaml.svg) |
+| <sub>yaml</sub> | <sub>`yaml`, `yaml-tmlanguage`</sub> | ![yaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yaml.svg) | ![yaml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_yaml.svg) |
 | <sub>yang</sub> | <sub>`yang`</sub> | ![yang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yang.svg) | | |
 | <sub>yarn</sub> | <sub>**yarn.lock**, **.yarnrc**, **.yarnclean**, **.yarn-integrity**, **.yarn-metadata.json**, **.yarnignore**</sub> | ![yarn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yarn.svg) | | |
 | <sub>yeoman</sub> | <sub>**.yo-rc.json**</sub> | ![yeoman_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yeoman.svg) | | |
