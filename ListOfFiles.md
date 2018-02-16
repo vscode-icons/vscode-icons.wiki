@@ -374,6 +374,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>robots</sub> | <sub>**robots.txt**</sub> | ![robots_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_robots.svg) | | |
 | <sub>rollup</sub> | <sub>**rollup.config.js**, **rollup.config.ts**</sub> | ![rollup_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rollup.svg) | | |
 | <sub>rspec</sub> | <sub>**.rspec**</sub> | ![rspec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rspec.svg) | | |
+| <sub>rubocop</sub> | <sub>**.rubocop.yml**, **.rubocop_todo.yml**</sub> | ![rubocop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rubocop.svg) | ![rubocop_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_rubocop.svg) |
 | <sub>ruby</sub> | <sub>`ruby`</sub> | ![ruby_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ruby.svg) | | |
 | <sub>rust</sub> | <sub>`rust`</sub> | ![rust_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rust.svg) | | |
 | <sub>saltstack</sub> | <sub>sls</sub> | ![saltstack_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_saltstack.svg) | | |
