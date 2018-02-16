@@ -429,7 +429,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>toml</sub> | <sub>`toml`</sub> | ![toml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toml.svg) | | |
 | <sub>travis</sub> | <sub>**.travis.yml**</sub> | ![travis_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_travis.svg) | | |
 | <sub>tsconfig</sub> | <sub>**tsconfig.json**, **tsconfig.app.json**, **tsconfig.spec.json**, **tsconfig.e2e.json**, **tsconfig.base.json**, **tsconfig.common.json**, **tsconfig.dev.json**, **tsconfig.development.json**, **tsconfig.staging.json**, **tsconfig.test.json**, **tsconfig.prod.json**, **tsconfig.production.json**</sub> | ![tsconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tsconfig.svg) | | |
-| <sub>tslint</sub> | <sub>**tslint.json**</sub> | ![tslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tslint.svg) | | |
+| <sub>tslint</sub> | <sub>**tslint.json**, **tslint.yaml**, **tslint.yml**</sub> | ![tslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tslint.svg) | | |
 | <sub>twig</sub> | <sub>`twig`</sub> | ![twig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_twig.svg) | | |
 | <sub>typescript</sub> | <sub>`typescript`</sub> | ![typescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescript.svg) | | |
 | <sub>typescript_official</sub> | <sub>`typescript`</sub> | ![typescript_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescript_official.svg) | | |
