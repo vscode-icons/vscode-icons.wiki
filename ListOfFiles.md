@@ -369,6 +369,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>python</sub> | <sub>`python`</sub> | ![python_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_python.svg) | | |
 | <sub>q</sub> | <sub>q</sub> | ![q_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_q.svg) | | |
 | <sub>qlikview</sub> | <sub>qvd, qvw, `qlik`</sub> | ![qlikview_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qlikview.svg) | | |
+| <sub>qsharp</sub> | <sub>`qsharp`</sub> | ![qsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qsharp.svg) | | |
 | <sub>quasar</sub> | <sub>**quasar.conf.js**</sub> | ![quasar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_quasar.svg) | | |
 | <sub>r</sub> | <sub>`r`</sub> | ![r_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_r.svg) | | |
 | <sub>racket</sub> | <sub>`racket`</sub> | ![racket_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_racket.svg) | | |
