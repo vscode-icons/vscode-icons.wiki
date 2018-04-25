@@ -17,7 +17,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>ai</sub> | <sub>ai</sub> | ![ai_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai.svg) | | |
 | <sub>ai2</sub> | <sub>ai</sub> | ![ai2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai2.svg) | | |
 | <sub>al</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
-| <sub>angular</sub> | <sub>**.angular-cli.json**, **angular-cli.json**, **angular.json**</sub> | ![angular_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_angular.svg) | | |
+| <sub>angular</sub> | <sub>**.angular-cli.json**, **angular-cli.json**, **angular.json**, **.angular.json**</sub> | ![angular_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_angular.svg) | | |
 | <sub>ng_component_ts</sub> | <sub>component.ts</sub> | ![ng_component_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_ts.svg) | | |
 | <sub>ng_component_js</sub> | <sub>component.js</sub> | ![ng_component_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_js.svg) | | |
 | <sub>ng_controller_ts</sub> | <sub>controller.ts</sub> | ![ng_controller_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_controller_ts.svg) | | |
