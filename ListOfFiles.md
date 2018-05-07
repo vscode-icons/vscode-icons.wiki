@@ -273,7 +273,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>liquid</sub> | <sub>liquid</sub> | ![liquid_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_liquid.svg) | | |
 | <sub>livescript</sub> | <sub>ls</sub> | ![livescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_livescript.svg) | | |
 | <sub>locale</sub> | <sub></sub> | ![locale_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_locale.svg) | | |
-| <sub>log</sub> | <sub>log</sub> | ![log_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_log.svg) | | |
+| <sub>log</sub> | <sub>log, tlg</sub> | ![log_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_log.svg) | | |
 | <sub>lolcode</sub> | <sub>`lolcode`</sub> | ![lolcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lolcode.svg) | | |
 | <sub>lsl</sub> | <sub>`lsl`</sub> | ![lsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lsl.svg) | | |
 | <sub>lua</sub> | <sub>`lua`</sub> | ![lua_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lua.svg) | | |
@@ -442,7 +442,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>test</sub> | <sub>tst</sub> | ![test_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_test.svg) | | |
 | <sub>testjs</sub> | <sub></sub> | ![testjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_testjs.svg) | ![testjs_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_testjs.svg) |
 | <sub>testts</sub> | <sub></sub> | ![testts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_testts.svg) | | |
-| <sub>tex</sub> | <sub>texi, `tex`, `latex`, `bibtex`</sub> | ![tex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tex.svg) | ![tex_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_tex.svg) |
+| <sub>tex</sub> | <sub>texi, `tex`, `latex`, `bibtex`, `doctex`</sub> | ![tex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tex.svg) | ![tex_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_tex.svg) |
 | <sub>text</sub> | <sub>csv, `plaintext`</sub> | ![text_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_text.svg) | | |
 | <sub>textile</sub> | <sub>`textile`</sub> | ![textile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_textile.svg) | | |
 | <sub>tfs</sub> | <sub>**.tfignore**</sub> | ![tfs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tfs.svg) | | |
