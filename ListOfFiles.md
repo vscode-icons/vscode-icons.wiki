@@ -457,6 +457,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>typescriptdef</sub> | <sub>d.ts</sub> | ![typescriptdef_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescriptdef.svg) | | |
 | <sub>typescriptdef_official</sub> | <sub>d.ts</sub> | ![typescriptdef_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescriptdef_official.svg) | | |
 | <sub>vagrant</sub> | <sub>**vagrantfile**</sub> | ![vagrant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vagrant.svg) | | |
+| <sub>vala</sub> | <sub>vala</sub> | ![vala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vala.svg) | | |
+| <sub>vapi</sub> | <sub>vapi</sub> | ![vapi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vapi.svg) | | |
 | <sub>vash</sub> | <sub>vash</sub> | ![vash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vash.svg) | ![vash_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vash.svg) |
 | <sub>vb</sub> | <sub>`vb`</sub> | ![vb_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vb.svg) | | |
 | <sub>vba</sub> | <sub>`vba`</sub> | ![vba_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vba.svg) | | |
