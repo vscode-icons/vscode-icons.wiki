@@ -74,8 +74,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>autoit</sub> | <sub>`autoit`</sub> | ![autoit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autoit.svg) | | |
 | <sub>avro</sub> | <sub>`avro`</sub> | ![avro_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_avro.svg) | | |
 | <sub>aws</sub> | <sub></sub> | ![aws_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aws.svg) | | |
-| <sub>babel</sub> | <sub>**.babelrc**, **babelrc.js**</sub> | ![babel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel.svg) | ![babel_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel.svg) |
-| <sub>babel2</sub> | <sub>**.babelrc**, **babelrc.js**</sub> | ![babel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel2.svg) | ![babel2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel2.svg) |
+| <sub>babel</sub> | <sub>**.babelrc**, **babelrc.js**, **babel.config.js**</sub> | ![babel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel.svg) | ![babel_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel.svg) |
+| <sub>babel2</sub> | <sub>**.babelrc**, **babelrc.js**, **babel.config.js**</sub> | ![babel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel2.svg) | ![babel2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel2.svg) |
 | <sub>bat</sub> | <sub>`bat`</sub> | ![bat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bat.svg) | | |
 | <sub>bazaar</sub> | <sub>**.bzrignore**</sub> | ![bazaar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazaar.svg) | | |
 | <sub>bazel</sub> | <sub>`bazel`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
