@@ -178,6 +178,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>favicon</sub> | <sub>**favicon.ico**</sub> | ![favicon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_favicon.svg) | | |
 | <sub>fbx</sub> | <sub>fbx</sub> | ![fbx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fbx.svg) | | |
 | <sub>firebase</sub> | <sub>**.firebaserc**</sub> | ![firebase_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebase.svg) | | |
+| <sub>firestore</sub> | <sub>**firestore.rules**</sub> | ![firestore_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firestore.svg) | | |
 | <sub>flash</sub> | <sub>swf, swc</sub> | ![flash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flash.svg) | | |
 | <sub>floobits</sub> | <sub>**.flooignore**</sub> | ![floobits_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_floobits.svg) | | |
 | <sub>flow</sub> | <sub>js.flow</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
