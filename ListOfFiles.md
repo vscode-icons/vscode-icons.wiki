@@ -298,6 +298,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>maya</sub> | <sub>`mel`</sub> | ![maya_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maya.svg) | | |
 | <sub>mediawiki</sub> | <sub>`mediawiki`</sub> | ![mediawiki_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mediawiki.svg) | | |
 | <sub>mercurial</sub> | <sub>**.hgignore**</sub> | ![mercurial_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mercurial.svg) | | |
+| <sub>meson</sub> | <sub>`meson`</sub> | ![meson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meson.svg) | | |
 | <sub>meteor</sub> | <sub></sub> | ![meteor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meteor.svg) | | |
 | <sub>mjml</sub> | <sub>`mjml`</sub> | ![mjml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mjml.svg) | | |
 | <sub>mlang</sub> | <sub>`mlang`, `powerquerymlanguage`</sub> | ![mlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mlang.svg) | ![mlang_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mlang.svg) |
@@ -316,6 +317,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>nsi</sub> | <sub>`nsis`, `nfl`, `nsl`, `bridlensis`</sub> | ![nsi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsi.svg) | | |
 | <sub>nuget</sub> | <sub>nupkg, nuspec, psmdcp</sub> | ![nuget_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuget.svg) | | |
 | <sub>nunjucks</sub> | <sub>nunj, njs, `nunjucks`</sub> | ![nunjucks_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nunjucks.svg) | | |
+| <sub>nuxt</sub> | <sub>**nuxt.config.js**, **nuxt.config.ts**</sub> | ![nuxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuxt.svg) | | |
 | <sub>nyc</sub> | <sub>**.nycrc**, **.nycrc.json**</sub> | ![nyc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nyc.svg) | | |
 | <sub>objectivec</sub> | <sub>`objective-c`</sub> | ![objectivec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivec.svg) | | |
 | <sub>objectivecpp</sub> | <sub>`objective-cpp`</sub> | ![objectivecpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivecpp.svg) | | |
