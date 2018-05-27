@@ -110,6 +110,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>cloudfoundry</sub> | <sub>**.cfignore**</sub> | ![cloudfoundry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cloudfoundry.svg) | ![cloudfoundry_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_cloudfoundry.svg) |
 | <sub>cmake</sub> | <sub>`cmake`, `cmake-cache`</sub> | ![cmake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cmake.svg) | | |
 | <sub>cobol</sub> | <sub>`cobol`</sub> | ![cobol_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cobol.svg) | | |
+| <sub>codacy</sub> | <sub>**.codacy.yml**, **.codacy.yaml**</sub> | ![codacy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codacy.svg) | ![codacy_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_codacy.svg) |
 | <sub>codeclimate</sub> | <sub>**.codeclimate.yml**</sub> | ![codeclimate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeclimate.svg) | ![codeclimate_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_codeclimate.svg) |
 | <sub>codecov</sub> | <sub>**codecov.yml**, **.codecov.yml**</sub> | ![codecov_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codecov.svg) | | |
 | <sub>codekit</sub> | <sub>kit</sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | | |
@@ -117,8 +118,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>coffeelint</sub> | <sub>**coffeelint.json**, **.coffeelintignore**</sub> | ![coffeelint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeelint.svg) | | |
 | <sub>coffeescript</sub> | <sub>`coffeescript`</sub> | ![coffeescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeescript.svg) | | |
 | <sub>conan</sub> | <sub>**conanfile.txt**, **conanfile.py**</sub> | ![conan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_conan.svg) | | |
-| <sub>config</sub> | <sub>env, `properties`</sub> | ![config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_config.svg) | ![config_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_config.svg) |
-| <sub>config</sub> | <sub>**.env.example**, **env.dist**</sub> | ![config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_config.svg) | ![config_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_config.svg) |
+| <sub>config</sub> | <sub>`properties`, `dotenv`</sub> | ![config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_config.svg) | ![config_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_config.svg) |
 | <sub>compass</sub> | <sub></sub> | ![compass_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_compass.svg) | | |
 | <sub>composer</sub> | <sub>**composer.json**, **composer.lock**</sub> | ![composer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_composer.svg) | | |
 | <sub>coveralls</sub> | <sub>**.coveralls.yml**</sub> | ![coveralls_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coveralls.svg) | | |
@@ -126,7 +126,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>cpp2</sub> | <sub>`cpp`</sub> | ![cpp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp2.svg) | | |
 | <sub>cppheader</sub> | <sub>hpp</sub> | ![cppheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cppheader.svg) | | |
 | <sub>crowdin</sub> | <sub>**crowdin.yml**</sub> | ![crowdin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crowdin.svg) | | |
-| <sub>crystal</sub> | <sub>`crystal`</sub> | ![crystal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crystal.svg) | | |
+| <sub>crystal</sub> | <sub>`crystal`</sub> | ![crystal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crystal.svg) | ![crystal_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_crystal.svg) |
 | <sub>csharp</sub> | <sub>csx, `csharp`</sub> | ![csharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csharp.svg) | | |
 | <sub>csproj</sub> | <sub>csproj</sub> | ![csproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csproj.svg) | | |
 | <sub>css</sub> | <sub>`css`</sub> | ![css_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_css.svg) | | |
@@ -198,6 +198,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>gamemaker2</sub> | <sub>yy, yyp, `gml-gms2`</sub> | ![gamemaker2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker2.svg) | ![gamemaker2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_gamemaker2.svg) |
 | <sub>gamemaker81</sub> | <sub>`gml-gm81`</sub> | ![gamemaker81_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker81.svg) | | |
 | <sub>gitlab</sub> | <sub>**.gitlab-ci.yml**</sub> | ![gitlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gitlab.svg) | | |
+| <sub>glide</sub> | <sub>**glide.yml**</sub> | ![glide_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glide.svg) | | |
 | <sub>glsl</sub> | <sub>`glsl`</sub> | ![glsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glsl.svg) | | |
 | <sub>go</sub> | <sub>`go`</sub> | ![go_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go.svg) | | |
 | <sub>godot</sub> | <sub>`gdscript`</sub> | ![godot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_godot.svg) | | |
@@ -218,6 +219,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>haxecheckstyle</sub> | <sub>**checkstyle.json**</sub> | ![haxecheckstyle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxecheckstyle.svg) | | |
 | <sub>haxedevelop</sub> | <sub>hxproj</sub> | ![haxedevelop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxedevelop.svg) | | |
 | <sub>helix</sub> | <sub>**.p4ignore**</sub> | ![helix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helix.svg) | | |
+| <sub>helm</sub> | <sub>`helm`</sub> | ![helm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helm.svg) | | |
 | <sub>hlsl</sub> | <sub>`hlsl`</sub> | ![hlsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hlsl.svg) | | |
 | <sub>host</sub> | <sub>`hosts`</sub> | ![host_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_host.svg) | | |
 | <sub>html</sub> | <sub>`html`</sub> | ![html_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_html.svg) | | |
@@ -230,6 +232,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>ini</sub> | <sub>`ini`</sub> | ![ini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ini.svg) | ![ini_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ini.svg) |
 | <sub>infopath</sub> | <sub>infopathxml, xsn, xsf, xtp2</sub> | ![infopath_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_infopath.svg) | | |
 | <sub>ionic</sub> | <sub>**ionic.project**, **ionic.config.json**</sub> | ![ionic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ionic.svg) | | |
+| <sub>jake</sub> | <sub>**jakefile**, **jakefile.js**</sub> | ![jake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jake.svg) | | |
 | <sub>jar</sub> | <sub>jar</sub> | ![jar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jar.svg) | | |
 | <sub>java</sub> | <sub>`java`</sub> | ![java_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_java.svg) | | |
 | <sub>jbuilder</sub> | <sub>jbuilder</sub> | ![jbuilder_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jbuilder.svg) | | |
@@ -292,6 +295,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>matlab</sub> | <sub>fig, mex, mexn, mexrs6, mn, mum, mx, mx3, rwd, slx, slddc, smv, tikz, xvc, `matlab`</sub> | ![matlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_matlab.png) | | |
 | <sub>maxscript</sub> | <sub>`maxscript`</sub> | ![maxscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maxscript.svg) | | |
 | <sub>maven</sub> | <sub>**maven.config**, **pom.xml**, **extensions.xml**, **settings.xml**</sub> | ![maven_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maven.svg) | | |
+| <sub>maya</sub> | <sub>`mel`</sub> | ![maya_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maya.svg) | | |
 | <sub>mediawiki</sub> | <sub>`mediawiki`</sub> | ![mediawiki_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mediawiki.svg) | | |
 | <sub>mercurial</sub> | <sub>**.hgignore**</sub> | ![mercurial_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mercurial.svg) | | |
 | <sub>meteor</sub> | <sub></sub> | ![meteor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meteor.svg) | | |
@@ -457,6 +461,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>typescript_official</sub> | <sub>`typescript`</sub> | ![typescript_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescript_official.svg) | | |
 | <sub>typescriptdef</sub> | <sub>d.ts</sub> | ![typescriptdef_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescriptdef.svg) | | |
 | <sub>typescriptdef_official</sub> | <sub>d.ts</sub> | ![typescriptdef_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescriptdef_official.svg) | | |
+| <sub>typo3</sub> | <sub>`typoscript`</sub> | ![typo3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typo3.svg) | | |
 | <sub>vagrant</sub> | <sub>**vagrantfile**</sub> | ![vagrant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vagrant.svg) | | |
 | <sub>vala</sub> | <sub>vala</sub> | ![vala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vala.svg) | | |
 | <sub>vapi</sub> | <sub>vapi</sub> | ![vapi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vapi.svg) | | |
@@ -483,6 +488,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>wercker</sub> | <sub>**wercker.yml**</sub> | ![wercker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wercker.svg) | | |
 | <sub>wolfram</sub> | <sub>`wolfram`</sub> | ![wolfram_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wolfram.svg) | | |
 | <sub>word</sub> | <sub>doc, docx, docm, dot, dotx, dotm, wll</sub> | ![word_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_word.svg) | | |
+| <sub>wurst</sub> | <sub>`wurstlang`, `wurst`</sub> | ![wurst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wurst.svg) | | |
 | <sub>wxml</sub> | <sub>wxml</sub> | ![wxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxml.svg) | | |
 | <sub>wxss</sub> | <sub>wxss</sub> | ![wxss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxss.svg) | | |
 | <sub>xcode</sub> | <sub>xcodeproj</sub> | ![xcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xcode.svg) | | |
