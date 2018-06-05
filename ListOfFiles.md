@@ -11,497 +11,497 @@ If you feel that there's some icon missing, please let us know by opening an [is
 <!-- markdownlint-disable MD033 -->
 | Name | Extensions / Filenames / Language IDs | Preview Dark Theme | Preview Light Theme |
 | :---: | :---: | :---: | :---: |
-| <sub>file</sub> | <sub></sub> | ![file_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_file.svg) | |
-| <sub>access</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access.svg) | | |
-| <sub>actionscript</sub> | <sub>`nextgenas`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | | |
-| <sub>ai</sub> | <sub>ai</sub> | ![ai_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai.svg) | | |
-| <sub>ai2</sub> | <sub>ai</sub> | ![ai2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai2.svg) | | |
-| <sub>al</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
-| <sub>angular</sub> | <sub>**.angular-cli.json**, **angular-cli.json**, **angular.json**, **.angular.json**</sub> | ![angular_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_angular.svg) | | |
-| <sub>ng_component_ts</sub> | <sub>component.ts</sub> | ![ng_component_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_ts.svg) | | |
-| <sub>ng_component_js</sub> | <sub>component.js</sub> | ![ng_component_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_js.svg) | | |
-| <sub>ng_controller_ts</sub> | <sub>controller.ts</sub> | ![ng_controller_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_controller_ts.svg) | | |
-| <sub>ng_controller_js</sub> | <sub>controller.js</sub> | ![ng_controller_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_controller_js.svg) | | |
-| <sub>ng_directive_ts</sub> | <sub>directive.ts</sub> | ![ng_directive_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_directive_ts.svg) | | |
-| <sub>ng_directive_js</sub> | <sub>directive.js</sub> | ![ng_directive_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_directive_js.svg) | | |
-| <sub>ng_guard_ts</sub> | <sub>guard.ts</sub> | ![ng_guard_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_guard_ts.svg) | | |
-| <sub>ng_guard_js</sub> | <sub>guard.js</sub> | ![ng_guard_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_guard_js.svg) | | |
-| <sub>ng_module_ts</sub> | <sub>module.ts</sub> | ![ng_module_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_module_ts.svg) | | |
-| <sub>ng_module_js</sub> | <sub>module.js</sub> | ![ng_module_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_module_js.svg) | | |
-| <sub>ng_pipe_ts</sub> | <sub>pipe.ts</sub> | ![ng_pipe_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_pipe_ts.svg) | | |
-| <sub>ng_pipe_js</sub> | <sub>pipe.js</sub> | ![ng_pipe_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_pipe_js.svg) | | |
-| <sub>ng_routing_ts</sub> | <sub>routing.ts</sub> | ![ng_routing_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_ts.svg) | | |
-| <sub>ng_routing_js</sub> | <sub>routing.js</sub> | ![ng_routing_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_js.svg) | | |
-| <sub>ng_routing_ts</sub> | <sub>**app-routing.module.ts**</sub> | ![ng_routing_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_ts.svg) | | |
-| <sub>ng_routing_js</sub> | <sub>**app-routing.module.js**</sub> | ![ng_routing_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_js.svg) | | |
-| <sub>ng_smart_component_ts</sub> | <sub>page.ts, container.ts</sub> | ![ng_smart_component_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_smart_component_ts.svg) | | |
-| <sub>ng_smart_component_js</sub> | <sub>page.js, container.js</sub> | ![ng_smart_component_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_smart_component_js.svg) | | |
-| <sub>ng_service_ts</sub> | <sub>service.ts</sub> | ![ng_service_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_ts.svg) | | |
-| <sub>ng_service_js</sub> | <sub>service.js</sub> | ![ng_service_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_js.svg) | | |
-| <sub>ng_interceptor_ts</sub> | <sub>interceptor.ts</sub> | ![ng_interceptor_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_interceptor_ts.svg) | | |
-| <sub>ng_interceptor_js</sub> | <sub>interceptor.js</sub> | ![ng_interceptor_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_interceptor_js.svg) | | |
-| <sub>ng_component_ts2</sub> | <sub>component.ts</sub> | ![ng_component_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_ts2.svg) | | |
-| <sub>ng_component_js2</sub> | <sub>component.js</sub> | ![ng_component_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_js2.svg) | | |
-| <sub>ng_directive_ts2</sub> | <sub>directive.ts</sub> | ![ng_directive_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_directive_ts2.svg) | | |
-| <sub>ng_directive_js2</sub> | <sub>directive.js</sub> | ![ng_directive_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_directive_js2.svg) | | |
-| <sub>ng_module_ts2</sub> | <sub>module.ts</sub> | ![ng_module_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_module_ts2.svg) | | |
-| <sub>ng_module_js2</sub> | <sub>module.js</sub> | ![ng_module_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_module_js2.svg) | | |
-| <sub>ng_pipe_ts2</sub> | <sub>pipe.ts</sub> | ![ng_pipe_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_pipe_ts2.svg) | | |
-| <sub>ng_pipe_js2</sub> | <sub>pipe.js</sub> | ![ng_pipe_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_pipe_js2.svg) | | |
-| <sub>ng_routing_ts2</sub> | <sub>routing.ts</sub> | ![ng_routing_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_ts2.svg) | | |
-| <sub>ng_routing_js2</sub> | <sub>routing.js</sub> | ![ng_routing_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_js2.svg) | | |
-| <sub>ng_routing_ts2</sub> | <sub>**app-routing.module.ts**</sub> | ![ng_routing_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_ts2.svg) | | |
-| <sub>ng_routing_js2</sub> | <sub>**app-routing.module.js**</sub> | ![ng_routing_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_js2.svg) | | |
-| <sub>ng_smart_component_ts2</sub> | <sub>page.ts, container.ts</sub> | ![ng_smart_component_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_smart_component_ts2.svg) | | |
-| <sub>ng_smart_component_js2</sub> | <sub>page.js, container.js</sub> | ![ng_smart_component_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_smart_component_js2.svg) | | |
-| <sub>ng_service_ts2</sub> | <sub>service.ts</sub> | ![ng_service_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_ts2.svg) | | |
-| <sub>ng_service_js2</sub> | <sub>service.js</sub> | ![ng_service_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_js2.svg) | | |
-| <sub>ansible</sub> | <sub>`ansible`</sub> | ![ansible_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ansible.svg) | | |
-| <sub>antlr</sub> | <sub>`antlr`</sub> | ![antlr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_antlr.svg) | | |
-| <sub>anyscript</sub> | <sub>`anyscript`</sub> | ![anyscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_anyscript.svg) | | |
-| <sub>apache</sub> | <sub>`apacheconf`</sub> | ![apache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apache.svg) | | |
-| <sub>apex</sub> | <sub>`apex`</sub> | ![apex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apex.svg) | | |
-| <sub>apib</sub> | <sub>`apiblueprint`</sub> | ![apib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apib.svg) | | |
-| <sub>applescript</sub> | <sub>`applescript`</sub> | ![applescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_applescript.svg) | | |
-| <sub>appveyor</sub> | <sub>**appveyor.yml**, **.appveyor.yml**</sub> | ![appveyor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_appveyor.svg) | | |
-| <sub>arduino</sub> | <sub>ino, pde</sub> | ![arduino_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_arduino.svg) | | |
-| <sub>asp</sub> | <sub>`asp`, `asp (html)`</sub> | ![asp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_asp.svg) | | |
-| <sub>aspx</sub> | <sub>aspx, ascx</sub> | ![aspx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aspx.svg) | | |
-| <sub>assembly</sub> | <sub>`arm`, `asm`</sub> | ![assembly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_assembly.svg) | | |
-| <sub>audio</sub> | <sub>aac, act, aiff, amr, ape, au, dct, dss, dvf, flac, gsm, iklax, ivs, m4a, m4b, m4p, mmf, mogg, mp3, mpc, msv, oga, ogg, opus, ra, raw, tta, vox, wav, wma</sub> | ![audio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_audio.svg) | | |
-| <sub>aurelia</sub> | <sub>**aurelia.json**</sub> | ![aurelia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aurelia.svg) | | |
-| <sub>autohotkey</sub> | <sub>`ahk`</sub> | ![autohotkey_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autohotkey.svg) | | |
-| <sub>autoit</sub> | <sub>`autoit`</sub> | ![autoit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autoit.svg) | | |
-| <sub>avro</sub> | <sub>`avro`</sub> | ![avro_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_avro.svg) | | |
-| <sub>aws</sub> | <sub></sub> | ![aws_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aws.svg) | | |
-| <sub>babel</sub> | <sub>**.babelrc**, **babelrc.js**, **babel.config.js**</sub> | ![babel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel.svg) | ![babel_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel.svg) |
-| <sub>babel2</sub> | <sub>**.babelrc**, **babelrc.js**, **babel.config.js**</sub> | ![babel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel2.svg) | ![babel2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel2.svg) |
-| <sub>bat</sub> | <sub>`bat`</sub> | ![bat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bat.svg) | | |
-| <sub>bazaar</sub> | <sub>**.bzrignore**</sub> | ![bazaar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazaar.svg) | | |
-| <sub>bazel</sub> | <sub>`bazel`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
-| <sub>binary</sub> | <sub>a, app, bin, cmo, cmx, cma, cmxa, cmi, dll, exe, hl, ilk, lib, n, ndll, o, obj, pyc, pyd, pyo, pdb, scpt, scptd, so</sub> | ![binary_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_binary.svg) | | |
-| <sub>bithound</sub> | <sub>**.bithoundrc**</sub> | ![bithound_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bithound.svg) | | |
-| <sub>blade</sub> | <sub>`blade`, `laravel-blade`</sub> | ![blade_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_blade.svg) | | |
-| <sub>bolt</sub> | <sub>`bolt`</sub> | ![bolt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bolt.svg) | | |
-| <sub>bower</sub> | <sub>**.bowerrc**, **bower.json**</sub> | ![bower_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bower.svg) | | |
-| <sub>browserslist</sub> | <sub>**.browserslistrc**, **browserslist**</sub> | ![browserslist_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_browserslist.svg) | | |
-| <sub>buckbuild</sub> | <sub>**.buckconfig**</sub> | ![buckbuild_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_buckbuild.svg) | | |
-| <sub>bundler</sub> | <sub>gemfile, gemfile.lock</sub> | ![bundler_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bundler.svg) | | |
-| <sub>bundler</sub> | <sub>**gemfile**, **gemfile.lock**</sub> | ![bundler_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bundler.svg) | | |
-| <sub>c</sub> | <sub>`c`</sub> | ![c_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c.svg) | | |
-| <sub>c2</sub> | <sub>`c`</sub> | ![c2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c2.svg) | | |
-| <sub>c_al</sub> | <sub>`c-al`</sub> | ![c_al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c_al.svg) | | |
-| <sub>cabal</sub> | <sub>`cabal`</sub> | ![cabal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cabal.svg) | | |
-| <sub>cake</sub> | <sub>cake</sub> | ![cake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cake.svg) | | |
-| <sub>cakephp</sub> | <sub></sub> | ![cakephp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cakephp.svg) | | |
-| <sub>cargo</sub> | <sub>**cargo.toml**, **cargo.lock**</sub> | ![cargo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cargo.svg) | | |
-| <sub>cert</sub> | <sub>csr, crt, cer, der, pfx, p12, p7b, p7r, src, crl, sst, stl</sub> | ![cert_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cert.svg) | | |
-| <sub>cf</sub> | <sub>lucee, `cfml`, `lang-cfml`</sub> | ![cf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cf.svg) | | |
-| <sub>cf2</sub> | <sub>lucee, `cfml`, `lang-cfml`</sub> | ![cf2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cf2.svg) | | |
-| <sub>cfc</sub> | <sub>`cfc`</sub> | ![cfc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfc.svg) | | |
-| <sub>cfc2</sub> | <sub>`cfc`</sub> | ![cfc2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfc2.svg) | | |
-| <sub>cfm</sub> | <sub>`cfmhtml`</sub> | ![cfm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfm.svg) | | |
-| <sub>cfm2</sub> | <sub>`cfmhtml`</sub> | ![cfm2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfm2.svg) | | |
-| <sub>cheader</sub> | <sub>h</sub> | ![cheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cheader.svg) | | |
-| <sub>chef</sub> | <sub>**chefignore**, **berksfile**, **berksfile.lock**, **policyfile**</sub> | ![chef_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_chef.svg) | | |
-| <sub>class</sub> | <sub>class</sub> | ![class_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_class.svg) | | |
-| <sub>circleci</sub> | <sub>**circle.yml**</sub> | ![circleci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_circleci.svg) | ![circleci_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_circleci.svg) |
-| <sub>clojure</sub> | <sub>cjm, cljc, `clojure`</sub> | ![clojure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clojure.svg) | | |
-| <sub>cloudfoundry</sub> | <sub>**.cfignore**</sub> | ![cloudfoundry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cloudfoundry.svg) | ![cloudfoundry_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_cloudfoundry.svg) |
-| <sub>cmake</sub> | <sub>`cmake`, `cmake-cache`</sub> | ![cmake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cmake.svg) | | |
-| <sub>cobol</sub> | <sub>`cobol`</sub> | ![cobol_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cobol.svg) | | |
-| <sub>codacy</sub> | <sub>**.codacy.yml**, **.codacy.yaml**</sub> | ![codacy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codacy.svg) | ![codacy_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_codacy.svg) |
-| <sub>codeclimate</sub> | <sub>**.codeclimate.yml**</sub> | ![codeclimate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeclimate.svg) | ![codeclimate_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_codeclimate.svg) |
-| <sub>codecov</sub> | <sub>**codecov.yml**, **.codecov.yml**</sub> | ![codecov_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codecov.svg) | | |
-| <sub>codekit</sub> | <sub>kit</sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | | |
-| <sub>codekit</sub> | <sub>**config.codekit**, **config.codekit2**, **config.codekit3**</sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | | |
-| <sub>coffeelint</sub> | <sub>**coffeelint.json**, **.coffeelintignore**</sub> | ![coffeelint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeelint.svg) | | |
-| <sub>coffeescript</sub> | <sub>`coffeescript`</sub> | ![coffeescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeescript.svg) | | |
-| <sub>conan</sub> | <sub>**conanfile.txt**, **conanfile.py**</sub> | ![conan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_conan.svg) | | |
-| <sub>config</sub> | <sub>`properties`, `dotenv`</sub> | ![config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_config.svg) | ![config_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_config.svg) |
-| <sub>compass</sub> | <sub></sub> | ![compass_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_compass.svg) | | |
-| <sub>composer</sub> | <sub>**composer.json**, **composer.lock**</sub> | ![composer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_composer.svg) | | |
-| <sub>coveralls</sub> | <sub>**.coveralls.yml**</sub> | ![coveralls_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coveralls.svg) | | |
-| <sub>cpp</sub> | <sub>`cpp`</sub> | ![cpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp.svg) | | |
-| <sub>cpp2</sub> | <sub>`cpp`</sub> | ![cpp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp2.svg) | | |
-| <sub>cppheader</sub> | <sub>hpp</sub> | ![cppheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cppheader.svg) | | |
-| <sub>crowdin</sub> | <sub>**crowdin.yml**</sub> | ![crowdin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crowdin.svg) | | |
-| <sub>crystal</sub> | <sub>`crystal`</sub> | ![crystal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crystal.svg) | ![crystal_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_crystal.svg) |
-| <sub>csharp</sub> | <sub>csx, `csharp`</sub> | ![csharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csharp.svg) | | |
-| <sub>csproj</sub> | <sub>csproj</sub> | ![csproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csproj.svg) | | |
-| <sub>css</sub> | <sub>`css`</sub> | ![css_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_css.svg) | | |
-| <sub>csslint</sub> | <sub>**.csslintrc**</sub> | ![csslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csslint.svg) | | |
-| <sub>cssmap</sub> | <sub>css.map</sub> | ![cssmap_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cssmap.svg) | | |
-| <sub>cucumber</sub> | <sub>`feature`</sub> | ![cucumber_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cucumber.svg) | | |
-| <sub>cython</sub> | <sub>`cython`</sub> | ![cython_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cython.svg) | | |
-| <sub>cypress</sub> | <sub>**cypress.json**, **cypress.env.json**</sub> | ![cypress_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cypress.svg) | | |
-| <sub>cvs</sub> | <sub>**.cvsignore**</sub> | ![cvs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cvs.svg) | | |
-| <sub>dal</sub> | <sub>`dal`</sub> | ![dal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dal.svg) | | |
-| <sub>darcs</sub> | <sub>**.boringignore**</sub> | ![darcs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_darcs.svg) | | |
-| <sub>dartlang</sub> | <sub>`dart`</sub> | ![dartlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dartlang.svg) | | |
-| <sub>db</sub> | <sub>db</sub> | ![db_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_db.svg) | ![db_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_db.svg) |
-| <sub>dependencies</sub> | <sub>**dependencies.yml**</sub> | ![dependencies_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dependencies.svg) | | |
-| <sub>delphi</sub> | <sub>`pascal`, `objectpascal`</sub> | ![delphi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_delphi.svg) | | |
-| <sub>django</sub> | <sub>djt</sub> | ![django_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_django.svg) | | |
-| <sub>dlang</sub> | <sub>`d`, `dscript`, `dml`, `diet`</sub> | ![dlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dlang.svg) | | |
-| <sub>diff</sub> | <sub>`diff`</sub> | ![diff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_diff.svg) | | |
-| <sub>docker</sub> | <sub>**.dockerignore**, **docker-compose.yml**, **docker-compose.ci-build.yml**, **docker-compose.override.yml**, **docker-compose.vs.debug.yml**, **docker-compose.vs.release.yml**, **docker-cloud.yml**, `dockerfile`</sub> | ![docker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docker.svg) | | |
-| <sub>docker2</sub> | <sub>**.dockerignore**, **docker-compose.yml**, **docker-compose.ci-build.yml**, **docker-compose.override.yml**, **docker-compose.vs.debug.yml**, **docker-compose.vs.release.yml**, **docker-cloud.yml**, `dockerfile`</sub> | ![docker2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docker2.svg) | | |
-| <sub>dockertest</sub> | <sub>**docker-compose.test.yml**</sub> | ![dockertest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dockertest.svg) | | |
-| <sub>dockertest2</sub> | <sub>**docker-compose.test.yml**</sub> | ![dockertest2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dockertest2.svg) | | |
-| <sub>docpad</sub> | <sub>eco</sub> | ![docpad_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docpad.svg) | ![docpad_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_docpad.svg) |
-| <sub>doxygen</sub> | <sub>`doxygen`</sub> | ![doxygen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_doxygen.svg) | | |
-| <sub>drone</sub> | <sub>**.drone.yml**, **.drone.yml.sig**</sub> | ![drone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_drone.svg) | ![drone_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_drone.svg) |
-| <sub>drools</sub> | <sub>`drools`</sub> | ![drools_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_drools.svg) | | |
-| <sub>dustjs</sub> | <sub>`dustjs`</sub> | ![dustjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dustjs.svg) | | |
-| <sub>dylan</sub> | <sub>`dylan`, `dylan-lid`</sub> | ![dylan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dylan.svg) | | |
-| <sub>editorconfig</sub> | <sub>**.editorconfig**</sub> | ![editorconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_editorconfig.svg) | | |
-| <sub>edge</sub> | <sub>`edge`</sub> | ![edge_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge.svg) | | |
-| <sub>edge2</sub> | <sub>`edge`</sub> | ![edge2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge2.svg) | | |
-| <sub>eex</sub> | <sub>`eex`, `html-eex`</sub> | ![eex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eex.svg) | | |
-| <sub>ejs</sub> | <sub>ejs</sub> | ![ejs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ejs.svg) | | |
-| <sub>elastic</sub> | <sub>`es`</sub> | ![elastic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elastic.svg) | | |
-| <sub>elasticbeanstalk</sub> | <sub></sub> | ![elasticbeanstalk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elasticbeanstalk.svg) | | |
-| <sub>elixir</sub> | <sub>`elixir`</sub> | ![elixir_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elixir.svg) | | |
-| <sub>elm</sub> | <sub>**elm-package.json**, `elm`</sub> | ![elm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elm.svg) | | |
-| <sub>elm2</sub> | <sub>**elm-package.json**, `elm`</sub> | ![elm2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elm2.svg) | | |
-| <sub>emacs</sub> | <sub>el, elc</sub> | ![emacs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_emacs.svg) | | |
-| <sub>ember</sub> | <sub>**.ember-cli**</sub> | ![ember_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ember.svg) | | |
-| <sub>ensime</sub> | <sub>ensime</sub> | ![ensime_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ensime.svg) | | |
-| <sub>eps</sub> | <sub>eps</sub> | ![eps_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eps.svg) | | |
-| <sub>erb</sub> | <sub>`erb`</sub> | ![erb_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erb.svg) | | |
-| <sub>erlang</sub> | <sub>**emakefile**, **.emakerfile**, `erlang`</sub> | ![erlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erlang.svg) | | |
-| <sub>erlang2</sub> | <sub>**emakefile**, **.emakerfile**, `erlang`</sub> | ![erlang2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erlang2.svg) | | |
-| <sub>eslint</sub> | <sub>**.eslintrc**, **.eslintignore**, **.eslintcache**, **.eslintrc.js**, **.eslintrc.json**, **.eslintrc.yaml**, **.eslintrc.yml**</sub> | ![eslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eslint.svg) | | |
-| <sub>eslint2</sub> | <sub>**.eslintrc**, **.eslintignore**, **.eslintcache**, **.eslintrc.js**, **.eslintrc.json**, **.eslintrc.yaml**, **.eslintrc.yml**</sub> | ![eslint2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eslint2.svg) | | |
-| <sub>excel</sub> | <sub>xls, xlsx, xlsm, ods</sub> | ![excel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_excel.svg) | | |
-| <sub>favicon</sub> | <sub>**favicon.ico**</sub> | ![favicon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_favicon.svg) | | |
-| <sub>fbx</sub> | <sub>fbx</sub> | ![fbx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fbx.svg) | | |
-| <sub>firebase</sub> | <sub>**.firebaserc**</sub> | ![firebase_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebase.svg) | | |
-| <sub>firestore</sub> | <sub>**firestore.rules**</sub> | ![firestore_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firestore.svg) | | |
-| <sub>flash</sub> | <sub>swf, swc</sub> | ![flash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flash.svg) | | |
-| <sub>floobits</sub> | <sub>**.flooignore**</sub> | ![floobits_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_floobits.svg) | | |
-| <sub>flow</sub> | <sub>js.flow</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
-| <sub>flow</sub> | <sub>**.flowconfig**</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
-| <sub>font</sub> | <sub>woff, woff2, ttf, otf, eot, pfa, pfb, sfd</sub> | ![font_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_font.svg) | ![font_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_font.svg) |
-| <sub>fortran</sub> | <sub>`fortran`, `fortran-modern`</sub> | ![fortran_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fortran.svg) | | |
-| <sub>fossa</sub> | <sub>**.fossaignore**</sub> | ![fossa_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossa.svg) | | |
-| <sub>fossil</sub> | <sub>**ignore-glob**</sub> | ![fossil_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossil.svg) | | |
-| <sub>fsharp</sub> | <sub>`fsharp`</sub> | ![fsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsharp.svg) | | |
-| <sub>fsproj</sub> | <sub>fsproj</sub> | ![fsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsproj.svg) | | |
-| <sub>freemarker</sub> | <sub>`ftl`</sub> | ![freemarker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_freemarker.svg) | | |
-| <sub>fusebox</sub> | <sub>**fuse.js**</sub> | ![fusebox_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fusebox.svg) | | |
-| <sub>galen</sub> | <sub>`galen`</sub> | ![galen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_galen.svg) | | |
-| <sub>galen2</sub> | <sub>`galen`</sub> | ![galen2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_galen2.svg) | | |
-| <sub>git</sub> | <sub>**.gitattributes**, **.gitconfig**, **.gitignore**, **.gitmodules**, **.gitkeep**, `git-commit`, `git-rebase`</sub> | ![git_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_git.svg) | | |
-| <sub>gamemaker</sub> | <sub>gmx, `gml-gms`</sub> | ![gamemaker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker.svg) | | |
-| <sub>gamemaker2</sub> | <sub>yy, yyp, `gml-gms2`</sub> | ![gamemaker2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker2.svg) | ![gamemaker2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_gamemaker2.svg) |
-| <sub>gamemaker81</sub> | <sub>`gml-gm81`</sub> | ![gamemaker81_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker81.svg) | | |
-| <sub>gitlab</sub> | <sub>**.gitlab-ci.yml**</sub> | ![gitlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gitlab.svg) | | |
-| <sub>glide</sub> | <sub>**glide.yml**</sub> | ![glide_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glide.svg) | | |
-| <sub>glsl</sub> | <sub>`glsl`</sub> | ![glsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glsl.svg) | | |
-| <sub>go</sub> | <sub>`go`</sub> | ![go_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go.svg) | | |
-| <sub>godot</sub> | <sub>`gdscript`</sub> | ![godot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_godot.svg) | | |
-| <sub>gradle</sub> | <sub>gradle</sub> | ![gradle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle.svg) | | |
-| <sub>graphql</sub> | <sub>**.gqlconfig**, `graphql`</sub> | ![graphql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphql.svg) | | |
-| <sub>graphviz</sub> | <sub>`dot`</sub> | ![graphviz_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphviz.svg) | | |
-| <sub>groovy</sub> | <sub>`groovy`</sub> | ![groovy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy.svg) | | |
-| <sub>groovy2</sub> | <sub>`groovy`</sub> | ![groovy2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy2.svg) | | |
-| <sub>grunt</sub> | <sub>**gruntfile.js**, **gruntfile.coffee**, **gruntfile.ts**, **gruntfile.babel.js**, **gruntfile.babel.coffee**, **gruntfile.babel.ts**</sub> | ![grunt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_grunt.svg) | | |
-| <sub>gulp</sub> | <sub>**gulpfile.js**, **gulpfile.coffee**, **gulpfile.ts**, **gulpfile.babel.js**, **gulpfile.babel.coffee**, **gulpfile.babel.ts**</sub> | ![gulp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gulp.svg) | | |
-| <sub>haml</sub> | <sub>`haml`</sub> | ![haml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haml.svg) | | |
-| <sub>handlebars</sub> | <sub>`handlebars`</sub> | ![handlebars_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_handlebars.svg) | | |
-| <sub>handlebars2</sub> | <sub>`handlebars`</sub> | ![handlebars2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_handlebars2.svg) | | |
-| <sub>harbour</sub> | <sub>`harbour`</sub> | ![harbour_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_harbour.svg) | | |
-| <sub>haskell</sub> | <sub>`haskell`, `literate haskell`</sub> | ![haskell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haskell.svg) | | |
-| <sub>haskell2</sub> | <sub>`haskell`, `literate haskell`</sub> | ![haskell2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haskell2.svg) | | |
-| <sub>haxe</sub> | <sub>**haxelib.json**, `haxe`, `hxml`, `Haxe AST dump`</sub> | ![haxe_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxe.svg) | | |
-| <sub>haxecheckstyle</sub> | <sub>**checkstyle.json**</sub> | ![haxecheckstyle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxecheckstyle.svg) | | |
-| <sub>haxedevelop</sub> | <sub>hxproj</sub> | ![haxedevelop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxedevelop.svg) | | |
-| <sub>helix</sub> | <sub>**.p4ignore**</sub> | ![helix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helix.svg) | | |
-| <sub>helm</sub> | <sub>`helm`</sub> | ![helm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helm.svg) | | |
-| <sub>hlsl</sub> | <sub>`hlsl`</sub> | ![hlsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hlsl.svg) | | |
-| <sub>host</sub> | <sub>`hosts`</sub> | ![host_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_host.svg) | | |
-| <sub>html</sub> | <sub>`html`</sub> | ![html_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_html.svg) | | |
-| <sub>htmlhint</sub> | <sub>**.htmlhintrc**</sub> | ![htmlhint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_htmlhint.svg) | | |
-| <sub>http</sub> | <sub>`http`</sub> | ![http_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_http.svg) | | |
-| <sub>idris</sub> | <sub>idr, lidr</sub> | ![idris_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idris.svg) | | |
-| <sub>idrisbin</sub> | <sub>ibc</sub> | ![idrisbin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idrisbin.svg) | | |
-| <sub>idrispkg</sub> | <sub>ipkg</sub> | ![idrispkg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idrispkg.svg) | | |
-| <sub>image</sub> | <sub>jpeg, jpg, gif, png, bmp, tiff, ico</sub> | ![image_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_image.svg) | | |
-| <sub>ini</sub> | <sub>`ini`</sub> | ![ini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ini.svg) | ![ini_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ini.svg) |
-| <sub>infopath</sub> | <sub>infopathxml, xsn, xsf, xtp2</sub> | ![infopath_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_infopath.svg) | | |
-| <sub>ionic</sub> | <sub>**ionic.project**, **ionic.config.json**</sub> | ![ionic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ionic.svg) | | |
-| <sub>jake</sub> | <sub>**jakefile**, **jakefile.js**</sub> | ![jake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jake.svg) | | |
-| <sub>jar</sub> | <sub>jar</sub> | ![jar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jar.svg) | | |
-| <sub>java</sub> | <sub>`java`</sub> | ![java_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_java.svg) | | |
-| <sub>jbuilder</sub> | <sub>jbuilder</sub> | ![jbuilder_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jbuilder.svg) | | |
-| <sub>jenkins</sub> | <sub>**jenkinsfile**</sub> | ![jenkins_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jenkins.svg) | | |
-| <sub>jest</sub> | <sub>**jest.config.js**, **jest.json**, **jest.config.json**, **.jestrc**</sub> | ![jest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jest.svg) | | |
-| <sub>jekyll</sub> | <sub>`jekyll`</sub> | ![jekyll_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jekyll.svg) | | |
-| <sub>jinja</sub> | <sub>`jinja`</sub> | ![jinja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jinja.svg) | | |
-| <sub>jpm</sub> | <sub>**.jpmignore**</sub> | ![jpm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jpm.svg) | | |
-| <sub>js</sub> | <sub>`javascript`</sub> | ![js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_js.svg) | ![js_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_js.svg) |
-| <sub>js_official</sub> | <sub>`javascript`</sub> | ![js_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_js_official.svg) | | |
-| <sub>jsbeautify</sub> | <sub>**.jsbeautifyrc**, **jsbeautifyrc**, **.jsbeautify**, **jsbeautify**</sub> | ![jsbeautify_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsbeautify.svg) | | |
-| <sub>jsconfig</sub> | <sub>**jsconfig.json**</sub> | ![jsconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsconfig.svg) | ![jsconfig_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_jsconfig.svg) |
-| <sub>jshint</sub> | <sub>**.jshintrc**, **.jshintignore**</sub> | ![jshint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jshint.svg) | | |
-| <sub>jsmap</sub> | <sub>js.map</sub> | ![jsmap_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsmap.svg) | ![jsmap_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_jsmap.svg) |
-| <sub>json</sub> | <sub>`json`, `json-tmlanguage`, `jsonc`</sub> | ![json_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json.svg) | ![json_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_json.svg) |
-| <sub>json_official</sub> | <sub>`json`, `json-tmlanguage`, `jsonc`</sub> | ![json_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json_official.svg) | | |
-| <sub>json2</sub> | <sub>`json`, `json-tmlanguage`, `jsonc`</sub> | ![json2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json2.svg) | | |
-| <sub>json5</sub> | <sub>json5, `json5`</sub> | ![json5_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json5.svg) | ![json5_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_json5.svg) |
-| <sub>jsonld</sub> | <sub>jsonld, json-ld</sub> | ![jsonld_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsonld.svg) | ![jsonld_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_jsonld.svg) |
-| <sub>jsp</sub> | <sub>jsp</sub> | ![jsp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsp.svg) | | |
-| <sub>julia</sub> | <sub>`julia`, `juliamarkdown`</sub> | ![julia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia.svg) | | |
-| <sub>julia2</sub> | <sub>`julia`, `juliamarkdown`</sub> | ![julia2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia2.svg) | | |
-| <sub>jupyter</sub> | <sub>ipynb</sub> | ![jupyter_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jupyter.svg) | | |
-| <sub>io</sub> | <sub>`io`</sub> | ![io_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_io.svg) | ![io_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_io.svg) |
-| <sub>iodine</sub> | <sub>`iodine`</sub> | ![iodine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_iodine.svg) | | |
-| <sub>karma</sub> | <sub>**karma.conf.js**, **karma.conf.coffee**, **karma.conf.ts**</sub> | ![karma_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_karma.svg) | | |
-| <sub>key</sub> | <sub>key, pem</sub> | ![key_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_key.svg) | | |
-| <sub>kite</sub> | <sub>**.kiteignore**</sub> | ![kite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kite.svg) | ![kite_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_kite.svg) |
-| <sub>kitchenci</sub> | <sub>**.kitchen.yml**</sub> | ![kitchenci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kitchenci.svg) | | |
-| <sub>kivy</sub> | <sub>`kivy`</sub> | ![kivy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kivy.svg) | | |
-| <sub>kos</sub> | <sub>`kos`</sub> | ![kos_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kos.svg) | | |
-| <sub>kotlin</sub> | <sub>`kotlin`</sub> | ![kotlin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kotlin.svg) | | |
-| <sub>layout</sub> | <sub>master, layout.html, layout.htm</sub> | ![layout_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_layout.svg) | | |
-| <sub>layout</sub> | <sub>**layout.html**, **layout.htm**</sub> | ![layout_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_layout.svg) | | |
-| <sub>lerna</sub> | <sub>**lerna.json**</sub> | ![lerna_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lerna.svg) | ![lerna_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_lerna.svg) |
-| <sub>less</sub> | <sub>`less`</sub> | ![less_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_less.svg) | | |
-| <sub>license</sub> | <sub>enc</sub> | ![license_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_license.svg) | | |
-| <sub>license</sub> | <sub>**license**, **licence**, **license.md**, **license.txt**, **licence.md**, **licence.txt**</sub> | ![license_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_license.svg) | | |
-| <sub>lisp</sub> | <sub>`lisp`</sub> | ![lisp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lisp.svg) | | |
-| <sub>lime</sub> | <sub>hxp</sub> | ![lime_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lime.svg) | | |
-| <sub>lime</sub> | <sub>**include.xml**</sub> | ![lime_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lime.svg) | | |
-| <sub>liquid</sub> | <sub>liquid</sub> | ![liquid_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_liquid.svg) | | |
-| <sub>livescript</sub> | <sub>ls</sub> | ![livescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_livescript.svg) | | |
-| <sub>locale</sub> | <sub></sub> | ![locale_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_locale.svg) | | |
-| <sub>log</sub> | <sub>log, tlg</sub> | ![log_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_log.svg) | | |
-| <sub>lolcode</sub> | <sub>`lolcode`</sub> | ![lolcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lolcode.svg) | | |
-| <sub>lsl</sub> | <sub>`lsl`</sub> | ![lsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lsl.svg) | | |
-| <sub>lua</sub> | <sub>`lua`</sub> | ![lua_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lua.svg) | | |
-| <sub>lync</sub> | <sub>crec, ocrec</sub> | ![lync_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lync.svg) | | |
-| <sub>makefile</sub> | <sub>makefile</sub> | ![makefile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_makefile.svg) | | |
-| <sub>makefile</sub> | <sub>`makefile`</sub> | ![makefile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_makefile.svg) | | |
-| <sub>manifest</sub> | <sub>**manifest**</sub> | ![manifest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest.svg) | | |
-| <sub>manifest_skip</sub> | <sub>**manifest.skip**</sub> | ![manifest_skip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest_skip.svg) | | |
-| <sub>manifest_bak</sub> | <sub>**manifest.bak**</sub> | ![manifest_bak_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest_bak.svg) | | |
-| <sub>map</sub> | <sub>map</sub> | ![map_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_map.svg) | | |
-| <sub>markdown</sub> | <sub>mdown, markdown, `markdown`</sub> | ![markdown_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_markdown.svg) | | |
-| <sub>markdownlint</sub> | <sub>**.markdownlint.json**</sub> | ![markdownlint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_markdownlint.svg) | | |
-| <sub>marko</sub> | <sub>`marko`</sub> | ![marko_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_marko.svg) | | |
-| <sub>markojs</sub> | <sub>marko.js</sub> | ![markojs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_markojs.svg) | | |
-| <sub>matlab</sub> | <sub>fig, mex, mexn, mexrs6, mn, mum, mx, mx3, rwd, slx, slddc, smv, tikz, xvc, `matlab`</sub> | ![matlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_matlab.png) | | |
-| <sub>maxscript</sub> | <sub>`maxscript`</sub> | ![maxscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maxscript.svg) | | |
-| <sub>maven</sub> | <sub>**maven.config**, **pom.xml**, **extensions.xml**, **settings.xml**</sub> | ![maven_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maven.svg) | | |
-| <sub>maya</sub> | <sub>`mel`</sub> | ![maya_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maya.svg) | | |
-| <sub>mediawiki</sub> | <sub>`mediawiki`</sub> | ![mediawiki_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mediawiki.svg) | | |
-| <sub>mercurial</sub> | <sub>**.hgignore**</sub> | ![mercurial_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mercurial.svg) | | |
-| <sub>meson</sub> | <sub>`meson`</sub> | ![meson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meson.svg) | | |
-| <sub>meteor</sub> | <sub></sub> | ![meteor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meteor.svg) | | |
-| <sub>mjml</sub> | <sub>`mjml`</sub> | ![mjml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mjml.svg) | | |
-| <sub>mlang</sub> | <sub>`mlang`, `powerquerymlanguage`</sub> | ![mlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mlang.svg) | ![mlang_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mlang.svg) |
-| <sub>mocha</sub> | <sub>**mocha.opts**</sub> | ![mocha_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mocha.svg) | | |
-| <sub>mojolicious</sub> | <sub>`mojolicious`</sub> | ![mojolicious_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mojolicious.svg) | | |
-| <sub>monotone</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
-| <sub>mson</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
-| <sub>mustache</sub> | <sub>mustache, mst</sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | ![mustache_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mustache.svg) |
-| <sub>nginx</sub> | <sub>**nginx.conf**</sub> | ![nginx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nginx.svg) | | |
-| <sub>nim</sub> | <sub>`nim`, `nimble`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
-| <sub>njsproj</sub> | <sub>njsproj</sub> | ![njsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_njsproj.svg) | | |
-| <sub>node</sub> | <sub>**.node-version**, **.nvmrc**</sub> | ![node_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node.svg) | | |
-| <sub>node2</sub> | <sub></sub> | ![node2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node2.svg) | | |
-| <sub>nodemon</sub> | <sub>**nodemon.json**</sub> | ![nodemon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nodemon.svg) | | |
-| <sub>npm</sub> | <sub>**.npmignore**, **.npmrc**, **package.json**, **package-lock.json**</sub> | ![npm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_npm.svg) | | |
-| <sub>nsi</sub> | <sub>`nsis`, `nfl`, `nsl`, `bridlensis`</sub> | ![nsi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsi.svg) | | |
-| <sub>nuget</sub> | <sub>nupkg, nuspec, psmdcp</sub> | ![nuget_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuget.svg) | | |
-| <sub>nunjucks</sub> | <sub>nunj, njs, `nunjucks`</sub> | ![nunjucks_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nunjucks.svg) | | |
-| <sub>nuxt</sub> | <sub>**nuxt.config.js**, **nuxt.config.ts**</sub> | ![nuxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuxt.svg) | | |
-| <sub>nyc</sub> | <sub>**.nycrc**, **.nycrc.json**</sub> | ![nyc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nyc.svg) | | |
-| <sub>objectivec</sub> | <sub>`objective-c`</sub> | ![objectivec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivec.svg) | | |
-| <sub>objectivecpp</sub> | <sub>`objective-cpp`</sub> | ![objectivecpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivecpp.svg) | | |
-| <sub>ocaml</sub> | <sub>**.merlin**, `ocaml`, `ocamllex`, `menhir`</sub> | ![ocaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ocaml.svg) | | |
-| <sub>onenote</sub> | <sub>one, onepkg, onetoc, onetoc2, sig</sub> | ![onenote_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_onenote.svg) | | |
-| <sub>opencl</sub> | <sub>cl, opencl</sub> | ![opencl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opencl.svg) | | |
-| <sub>openHAB</sub> | <sub>`openhab`</sub> | ![openHAB_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openHAB.svg) | ![openHAB_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_openHAB.svg) |
-| <sub>org</sub> | <sub>org</sub> | ![org_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_org.svg) | | |
-| <sub>outlook</sub> | <sub>pst, bcmx, otm, msg, oft</sub> | ![outlook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_outlook.svg) | | |
-| <sub>package</sub> | <sub>pkg</sub> | ![package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_package.svg) | | |
-| <sub>paket</sub> | <sub>**paket.dependencies**, **paket.lock**, **paket.references**, **paket.template**, **paket.local**</sub> | ![paket_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_paket.svg) | | |
-| <sub>patch</sub> | <sub>patch</sub> | ![patch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_patch.svg) | | |
-| <sub>pcl</sub> | <sub>pcd</sub> | ![pcl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pcl.svg) | ![pcl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_pcl.svg) |
-| <sub>pdf</sub> | <sub>pdf</sub> | ![pdf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pdf.svg) | | |
-| <sub>pdf2</sub> | <sub>pdf</sub> | ![pdf2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pdf2.svg) | | |
-| <sub>perl</sub> | <sub>`perl`</sub> | ![perl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl.svg) | | |
-| <sub>perl2</sub> | <sub>`perl`</sub> | ![perl2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl2.svg) | | |
-| <sub>perl6</sub> | <sub>`perl6`</sub> | ![perl6_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl6.svg) | | |
-| <sub>pgsql</sub> | <sub>`pgsql`</sub> | ![pgsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pgsql.svg) | | |
-| <sub>photoshop</sub> | <sub>psd</sub> | ![photoshop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_photoshop.svg) | | |
-| <sub>photoshop2</sub> | <sub>psd</sub> | ![photoshop2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_photoshop2.svg) | | |
-| <sub>php</sub> | <sub>php1, php2, php3, php4, php5, php6, phps, phpsa, phpt, phtml, phar, `php`</sub> | ![php_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_php.svg) | | |
-| <sub>php2</sub> | <sub>php1, php2, php3, php4, php5, php6, phps, phpsa, phpt, phtml, phar, `php`</sub> | ![php2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_php2.svg) | | |
-| <sub>php3</sub> | <sub>php1, php2, php3, php4, php5, php6, phps, phpsa, phpt, phtml, phar, `php`</sub> | ![php3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_php3.svg) | | |
-| <sub>phpcsfixer</sub> | <sub>**.php_cs**, **.php_cs.dist**</sub> | ![phpcsfixer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpcsfixer.svg) | | |
-| <sub>phpunit</sub> | <sub>**phpunit**, **phpunit.xml**, **phpunit.xml.dist**</sub> | ![phpunit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpunit.svg) | | |
-| <sub>phraseapp</sub> | <sub>**.phraseapp.yml**</sub> | ![phraseapp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phraseapp.svg) | | |
-| <sub>pip</sub> | <sub>**pipfile**, **pipfile.lock**</sub> | ![pip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pip.svg) | | |
-| <sub>plantuml</sub> | <sub>pu, plantuml, iuml, puml</sub> | ![plantuml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plantuml.svg) | | |
-| <sub>plsql</sub> | <sub>`plsql`, `oracle`</sub> | ![plsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql.svg) | | |
-| <sub>plsql_package</sub> | <sub>pck</sub> | ![plsql_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package.svg) | | |
-| <sub>plsql_package_body</sub> | <sub>pkb</sub> | ![plsql_package_body_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_body.svg) | | |
-| <sub>plsql_package_header</sub> | <sub>pkh</sub> | ![plsql_package_header_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_header.svg) | | |
-| <sub>plsql_package_spec</sub> | <sub>pks</sub> | ![plsql_package_spec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_spec.svg) | | |
-| <sub>poedit</sub> | <sub>po, mo</sub> | ![poedit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_poedit.svg) | | |
-| <sub>polymer</sub> | <sub>`polymer`</sub> | ![polymer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_polymer.svg) | | |
-| <sub>postcss</sub> | <sub>`postcss`</sub> | ![postcss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcss.svg) | | |
-| <sub>postcssconfig</sub> | <sub>**.postcssrc**, **.postcssrc.js**, **postcss.config.js**</sub> | ![postcssconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcssconfig.svg) | | |
-| <sub>powerpoint</sub> | <sub>pot, potx, potm, pps, ppsx, ppsm, ppt, pptx, pptm, pa, ppa, ppam, sldm, sldx</sub> | ![powerpoint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powerpoint.svg) | | |
-| <sub>powershell</sub> | <sub>`powershell`</sub> | ![powershell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powershell.svg) | | |
-| <sub>prettier</sub> | <sub>**.prettierrc**, **.prettierignore**</sub> | ![prettier_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prettier.svg) | ![prettier_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_prettier.svg) |
-| <sub>prettier</sub> | <sub>**prettier.config.js**, **prettier.config.ts**, **prettier.config.coffee**</sub> | ![prettier_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prettier.svg) | ![prettier_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_prettier.svg) |
-| <sub>prettier</sub> | <sub>**.prettierrc.js**, **.prettierrc.json**, **.prettierrc.yml**, **.prettierrc.yaml**</sub> | ![prettier_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prettier.svg) | ![prettier_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_prettier.svg) |
-| <sub>processinglang</sub> | <sub>`pde`</sub> | ![processinglang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_processinglang.svg) | | |
-| <sub>procfile</sub> | <sub>**procfile**</sub> | ![procfile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_procfile.svg) | | |
-| <sub>progress</sub> | <sub>`abl`</sub> | ![progress_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_progress.svg) | | |
-| <sub>prolog</sub> | <sub>pro, P, `prolog`</sub> | ![prolog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prolog.svg) | | |
-| <sub>prometheus</sub> | <sub>`prometheus`</sub> | ![prometheus_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prometheus.svg) | | |
-| <sub>protobuf</sub> | <sub>`proto3`, `proto`</sub> | ![protobuf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_protobuf.svg) | | |
-| <sub>protractor</sub> | <sub>**protractor.conf.js**, **protractor.conf.coffee**, **protractor.conf.ts**</sub> | ![protractor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_protractor.svg) | | |
-| <sub>publisher</sub> | <sub>pub, puz</sub> | ![publisher_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_publisher.svg) | | |
-| <sub>puppet</sub> | <sub>`puppet`</sub> | ![puppet_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_puppet.svg) | | |
-| <sub>pug</sub> | <sub>**.jade-lintrc**, **.pug-lintrc**, **.jade-lint.json**, **.pug-lintrc.js**, **.pug-lintrc.json**, `jade`</sub> | ![pug_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pug.svg) | | |
-| <sub>purescript</sub> | <sub>`purescript`</sub> | ![purescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_purescript.svg) | ![purescript_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_purescript.svg) |
-| <sub>pyret</sub> | <sub>`pyret`</sub> | ![pyret_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyret.svg) | | |
-| <sub>python</sub> | <sub>`python`</sub> | ![python_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_python.svg) | | |
-| <sub>q</sub> | <sub>q</sub> | ![q_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_q.svg) | | |
-| <sub>qlikview</sub> | <sub>qvd, qvw, `qlik`</sub> | ![qlikview_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qlikview.svg) | | |
-| <sub>qsharp</sub> | <sub>`qsharp`</sub> | ![qsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qsharp.svg) | | |
-| <sub>quasar</sub> | <sub>**quasar.conf.js**</sub> | ![quasar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_quasar.svg) | | |
-| <sub>r</sub> | <sub>`r`</sub> | ![r_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_r.svg) | | |
-| <sub>racket</sub> | <sub>`racket`</sub> | ![racket_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_racket.svg) | | |
-| <sub>rails</sub> | <sub></sub> | ![rails_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rails.svg) | | |
-| <sub>rake</sub> | <sub>rake</sub> | ![rake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rake.svg) | | |
-| <sub>rake</sub> | <sub>**rakefile**</sub> | ![rake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rake.svg) | | |
-| <sub>raml</sub> | <sub>`raml`</sub> | ![raml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_raml.svg) | | |
-| <sub>razor</sub> | <sub>`razor`</sub> | ![razor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_razor.svg) | | |
-| <sub>reactjs</sub> | <sub>`javascriptreact`</sub> | ![reactjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactjs.svg) | | |
-| <sub>reacttemplate</sub> | <sub>rt</sub> | ![reacttemplate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reacttemplate.svg) | | |
-| <sub>reactts</sub> | <sub>`typescriptreact`</sub> | ![reactts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactts.svg) | | |
-| <sub>reason</sub> | <sub>`reason`</sub> | ![reason_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reason.svg) | | |
-| <sub>rest</sub> | <sub>`restructuredtext`</sub> | ![rest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rest.svg) | | |
-| <sub>registry</sub> | <sub>reg</sub> | ![registry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_registry.svg) | | |
-| <sub>riot</sub> | <sub>`riot`</sub> | ![riot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_riot.svg) | | |
-| <sub>robotframework</sub> | <sub>`robot`</sub> | ![robotframework_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_robotframework.svg) | | |
-| <sub>robots</sub> | <sub>**robots.txt**</sub> | ![robots_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_robots.svg) | | |
-| <sub>rollup</sub> | <sub>**rollup.config.js**, **rollup.config.ts**</sub> | ![rollup_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rollup.svg) | | |
-| <sub>rproj</sub> | <sub>rproj</sub> | ![rproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rproj.svg) | | |
-| <sub>rspec</sub> | <sub>**.rspec**</sub> | ![rspec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rspec.svg) | | |
-| <sub>rubocop</sub> | <sub>**.rubocop.yml**, **.rubocop_todo.yml**</sub> | ![rubocop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rubocop.svg) | ![rubocop_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_rubocop.svg) |
-| <sub>ruby</sub> | <sub>`ruby`</sub> | ![ruby_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ruby.svg) | | |
-| <sub>rust</sub> | <sub>`rust`</sub> | ![rust_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rust.svg) | | |
-| <sub>saltstack</sub> | <sub>sls</sub> | ![saltstack_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_saltstack.svg) | | |
-| <sub>sass</sub> | <sub>sass</sub> | ![sass_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sass.svg) | | |
-| <sub>sbt</sub> | <sub>`sbt`</sub> | ![sbt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sbt.svg) | | |
-| <sub>scala</sub> | <sub>`scala`</sub> | ![scala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_scala.svg) | | |
-| <sub>script</sub> | <sub>`vbscript`</sub> | ![script_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_script.svg) | | |
-| <sub>scss</sub> | <sub>scssm, `scss`</sub> | ![scss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_scss.svg) | | |
-| <sub>scilab</sub> | <sub>`scilab`</sub> | ![scilab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_scilab.svg) | | |
-| <sub>sdlang</sub> | <sub>`sdl`</sub> | ![sdlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sdlang.svg) | | |
-| <sub>sequelize</sub> | <sub>**.sequelizerc**</sub> | ![sequelize_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sequelize.svg) | | |
-| <sub>shaderlab</sub> | <sub>`shaderlab`</sub> | ![shaderlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shaderlab.svg) | ![shaderlab_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_shaderlab.svg) |
-| <sub>shell</sub> | <sub>fish, `shellscript`</sub> | ![shell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shell.svg) | | |
-| <sub>sketch</sub> | <sub>sketch</sub> | ![sketch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sketch.svg) | | |
-| <sub>slang</sub> | <sub>`slang`</sub> | ![slang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slang.svg) | | |
-| <sub>slice</sub> | <sub>`slice`</sub> | ![slice_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slice.svg) | | |
-| <sub>slim</sub> | <sub>`slim`</sub> | ![slim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slim.svg) | | |
-| <sub>sln</sub> | <sub>sln</sub> | ![sln_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sln.svg) | | |
-| <sub>silverstripe</sub> | <sub>`silverstripe`</sub> | ![silverstripe_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_silverstripe.svg) | | |
-| <sub>skipper</sub> | <sub>eskip, `eskip`</sub> | ![skipper_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_skipper.svg) | | |
-| <sub>smarty</sub> | <sub>`smarty`</sub> | ![smarty_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smarty.svg) | | |
-| <sub>snort</sub> | <sub>`snort`</sub> | ![snort_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snort.svg) | | |
-| <sub>snyk</sub> | <sub>**.snyk**</sub> | ![snyk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snyk.svg) | | |
-| <sub>solidarity</sub> | <sub>**.solidarity**, **.solidarity.json**</sub> | ![solidarity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_solidarity.svg) | | |
-| <sub>solidity</sub> | <sub>`solidity`</sub> | ![solidity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_solidity.svg) | ![solidity_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_solidity.svg) |
-| <sub>source</sub> | <sub></sub> | ![source_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_source.svg) | | |
-| <sub>sqf</sub> | <sub>`sqf`</sub> | ![sqf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqf.svg) | | |
-| <sub>sql</sub> | <sub>`sql`</sub> | ![sql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sql.svg) | | |
-| <sub>sqlite</sub> | <sub>sqlite, sqlite3, db3</sub> | ![sqlite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqlite.svg) | | |
-| <sub>squirrel</sub> | <sub>`squirrel`</sub> | ![squirrel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_squirrel.svg) | | |
-| <sub>sss</sub> | <sub>sss</sub> | ![sss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sss.svg) | | |
-| <sub>stata</sub> | <sub>dta, `stata`</sub> | ![stata_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stata.svg) | | |
-| <sub>style</sub> | <sub></sub> | ![style_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_style.svg) | | |
-| <sub>stylelint</sub> | <sub>**.stylelintrc**, **.stylelintignore**, **.stylelintcache**, **stylelint.config.js**, **stylelint.config.json**, **stylelint.config.yaml**, **stylelint.config.yml**, **stylelint.config.ts**, **.stylelintrc.js**, **.stylelintrc.json**, **.stylelintrc.yaml**, **.stylelintrc.yml**, **.stylelintrc.ts**</sub> | ![stylelint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stylelint.svg) | ![stylelint_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_stylelint.svg) |
-| <sub>stylable</sub> | <sub>`stylable`</sub> | ![stylable_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stylable.svg) | | |
-| <sub>stylus</sub> | <sub>`stylus`</sub> | ![stylus_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stylus.svg) | ![stylus_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_stylus.svg) |
-| <sub>storyboard</sub> | <sub>storyboard</sub> | ![storyboard_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_storyboard.svg) | | |
-| <sub>storybook</sub> | <sub></sub> | ![storybook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_storybook.svg) | | |
-| <sub>subversion</sub> | <sub>**.svnignore**</sub> | ![subversion_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_subversion.svg) | | |
-| <sub>svg</sub> | <sub>svg</sub> | ![svg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svg.svg) | | |
-| <sub>swagger</sub> | <sub>`Swagger`, `swagger`</sub> | ![swagger_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swagger.svg) | | |
-| <sub>swift</sub> | <sub>**package.pins**, `swift`</sub> | ![swift_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swift.svg) | | |
-| <sub>swig</sub> | <sub>`swig`</sub> | ![swig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swig.svg) | | |
-| <sub>symfony</sub> | <sub>**symfony.lock**</sub> | ![symfony_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_symfony.svg) | ![symfony_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_symfony.svg) |
-| <sub>systemverilog</sub> | <sub>`systemverilog`</sub> | ![systemverilog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_systemverilog.svg) | ![systemverilog_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_systemverilog.svg) |
-| <sub>t4tt</sub> | <sub>`t4`</sub> | ![t4tt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_t4tt.svg) | | |
-| <sub>tcl</sub> | <sub>tcl, exp</sub> | ![tcl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tcl.svg) | | |
-| <sub>terraform</sub> | <sub>tfstate, `terraform`</sub> | ![terraform_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_terraform.svg) | | |
-| <sub>test</sub> | <sub>tst</sub> | ![test_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_test.svg) | | |
-| <sub>testjs</sub> | <sub></sub> | ![testjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_testjs.svg) | ![testjs_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_testjs.svg) |
-| <sub>testts</sub> | <sub></sub> | ![testts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_testts.svg) | | |
-| <sub>tex</sub> | <sub>texi, `tex`, `latex`, `bibtex`, `doctex`</sub> | ![tex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tex.svg) | ![tex_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_tex.svg) |
-| <sub>text</sub> | <sub>csv, `plaintext`</sub> | ![text_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_text.svg) | | |
-| <sub>textile</sub> | <sub>`textile`</sub> | ![textile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_textile.svg) | | |
-| <sub>tfs</sub> | <sub>**.tfignore**</sub> | ![tfs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tfs.svg) | | |
-| <sub>todo</sub> | <sub>todo</sub> | ![todo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_todo.svg) | ![todo_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_todo.svg) |
-| <sub>toml</sub> | <sub>`toml`</sub> | ![toml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toml.svg) | | |
-| <sub>travis</sub> | <sub>**.travis.yml**</sub> | ![travis_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_travis.svg) | | |
-| <sub>tsconfig</sub> | <sub>**tsconfig.json**, **tsconfig.app.json**, **tsconfig.spec.json**, **tsconfig.e2e.json**, **tsconfig.base.json**, **tsconfig.common.json**, **tsconfig.dev.json**, **tsconfig.development.json**, **tsconfig.staging.json**, **tsconfig.test.json**, **tsconfig.prod.json**, **tsconfig.production.json**</sub> | ![tsconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tsconfig.svg) | | |
-| <sub>tslint</sub> | <sub>**tslint.json**, **tslint.yaml**, **tslint.yml**</sub> | ![tslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tslint.svg) | | |
-| <sub>twig</sub> | <sub>`twig`</sub> | ![twig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_twig.svg) | | |
-| <sub>typescript</sub> | <sub>`typescript`</sub> | ![typescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescript.svg) | | |
-| <sub>typescript_official</sub> | <sub>`typescript`</sub> | ![typescript_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescript_official.svg) | | |
-| <sub>typescriptdef</sub> | <sub>d.ts</sub> | ![typescriptdef_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescriptdef.svg) | | |
-| <sub>typescriptdef_official</sub> | <sub>d.ts</sub> | ![typescriptdef_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescriptdef_official.svg) | | |
-| <sub>typo3</sub> | <sub>`typoscript`</sub> | ![typo3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typo3.svg) | | |
-| <sub>vagrant</sub> | <sub>**vagrantfile**</sub> | ![vagrant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vagrant.svg) | | |
-| <sub>vala</sub> | <sub>vala</sub> | ![vala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vala.svg) | | |
-| <sub>vapi</sub> | <sub>vapi</sub> | ![vapi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vapi.svg) | | |
-| <sub>vash</sub> | <sub>vash</sub> | ![vash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vash.svg) | ![vash_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vash.svg) |
-| <sub>vb</sub> | <sub>`vb`</sub> | ![vb_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vb.svg) | | |
-| <sub>vba</sub> | <sub>`vba`</sub> | ![vba_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vba.svg) | | |
-| <sub>vbhtml</sub> | <sub>vbhtml</sub> | ![vbhtml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vbhtml.svg) | | |
-| <sub>vbproj</sub> | <sub>vbproj</sub> | ![vbproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vbproj.svg) | | |
-| <sub>vcxproj</sub> | <sub>vcxproj</sub> | ![vcxproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vcxproj.svg) | | |
-| <sub>velocity</sub> | <sub>`velocity`</sub> | ![velocity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_velocity.svg) | | |
-| <sub>verilog</sub> | <sub>`verilog`</sub> | ![verilog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_verilog.svg) | | |
-| <sub>vhdl</sub> | <sub>`vhdl`</sub> | ![vhdl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vhdl.svg) | | |
-| <sub>video</sub> | <sub>3g2, 3gp, asf, amv, avi, divx, qt, f4a, f4b, f4p, f4v, flv, m2v, m4v, mkv, mk3d, mov, mp2, mp4, mpe, mpeg, mpeg2, mpg, mpv, nsv, ogv, rm, rmvb, svi, vob, webm, wmv</sub> | ![video_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_video.svg) | | |
-| <sub>view</sub> | <sub></sub> | ![view_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_view.svg) | | |
-| <sub>vim</sub> | <sub>**.vimrc**, **.gvimrc**, `viml`</sub> | ![vim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vim.svg) | | |
-| <sub>volt</sub> | <sub>`volt`</sub> | ![volt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_volt.svg) | | |
-| <sub>vscode</sub> | <sub>**.vscodeignore**, **launch.json**, **tasks.json**, **vscodeignore.json**</sub> | ![vscode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vscode.svg) | | |
-| <sub>vscode2</sub> | <sub>**.vscodeignore**, **launch.json**, **tasks.json**, **vscodeignore.json**</sub> | ![vscode2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vscode2.svg) | | |
-| <sub>vsix</sub> | <sub>vsix</sub> | ![vsix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vsix.svg) | ![vsix_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vsix.svg) |
-| <sub>vue</sub> | <sub>`vue`</sub> | ![vue_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vue.svg) | | |
-| <sub>wallaby</sub> | <sub>**wallaby.json**, **wallaby.js**, **wallaby.ts**, **wallaby.coffee**, **wallaby.conf.json**, **wallaby.conf.js**, **wallaby.conf.ts**, **wallaby.conf.coffee**, **.wallaby.json**, **.wallaby.js**, **.wallaby.ts**, **.wallaby.coffee**, **.wallaby.conf.json**, **.wallaby.conf.js**, **.wallaby.conf.ts**, **.wallaby.conf.coffee**</sub> | ![wallaby_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wallaby.svg) | | |
-| <sub>watchmanconfig</sub> | <sub>**.watchmanconfig**</sub> | ![watchmanconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_watchmanconfig.svg) | | |
-| <sub>webpack</sub> | <sub>**webpack.base.conf.js**, **webpack.base.conf.coffee**, **webpack.base.conf.ts**, **webpack.common.js**, **webpack.common.coffee**, **webpack.common.ts**, **webpack.config.js**, **webpack.config.coffee**, **webpack.config.ts**, **webpack.config.base.js**, **webpack.config.base.coffee**, **webpack.config.base.ts**, **webpack.config.common.js**, **webpack.config.common.coffee**, **webpack.config.common.ts**, **webpack.config.dev.js**, **webpack.config.dev.coffee**, **webpack.config.dev.ts**, **webpack.config.development.js**, **webpack.config.development.coffee**, **webpack.config.development.ts**, **webpack.config.staging.js**, **webpack.config.staging.coffee**, **webpack.config.staging.ts**, **webpack.config.test.js**, **webpack.config.test.coffee**, **webpack.config.test.ts**, **webpack.config.prod.js**, **webpack.config.prod.coffee**, **webpack.config.prod.ts**, **webpack.config.production.js**, **webpack.config.production.coffee**, **webpack.config.production.ts**, **webpack.config.babel.js**, **webpack.config.babel.coffee**, **webpack.config.babel.ts**, **webpack.config.base.babel.js**, **webpack.config.base.babel.coffee**, **webpack.config.base.babel.ts**, **webpack.config.common.babel.js**, **webpack.config.common.babel.coffee**, **webpack.config.common.babel.ts**, **webpack.config.dev.babel.js**, **webpack.config.dev.babel.coffee**, **webpack.config.dev.babel.ts**, **webpack.config.development.babel.js**, **webpack.config.development.babel.coffee**, **webpack.config.development.babel.ts**, **webpack.config.staging.babel.js**, **webpack.config.staging.babel.coffee**, **webpack.config.staging.babel.ts**, **webpack.config.test.babel.js**, **webpack.config.test.babel.coffee**, **webpack.config.test.babel.ts**, **webpack.config.prod.babel.js**, **webpack.config.prod.babel.coffee**, **webpack.config.prod.babel.ts**, **webpack.config.production.babel.js**, **webpack.config.production.babel.coffee**, **webpack.config.production.babel.ts**, **webpack.dev.js**, **webpack.dev.coffee**, **webpack.dev.ts**, **webpack.dev.conf.js**, **webpack.dev.conf.coffee**, **webpack.dev.conf.ts**, **webpack.prod.js**, **webpack.prod.coffee**, **webpack.prod.ts**, **webpack.prod.conf.js**, **webpack.prod.conf.coffee**, **webpack.prod.conf.ts**, **webpack.mix.js**, **webpack.mix.coffee**, **webpack.mix.ts**, **webpack.test.conf.js**, **webpack.test.conf.coffee**, **webpack.test.conf.ts**</sub> | ![webpack_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_webpack.svg) | | |
-| <sub>wercker</sub> | <sub>**wercker.yml**</sub> | ![wercker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wercker.svg) | | |
-| <sub>wolfram</sub> | <sub>`wolfram`</sub> | ![wolfram_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wolfram.svg) | | |
-| <sub>word</sub> | <sub>doc, docx, docm, dot, dotx, dotm, wll</sub> | ![word_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_word.svg) | | |
-| <sub>wurst</sub> | <sub>`wurstlang`, `wurst`</sub> | ![wurst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wurst.svg) | | |
-| <sub>wxml</sub> | <sub>wxml</sub> | ![wxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxml.svg) | | |
-| <sub>wxss</sub> | <sub>wxss</sub> | ![wxss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxss.svg) | | |
-| <sub>xcode</sub> | <sub>xcodeproj</sub> | ![xcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xcode.svg) | | |
-| <sub>xib</sub> | <sub>xib</sub> | ![xib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xib.svg) | | |
-| <sub>xliff</sub> | <sub>xliff, xlf</sub> | ![xliff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xliff.svg) | | |
-| <sub>xml</sub> | <sub>pex, tmlanguage, `xml`</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
-| <sub>xsl</sub> | <sub>`xsl`</sub> | ![xsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xsl.svg) | | |
-| <sub>yaml</sub> | <sub>`yaml`, `yaml-tmlanguage`</sub> | ![yaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yaml.svg) | ![yaml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_yaml.svg) |
-| <sub>yamllint</sub> | <sub>**.yamllint**</sub> | ![yamllint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yamllint.svg) | | |
-| <sub>yang</sub> | <sub>`yang`</sub> | ![yang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yang.svg) | | |
-| <sub>yarn</sub> | <sub>**yarn.lock**, **.yarnrc**, **.yarnclean**, **.yarn-integrity**, **.yarn-metadata.json**, **.yarnignore**</sub> | ![yarn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yarn.svg) | | |
-| <sub>yeoman</sub> | <sub>**.yo-rc.json**</sub> | ![yeoman_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yeoman.svg) | | |
-| <sub>zip</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2</sub> | ![zip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip.svg) | | |
-| <sub>zip2</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2</sub> | ![zip2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip2.svg) | | |
+| <sub>[file](#file)</sub> | <sub></sub> | ![file_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_file.svg) | |
+| <sub>[access](#access)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access.svg) | | |
+| <sub>[actionscript](#actionscript)</sub> | <sub>`nextgenas`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | | |
+| <sub>[ai](#ai)</sub> | <sub>ai</sub> | ![ai_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai.svg) | | |
+| <sub>[ai2](#ai2)</sub> | <sub>ai</sub> | ![ai2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai2.svg) | | |
+| <sub>[al](#al)</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
+| <sub>[angular](#angular)</sub> | <sub>**.angular-cli.json**, **angular-cli.json**, **angular.json**, **.angular.json**</sub> | ![angular_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_angular.svg) | | |
+| <sub>[ng_component_ts](#ng_component_ts)</sub> | <sub>component.ts</sub> | ![ng_component_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_ts.svg) | | |
+| <sub>[ng_component_js](#ng_component_js)</sub> | <sub>component.js</sub> | ![ng_component_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_js.svg) | | |
+| <sub>[ng_controller_ts](#ng_controller_ts)</sub> | <sub>controller.ts</sub> | ![ng_controller_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_controller_ts.svg) | | |
+| <sub>[ng_controller_js](#ng_controller_js)</sub> | <sub>controller.js</sub> | ![ng_controller_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_controller_js.svg) | | |
+| <sub>[ng_directive_ts](#ng_directive_ts)</sub> | <sub>directive.ts</sub> | ![ng_directive_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_directive_ts.svg) | | |
+| <sub>[ng_directive_js](#ng_directive_js)</sub> | <sub>directive.js</sub> | ![ng_directive_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_directive_js.svg) | | |
+| <sub>[ng_guard_ts](#ng_guard_ts)</sub> | <sub>guard.ts</sub> | ![ng_guard_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_guard_ts.svg) | | |
+| <sub>[ng_guard_js](#ng_guard_js)</sub> | <sub>guard.js</sub> | ![ng_guard_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_guard_js.svg) | | |
+| <sub>[ng_module_ts](#ng_module_ts)</sub> | <sub>module.ts</sub> | ![ng_module_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_module_ts.svg) | | |
+| <sub>[ng_module_js](#ng_module_js)</sub> | <sub>module.js</sub> | ![ng_module_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_module_js.svg) | | |
+| <sub>[ng_pipe_ts](#ng_pipe_ts)</sub> | <sub>pipe.ts</sub> | ![ng_pipe_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_pipe_ts.svg) | | |
+| <sub>[ng_pipe_js](#ng_pipe_js)</sub> | <sub>pipe.js</sub> | ![ng_pipe_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_pipe_js.svg) | | |
+| <sub>[ng_routing_ts](#ng_routing_ts)</sub> | <sub>routing.ts</sub> | ![ng_routing_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_ts.svg) | | |
+| <sub>[ng_routing_js](#ng_routing_js)</sub> | <sub>routing.js</sub> | ![ng_routing_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_js.svg) | | |
+| <sub>[ng_routing_ts](#ng_routing_ts)</sub> | <sub>**app-routing.module.ts**</sub> | ![ng_routing_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_ts.svg) | | |
+| <sub>[ng_routing_js](#ng_routing_js)</sub> | <sub>**app-routing.module.js**</sub> | ![ng_routing_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_js.svg) | | |
+| <sub>[ng_smart_component_ts](#ng_smart_component_ts)</sub> | <sub>page.ts, container.ts</sub> | ![ng_smart_component_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_smart_component_ts.svg) | | |
+| <sub>[ng_smart_component_js](#ng_smart_component_js)</sub> | <sub>page.js, container.js</sub> | ![ng_smart_component_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_smart_component_js.svg) | | |
+| <sub>[ng_service_ts](#ng_service_ts)</sub> | <sub>service.ts</sub> | ![ng_service_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_ts.svg) | | |
+| <sub>[ng_service_js](#ng_service_js)</sub> | <sub>service.js</sub> | ![ng_service_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_js.svg) | | |
+| <sub>[ng_interceptor_ts](#ng_interceptor_ts)</sub> | <sub>interceptor.ts</sub> | ![ng_interceptor_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_interceptor_ts.svg) | | |
+| <sub>[ng_interceptor_js](#ng_interceptor_js)</sub> | <sub>interceptor.js</sub> | ![ng_interceptor_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_interceptor_js.svg) | | |
+| <sub>[ng_component_ts2](#ng_component_ts2)</sub> | <sub>component.ts</sub> | ![ng_component_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_ts2.svg) | | |
+| <sub>[ng_component_js2](#ng_component_js2)</sub> | <sub>component.js</sub> | ![ng_component_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_js2.svg) | | |
+| <sub>[ng_directive_ts2](#ng_directive_ts2)</sub> | <sub>directive.ts</sub> | ![ng_directive_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_directive_ts2.svg) | | |
+| <sub>[ng_directive_js2](#ng_directive_js2)</sub> | <sub>directive.js</sub> | ![ng_directive_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_directive_js2.svg) | | |
+| <sub>[ng_module_ts2](#ng_module_ts2)</sub> | <sub>module.ts</sub> | ![ng_module_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_module_ts2.svg) | | |
+| <sub>[ng_module_js2](#ng_module_js2)</sub> | <sub>module.js</sub> | ![ng_module_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_module_js2.svg) | | |
+| <sub>[ng_pipe_ts2](#ng_pipe_ts2)</sub> | <sub>pipe.ts</sub> | ![ng_pipe_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_pipe_ts2.svg) | | |
+| <sub>[ng_pipe_js2](#ng_pipe_js2)</sub> | <sub>pipe.js</sub> | ![ng_pipe_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_pipe_js2.svg) | | |
+| <sub>[ng_routing_ts2](#ng_routing_ts2)</sub> | <sub>routing.ts</sub> | ![ng_routing_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_ts2.svg) | | |
+| <sub>[ng_routing_js2](#ng_routing_js2)</sub> | <sub>routing.js</sub> | ![ng_routing_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_js2.svg) | | |
+| <sub>[ng_routing_ts2](#ng_routing_ts2)</sub> | <sub>**app-routing.module.ts**</sub> | ![ng_routing_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_ts2.svg) | | |
+| <sub>[ng_routing_js2](#ng_routing_js2)</sub> | <sub>**app-routing.module.js**</sub> | ![ng_routing_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_routing_js2.svg) | | |
+| <sub>[ng_smart_component_ts2](#ng_smart_component_ts2)</sub> | <sub>page.ts, container.ts</sub> | ![ng_smart_component_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_smart_component_ts2.svg) | | |
+| <sub>[ng_smart_component_js2](#ng_smart_component_js2)</sub> | <sub>page.js, container.js</sub> | ![ng_smart_component_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_smart_component_js2.svg) | | |
+| <sub>[ng_service_ts2](#ng_service_ts2)</sub> | <sub>service.ts</sub> | ![ng_service_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_ts2.svg) | | |
+| <sub>[ng_service_js2](#ng_service_js2)</sub> | <sub>service.js</sub> | ![ng_service_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_js2.svg) | | |
+| <sub>[ansible](#ansible)</sub> | <sub>`ansible`</sub> | ![ansible_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ansible.svg) | | |
+| <sub>[antlr](#antlr)</sub> | <sub>`antlr`</sub> | ![antlr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_antlr.svg) | | |
+| <sub>[anyscript](#anyscript)</sub> | <sub>`anyscript`</sub> | ![anyscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_anyscript.svg) | | |
+| <sub>[apache](#apache)</sub> | <sub>`apacheconf`</sub> | ![apache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apache.svg) | | |
+| <sub>[apex](#apex)</sub> | <sub>`apex`</sub> | ![apex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apex.svg) | | |
+| <sub>[apib](#apib)</sub> | <sub>`apiblueprint`</sub> | ![apib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apib.svg) | | |
+| <sub>[applescript](#applescript)</sub> | <sub>`applescript`</sub> | ![applescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_applescript.svg) | | |
+| <sub>[appveyor](#appveyor)</sub> | <sub>**appveyor.yml**, **.appveyor.yml**</sub> | ![appveyor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_appveyor.svg) | | |
+| <sub>[arduino](#arduino)</sub> | <sub>ino, pde</sub> | ![arduino_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_arduino.svg) | | |
+| <sub>[asp](#asp)</sub> | <sub>`asp`, `asp (html)`</sub> | ![asp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_asp.svg) | | |
+| <sub>[aspx](#aspx)</sub> | <sub>aspx, ascx</sub> | ![aspx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aspx.svg) | | |
+| <sub>[assembly](#assembly)</sub> | <sub>`arm`, `asm`</sub> | ![assembly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_assembly.svg) | | |
+| <sub>[audio](#audio)</sub> | <sub>aac, act, aiff, amr, ape, au, dct, dss, dvf, flac, gsm, iklax, ivs, m4a, m4b, m4p, mmf, mogg, mp3, mpc, msv, oga, ogg, opus, ra, raw, tta, vox, wav, wma</sub> | ![audio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_audio.svg) | | |
+| <sub>[aurelia](#aurelia)</sub> | <sub>**aurelia.json**</sub> | ![aurelia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aurelia.svg) | | |
+| <sub>[autohotkey](#autohotkey)</sub> | <sub>`ahk`</sub> | ![autohotkey_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autohotkey.svg) | | |
+| <sub>[autoit](#autoit)</sub> | <sub>`autoit`</sub> | ![autoit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autoit.svg) | | |
+| <sub>[avro](#avro)</sub> | <sub>`avro`</sub> | ![avro_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_avro.svg) | | |
+| <sub>[aws](#aws)</sub> | <sub></sub> | ![aws_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aws.svg) | | |
+| <sub>[babel](#babel)</sub> | <sub>**.babelrc**, **babelrc.js**, **babel.config.js**</sub> | ![babel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel.svg) | ![babel_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel.svg) |
+| <sub>[babel2](#babel2)</sub> | <sub>**.babelrc**, **babelrc.js**, **babel.config.js**</sub> | ![babel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel2.svg) | ![babel2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel2.svg) |
+| <sub>[bat](#bat)</sub> | <sub>`bat`</sub> | ![bat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bat.svg) | | |
+| <sub>[bazaar](#bazaar)</sub> | <sub>**.bzrignore**</sub> | ![bazaar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazaar.svg) | | |
+| <sub>[bazel](#bazel)</sub> | <sub>`bazel`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
+| <sub>[binary](#binary)</sub> | <sub>a, app, bin, cmo, cmx, cma, cmxa, cmi, dll, exe, hl, ilk, lib, n, ndll, o, obj, pyc, pyd, pyo, pdb, scpt, scptd, so</sub> | ![binary_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_binary.svg) | | |
+| <sub>[bithound](#bithound)</sub> | <sub>**.bithoundrc**</sub> | ![bithound_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bithound.svg) | | |
+| <sub>[blade](#blade)</sub> | <sub>`blade`, `laravel-blade`</sub> | ![blade_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_blade.svg) | | |
+| <sub>[bolt](#bolt)</sub> | <sub>`bolt`</sub> | ![bolt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bolt.svg) | | |
+| <sub>[bower](#bower)</sub> | <sub>**.bowerrc**, **bower.json**</sub> | ![bower_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bower.svg) | | |
+| <sub>[browserslist](#browserslist)</sub> | <sub>**.browserslistrc**, **browserslist**</sub> | ![browserslist_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_browserslist.svg) | | |
+| <sub>[buckbuild](#buckbuild)</sub> | <sub>**.buckconfig**</sub> | ![buckbuild_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_buckbuild.svg) | | |
+| <sub>[bundler](#bundler)</sub> | <sub>gemfile, gemfile.lock</sub> | ![bundler_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bundler.svg) | | |
+| <sub>[bundler](#bundler)</sub> | <sub>**gemfile**, **gemfile.lock**</sub> | ![bundler_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bundler.svg) | | |
+| <sub>[c](#c)</sub> | <sub>`c`</sub> | ![c_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c.svg) | | |
+| <sub>[c2](#c2)</sub> | <sub>`c`</sub> | ![c2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c2.svg) | | |
+| <sub>[c_al](#c_al)</sub> | <sub>`c-al`</sub> | ![c_al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c_al.svg) | | |
+| <sub>[cabal](#cabal)</sub> | <sub>`cabal`</sub> | ![cabal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cabal.svg) | | |
+| <sub>[cake](#cake)</sub> | <sub>cake</sub> | ![cake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cake.svg) | | |
+| <sub>[cakephp](#cakephp)</sub> | <sub></sub> | ![cakephp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cakephp.svg) | | |
+| <sub>[cargo](#cargo)</sub> | <sub>**cargo.toml**, **cargo.lock**</sub> | ![cargo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cargo.svg) | | |
+| <sub>[cert](#cert)</sub> | <sub>csr, crt, cer, der, pfx, p12, p7b, p7r, src, crl, sst, stl</sub> | ![cert_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cert.svg) | | |
+| <sub>[cf](#cf)</sub> | <sub>lucee, `cfml`, `lang-cfml`</sub> | ![cf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cf.svg) | | |
+| <sub>[cf2](#cf2)</sub> | <sub>lucee, `cfml`, `lang-cfml`</sub> | ![cf2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cf2.svg) | | |
+| <sub>[cfc](#cfc)</sub> | <sub>`cfc`</sub> | ![cfc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfc.svg) | | |
+| <sub>[cfc2](#cfc2)</sub> | <sub>`cfc`</sub> | ![cfc2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfc2.svg) | | |
+| <sub>[cfm](#cfm)</sub> | <sub>`cfmhtml`</sub> | ![cfm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfm.svg) | | |
+| <sub>[cfm2](#cfm2)</sub> | <sub>`cfmhtml`</sub> | ![cfm2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfm2.svg) | | |
+| <sub>[cheader](#cheader)</sub> | <sub>h</sub> | ![cheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cheader.svg) | | |
+| <sub>[chef](#chef)</sub> | <sub>**chefignore**, **berksfile**, **berksfile.lock**, **policyfile**</sub> | ![chef_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_chef.svg) | | |
+| <sub>[class](#class)</sub> | <sub>class</sub> | ![class_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_class.svg) | | |
+| <sub>[circleci](#circleci)</sub> | <sub>**circle.yml**</sub> | ![circleci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_circleci.svg) | ![circleci_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_circleci.svg) |
+| <sub>[clojure](#clojure)</sub> | <sub>cjm, cljc, `clojure`</sub> | ![clojure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clojure.svg) | | |
+| <sub>[cloudfoundry](#cloudfoundry)</sub> | <sub>**.cfignore**</sub> | ![cloudfoundry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cloudfoundry.svg) | ![cloudfoundry_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_cloudfoundry.svg) |
+| <sub>[cmake](#cmake)</sub> | <sub>`cmake`, `cmake-cache`</sub> | ![cmake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cmake.svg) | | |
+| <sub>[cobol](#cobol)</sub> | <sub>`cobol`</sub> | ![cobol_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cobol.svg) | | |
+| <sub>[codacy](#codacy)</sub> | <sub>**.codacy.yml**, **.codacy.yaml**</sub> | ![codacy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codacy.svg) | ![codacy_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_codacy.svg) |
+| <sub>[codeclimate](#codeclimate)</sub> | <sub>**.codeclimate.yml**</sub> | ![codeclimate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeclimate.svg) | ![codeclimate_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_codeclimate.svg) |
+| <sub>[codecov](#codecov)</sub> | <sub>**codecov.yml**, **.codecov.yml**</sub> | ![codecov_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codecov.svg) | | |
+| <sub>[codekit](#codekit)</sub> | <sub>kit</sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | | |
+| <sub>[codekit](#codekit)</sub> | <sub>**config.codekit**, **config.codekit2**, **config.codekit3**</sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | | |
+| <sub>[coffeelint](#coffeelint)</sub> | <sub>**coffeelint.json**, **.coffeelintignore**</sub> | ![coffeelint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeelint.svg) | | |
+| <sub>[coffeescript](#coffeescript)</sub> | <sub>`coffeescript`</sub> | ![coffeescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeescript.svg) | | |
+| <sub>[conan](#conan)</sub> | <sub>**conanfile.txt**, **conanfile.py**</sub> | ![conan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_conan.svg) | | |
+| <sub>[config](#config)</sub> | <sub>`properties`, `dotenv`</sub> | ![config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_config.svg) | ![config_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_config.svg) |
+| <sub>[compass](#compass)</sub> | <sub></sub> | ![compass_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_compass.svg) | | |
+| <sub>[composer](#composer)</sub> | <sub>**composer.json**, **composer.lock**</sub> | ![composer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_composer.svg) | | |
+| <sub>[coveralls](#coveralls)</sub> | <sub>**.coveralls.yml**</sub> | ![coveralls_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coveralls.svg) | | |
+| <sub>[cpp](#cpp)</sub> | <sub>`cpp`</sub> | ![cpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp.svg) | | |
+| <sub>[cpp2](#cpp2)</sub> | <sub>`cpp`</sub> | ![cpp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp2.svg) | | |
+| <sub>[cppheader](#cppheader)</sub> | <sub>hpp</sub> | ![cppheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cppheader.svg) | | |
+| <sub>[crowdin](#crowdin)</sub> | <sub>**crowdin.yml**</sub> | ![crowdin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crowdin.svg) | | |
+| <sub>[crystal](#crystal)</sub> | <sub>`crystal`</sub> | ![crystal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crystal.svg) | ![crystal_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_crystal.svg) |
+| <sub>[csharp](#csharp)</sub> | <sub>csx, `csharp`</sub> | ![csharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csharp.svg) | | |
+| <sub>[csproj](#csproj)</sub> | <sub>csproj</sub> | ![csproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csproj.svg) | | |
+| <sub>[css](#css)</sub> | <sub>`css`</sub> | ![css_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_css.svg) | | |
+| <sub>[csslint](#csslint)</sub> | <sub>**.csslintrc**</sub> | ![csslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csslint.svg) | | |
+| <sub>[cssmap](#cssmap)</sub> | <sub>css.map</sub> | ![cssmap_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cssmap.svg) | | |
+| <sub>[cucumber](#cucumber)</sub> | <sub>`feature`</sub> | ![cucumber_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cucumber.svg) | | |
+| <sub>[cython](#cython)</sub> | <sub>`cython`</sub> | ![cython_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cython.svg) | | |
+| <sub>[cypress](#cypress)</sub> | <sub>**cypress.json**, **cypress.env.json**</sub> | ![cypress_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cypress.svg) | | |
+| <sub>[cvs](#cvs)</sub> | <sub>**.cvsignore**</sub> | ![cvs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cvs.svg) | | |
+| <sub>[dal](#dal)</sub> | <sub>`dal`</sub> | ![dal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dal.svg) | | |
+| <sub>[darcs](#darcs)</sub> | <sub>**.boringignore**</sub> | ![darcs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_darcs.svg) | | |
+| <sub>[dartlang](#dartlang)</sub> | <sub>`dart`</sub> | ![dartlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dartlang.svg) | | |
+| <sub>[db](#db)</sub> | <sub>db</sub> | ![db_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_db.svg) | ![db_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_db.svg) |
+| <sub>[dependencies](#dependencies)</sub> | <sub>**dependencies.yml**</sub> | ![dependencies_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dependencies.svg) | | |
+| <sub>[delphi](#delphi)</sub> | <sub>`pascal`, `objectpascal`</sub> | ![delphi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_delphi.svg) | | |
+| <sub>[django](#django)</sub> | <sub>djt</sub> | ![django_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_django.svg) | | |
+| <sub>[dlang](#dlang)</sub> | <sub>`d`, `dscript`, `dml`, `diet`</sub> | ![dlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dlang.svg) | | |
+| <sub>[diff](#diff)</sub> | <sub>`diff`</sub> | ![diff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_diff.svg) | | |
+| <sub>[docker](#docker)</sub> | <sub>**.dockerignore**, **docker-compose.yml**, **docker-compose.ci-build.yml**, **docker-compose.override.yml**, **docker-compose.vs.debug.yml**, **docker-compose.vs.release.yml**, **docker-cloud.yml**, `dockerfile`</sub> | ![docker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docker.svg) | | |
+| <sub>[docker2](#docker2)</sub> | <sub>**.dockerignore**, **docker-compose.yml**, **docker-compose.ci-build.yml**, **docker-compose.override.yml**, **docker-compose.vs.debug.yml**, **docker-compose.vs.release.yml**, **docker-cloud.yml**, `dockerfile`</sub> | ![docker2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docker2.svg) | | |
+| <sub>[dockertest](#dockertest)</sub> | <sub>**docker-compose.test.yml**</sub> | ![dockertest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dockertest.svg) | | |
+| <sub>[dockertest2](#dockertest2)</sub> | <sub>**docker-compose.test.yml**</sub> | ![dockertest2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dockertest2.svg) | | |
+| <sub>[docpad](#docpad)</sub> | <sub>eco</sub> | ![docpad_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docpad.svg) | ![docpad_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_docpad.svg) |
+| <sub>[doxygen](#doxygen)</sub> | <sub>`doxygen`</sub> | ![doxygen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_doxygen.svg) | | |
+| <sub>[drone](#drone)</sub> | <sub>**.drone.yml**, **.drone.yml.sig**</sub> | ![drone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_drone.svg) | ![drone_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_drone.svg) |
+| <sub>[drools](#drools)</sub> | <sub>`drools`</sub> | ![drools_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_drools.svg) | | |
+| <sub>[dustjs](#dustjs)</sub> | <sub>`dustjs`</sub> | ![dustjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dustjs.svg) | | |
+| <sub>[dylan](#dylan)</sub> | <sub>`dylan`, `dylan-lid`</sub> | ![dylan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dylan.svg) | | |
+| <sub>[editorconfig](#editorconfig)</sub> | <sub>**.editorconfig**</sub> | ![editorconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_editorconfig.svg) | | |
+| <sub>[edge](#edge)</sub> | <sub>`edge`</sub> | ![edge_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge.svg) | | |
+| <sub>[edge2](#edge2)</sub> | <sub>`edge`</sub> | ![edge2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge2.svg) | | |
+| <sub>[eex](#eex)</sub> | <sub>`eex`, `html-eex`</sub> | ![eex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eex.svg) | | |
+| <sub>[ejs](#ejs)</sub> | <sub>ejs</sub> | ![ejs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ejs.svg) | | |
+| <sub>[elastic](#elastic)</sub> | <sub>`es`</sub> | ![elastic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elastic.svg) | | |
+| <sub>[elasticbeanstalk](#elasticbeanstalk)</sub> | <sub></sub> | ![elasticbeanstalk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elasticbeanstalk.svg) | | |
+| <sub>[elixir](#elixir)</sub> | <sub>`elixir`</sub> | ![elixir_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elixir.svg) | | |
+| <sub>[elm](#elm)</sub> | <sub>**elm-package.json**, `elm`</sub> | ![elm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elm.svg) | | |
+| <sub>[elm2](#elm2)</sub> | <sub>**elm-package.json**, `elm`</sub> | ![elm2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elm2.svg) | | |
+| <sub>[emacs](#emacs)</sub> | <sub>el, elc</sub> | ![emacs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_emacs.svg) | | |
+| <sub>[ember](#ember)</sub> | <sub>**.ember-cli**</sub> | ![ember_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ember.svg) | | |
+| <sub>[ensime](#ensime)</sub> | <sub>ensime</sub> | ![ensime_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ensime.svg) | | |
+| <sub>[eps](#eps)</sub> | <sub>eps</sub> | ![eps_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eps.svg) | | |
+| <sub>[erb](#erb)</sub> | <sub>`erb`</sub> | ![erb_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erb.svg) | | |
+| <sub>[erlang](#erlang)</sub> | <sub>**emakefile**, **.emakerfile**, `erlang`</sub> | ![erlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erlang.svg) | | |
+| <sub>[erlang2](#erlang2)</sub> | <sub>**emakefile**, **.emakerfile**, `erlang`</sub> | ![erlang2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erlang2.svg) | | |
+| <sub>[eslint](#eslint)</sub> | <sub>**.eslintrc**, **.eslintignore**, **.eslintcache**, **.eslintrc.js**, **.eslintrc.json**, **.eslintrc.yaml**, **.eslintrc.yml**</sub> | ![eslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eslint.svg) | | |
+| <sub>[eslint2](#eslint2)</sub> | <sub>**.eslintrc**, **.eslintignore**, **.eslintcache**, **.eslintrc.js**, **.eslintrc.json**, **.eslintrc.yaml**, **.eslintrc.yml**</sub> | ![eslint2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eslint2.svg) | | |
+| <sub>[excel](#excel)</sub> | <sub>xls, xlsx, xlsm, ods</sub> | ![excel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_excel.svg) | | |
+| <sub>[favicon](#favicon)</sub> | <sub>**favicon.ico**</sub> | ![favicon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_favicon.svg) | | |
+| <sub>[fbx](#fbx)</sub> | <sub>fbx</sub> | ![fbx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fbx.svg) | | |
+| <sub>[firebase](#firebase)</sub> | <sub>**.firebaserc**</sub> | ![firebase_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebase.svg) | | |
+| <sub>[firestore](#firestore)</sub> | <sub>**firestore.rules**</sub> | ![firestore_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firestore.svg) | | |
+| <sub>[flash](#flash)</sub> | <sub>swf, swc</sub> | ![flash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flash.svg) | | |
+| <sub>[floobits](#floobits)</sub> | <sub>**.flooignore**</sub> | ![floobits_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_floobits.svg) | | |
+| <sub>[flow](#flow)</sub> | <sub>js.flow</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
+| <sub>[flow](#flow)</sub> | <sub>**.flowconfig**</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
+| <sub>[font](#font)</sub> | <sub>woff, woff2, ttf, otf, eot, pfa, pfb, sfd</sub> | ![font_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_font.svg) | ![font_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_font.svg) |
+| <sub>[fortran](#fortran)</sub> | <sub>`fortran`, `fortran-modern`</sub> | ![fortran_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fortran.svg) | | |
+| <sub>[fossa](#fossa)</sub> | <sub>**.fossaignore**</sub> | ![fossa_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossa.svg) | | |
+| <sub>[fossil](#fossil)</sub> | <sub>**ignore-glob**</sub> | ![fossil_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossil.svg) | | |
+| <sub>[fsharp](#fsharp)</sub> | <sub>`fsharp`</sub> | ![fsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsharp.svg) | | |
+| <sub>[fsproj](#fsproj)</sub> | <sub>fsproj</sub> | ![fsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsproj.svg) | | |
+| <sub>[freemarker](#freemarker)</sub> | <sub>`ftl`</sub> | ![freemarker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_freemarker.svg) | | |
+| <sub>[fusebox](#fusebox)</sub> | <sub>**fuse.js**</sub> | ![fusebox_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fusebox.svg) | | |
+| <sub>[galen](#galen)</sub> | <sub>`galen`</sub> | ![galen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_galen.svg) | | |
+| <sub>[galen2](#galen2)</sub> | <sub>`galen`</sub> | ![galen2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_galen2.svg) | | |
+| <sub>[git](#git)</sub> | <sub>**.gitattributes**, **.gitconfig**, **.gitignore**, **.gitmodules**, **.gitkeep**, `git-commit`, `git-rebase`</sub> | ![git_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_git.svg) | | |
+| <sub>[gamemaker](#gamemaker)</sub> | <sub>gmx, `gml-gms`</sub> | ![gamemaker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker.svg) | | |
+| <sub>[gamemaker2](#gamemaker2)</sub> | <sub>yy, yyp, `gml-gms2`</sub> | ![gamemaker2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker2.svg) | ![gamemaker2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_gamemaker2.svg) |
+| <sub>[gamemaker81](#gamemaker81)</sub> | <sub>`gml-gm81`</sub> | ![gamemaker81_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker81.svg) | | |
+| <sub>[gitlab](#gitlab)</sub> | <sub>**.gitlab-ci.yml**</sub> | ![gitlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gitlab.svg) | | |
+| <sub>[glide](#glide)</sub> | <sub>**glide.yml**</sub> | ![glide_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glide.svg) | | |
+| <sub>[glsl](#glsl)</sub> | <sub>`glsl`</sub> | ![glsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glsl.svg) | | |
+| <sub>[go](#go)</sub> | <sub>`go`</sub> | ![go_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go.svg) | | |
+| <sub>[godot](#godot)</sub> | <sub>`gdscript`</sub> | ![godot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_godot.svg) | | |
+| <sub>[gradle](#gradle)</sub> | <sub>gradle</sub> | ![gradle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle.svg) | | |
+| <sub>[graphql](#graphql)</sub> | <sub>**.gqlconfig**, `graphql`</sub> | ![graphql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphql.svg) | | |
+| <sub>[graphviz](#graphviz)</sub> | <sub>`dot`</sub> | ![graphviz_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphviz.svg) | | |
+| <sub>[groovy](#groovy)</sub> | <sub>`groovy`</sub> | ![groovy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy.svg) | | |
+| <sub>[groovy2](#groovy2)</sub> | <sub>`groovy`</sub> | ![groovy2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy2.svg) | | |
+| <sub>[grunt](#grunt)</sub> | <sub>**gruntfile.js**, **gruntfile.coffee**, **gruntfile.ts**, **gruntfile.babel.js**, **gruntfile.babel.coffee**, **gruntfile.babel.ts**</sub> | ![grunt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_grunt.svg) | | |
+| <sub>[gulp](#gulp)</sub> | <sub>**gulpfile.js**, **gulpfile.coffee**, **gulpfile.ts**, **gulpfile.babel.js**, **gulpfile.babel.coffee**, **gulpfile.babel.ts**</sub> | ![gulp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gulp.svg) | | |
+| <sub>[haml](#haml)</sub> | <sub>`haml`</sub> | ![haml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haml.svg) | | |
+| <sub>[handlebars](#handlebars)</sub> | <sub>`handlebars`</sub> | ![handlebars_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_handlebars.svg) | | |
+| <sub>[handlebars2](#handlebars2)</sub> | <sub>`handlebars`</sub> | ![handlebars2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_handlebars2.svg) | | |
+| <sub>[harbour](#harbour)</sub> | <sub>`harbour`</sub> | ![harbour_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_harbour.svg) | | |
+| <sub>[haskell](#haskell)</sub> | <sub>`haskell`, `literate haskell`</sub> | ![haskell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haskell.svg) | | |
+| <sub>[haskell2](#haskell2)</sub> | <sub>`haskell`, `literate haskell`</sub> | ![haskell2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haskell2.svg) | | |
+| <sub>[haxe](#haxe)</sub> | <sub>**haxelib.json**, `haxe`, `hxml`, `Haxe AST dump`</sub> | ![haxe_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxe.svg) | | |
+| <sub>[haxecheckstyle](#haxecheckstyle)</sub> | <sub>**checkstyle.json**</sub> | ![haxecheckstyle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxecheckstyle.svg) | | |
+| <sub>[haxedevelop](#haxedevelop)</sub> | <sub>hxproj</sub> | ![haxedevelop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxedevelop.svg) | | |
+| <sub>[helix](#helix)</sub> | <sub>**.p4ignore**</sub> | ![helix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helix.svg) | | |
+| <sub>[helm](#helm)</sub> | <sub>`helm`</sub> | ![helm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helm.svg) | | |
+| <sub>[hlsl](#hlsl)</sub> | <sub>`hlsl`</sub> | ![hlsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hlsl.svg) | | |
+| <sub>[host](#host)</sub> | <sub>`hosts`</sub> | ![host_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_host.svg) | | |
+| <sub>[html](#html)</sub> | <sub>`html`</sub> | ![html_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_html.svg) | | |
+| <sub>[htmlhint](#htmlhint)</sub> | <sub>**.htmlhintrc**</sub> | ![htmlhint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_htmlhint.svg) | | |
+| <sub>[http](#http)</sub> | <sub>`http`</sub> | ![http_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_http.svg) | | |
+| <sub>[idris](#idris)</sub> | <sub>idr, lidr</sub> | ![idris_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idris.svg) | | |
+| <sub>[idrisbin](#idrisbin)</sub> | <sub>ibc</sub> | ![idrisbin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idrisbin.svg) | | |
+| <sub>[idrispkg](#idrispkg)</sub> | <sub>ipkg</sub> | ![idrispkg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idrispkg.svg) | | |
+| <sub>[image](#image)</sub> | <sub>jpeg, jpg, gif, png, bmp, tiff, ico</sub> | ![image_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_image.svg) | | |
+| <sub>[ini](#ini)</sub> | <sub>`ini`</sub> | ![ini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ini.svg) | ![ini_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ini.svg) |
+| <sub>[infopath](#infopath)</sub> | <sub>infopathxml, xsn, xsf, xtp2</sub> | ![infopath_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_infopath.svg) | | |
+| <sub>[ionic](#ionic)</sub> | <sub>**ionic.project**, **ionic.config.json**</sub> | ![ionic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ionic.svg) | | |
+| <sub>[jake](#jake)</sub> | <sub>**jakefile**, **jakefile.js**</sub> | ![jake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jake.svg) | | |
+| <sub>[jar](#jar)</sub> | <sub>jar</sub> | ![jar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jar.svg) | | |
+| <sub>[java](#java)</sub> | <sub>`java`</sub> | ![java_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_java.svg) | | |
+| <sub>[jbuilder](#jbuilder)</sub> | <sub>jbuilder</sub> | ![jbuilder_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jbuilder.svg) | | |
+| <sub>[jenkins](#jenkins)</sub> | <sub>**jenkinsfile**</sub> | ![jenkins_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jenkins.svg) | | |
+| <sub>[jest](#jest)</sub> | <sub>**jest.config.js**, **jest.json**, **jest.config.json**, **.jestrc**</sub> | ![jest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jest.svg) | | |
+| <sub>[jekyll](#jekyll)</sub> | <sub>`jekyll`</sub> | ![jekyll_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jekyll.svg) | | |
+| <sub>[jinja](#jinja)</sub> | <sub>`jinja`</sub> | ![jinja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jinja.svg) | | |
+| <sub>[jpm](#jpm)</sub> | <sub>**.jpmignore**</sub> | ![jpm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jpm.svg) | | |
+| <sub>[js](#js)</sub> | <sub>`javascript`</sub> | ![js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_js.svg) | ![js_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_js.svg) |
+| <sub>[js_official](#js_official)</sub> | <sub>`javascript`</sub> | ![js_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_js_official.svg) | | |
+| <sub>[jsbeautify](#jsbeautify)</sub> | <sub>**.jsbeautifyrc**, **jsbeautifyrc**, **.jsbeautify**, **jsbeautify**</sub> | ![jsbeautify_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsbeautify.svg) | | |
+| <sub>[jsconfig](#jsconfig)</sub> | <sub>**jsconfig.json**</sub> | ![jsconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsconfig.svg) | ![jsconfig_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_jsconfig.svg) |
+| <sub>[jshint](#jshint)</sub> | <sub>**.jshintrc**, **.jshintignore**</sub> | ![jshint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jshint.svg) | | |
+| <sub>[jsmap](#jsmap)</sub> | <sub>js.map</sub> | ![jsmap_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsmap.svg) | ![jsmap_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_jsmap.svg) |
+| <sub>[json](#json)</sub> | <sub>`json`, `json-tmlanguage`, `jsonc`</sub> | ![json_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json.svg) | ![json_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_json.svg) |
+| <sub>[json_official](#json_official)</sub> | <sub>`json`, `json-tmlanguage`, `jsonc`</sub> | ![json_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json_official.svg) | | |
+| <sub>[json2](#json2)</sub> | <sub>`json`, `json-tmlanguage`, `jsonc`</sub> | ![json2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json2.svg) | | |
+| <sub>[json5](#json5)</sub> | <sub>json5, `json5`</sub> | ![json5_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json5.svg) | ![json5_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_json5.svg) |
+| <sub>[jsonld](#jsonld)</sub> | <sub>jsonld, json-ld</sub> | ![jsonld_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsonld.svg) | ![jsonld_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_jsonld.svg) |
+| <sub>[jsp](#jsp)</sub> | <sub>jsp</sub> | ![jsp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsp.svg) | | |
+| <sub>[julia](#julia)</sub> | <sub>`julia`, `juliamarkdown`</sub> | ![julia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia.svg) | | |
+| <sub>[julia2](#julia2)</sub> | <sub>`julia`, `juliamarkdown`</sub> | ![julia2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia2.svg) | | |
+| <sub>[jupyter](#jupyter)</sub> | <sub>ipynb</sub> | ![jupyter_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jupyter.svg) | | |
+| <sub>[io](#io)</sub> | <sub>`io`</sub> | ![io_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_io.svg) | ![io_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_io.svg) |
+| <sub>[iodine](#iodine)</sub> | <sub>`iodine`</sub> | ![iodine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_iodine.svg) | | |
+| <sub>[karma](#karma)</sub> | <sub>**karma.conf.js**, **karma.conf.coffee**, **karma.conf.ts**</sub> | ![karma_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_karma.svg) | | |
+| <sub>[key](#key)</sub> | <sub>key, pem</sub> | ![key_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_key.svg) | | |
+| <sub>[kite](#kite)</sub> | <sub>**.kiteignore**</sub> | ![kite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kite.svg) | ![kite_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_kite.svg) |
+| <sub>[kitchenci](#kitchenci)</sub> | <sub>**.kitchen.yml**</sub> | ![kitchenci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kitchenci.svg) | | |
+| <sub>[kivy](#kivy)</sub> | <sub>`kivy`</sub> | ![kivy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kivy.svg) | | |
+| <sub>[kos](#kos)</sub> | <sub>`kos`</sub> | ![kos_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kos.svg) | | |
+| <sub>[kotlin](#kotlin)</sub> | <sub>`kotlin`</sub> | ![kotlin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kotlin.svg) | | |
+| <sub>[layout](#layout)</sub> | <sub>master, layout.html, layout.htm</sub> | ![layout_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_layout.svg) | | |
+| <sub>[layout](#layout)</sub> | <sub>**layout.html**, **layout.htm**</sub> | ![layout_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_layout.svg) | | |
+| <sub>[lerna](#lerna)</sub> | <sub>**lerna.json**</sub> | ![lerna_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lerna.svg) | ![lerna_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_lerna.svg) |
+| <sub>[less](#less)</sub> | <sub>`less`</sub> | ![less_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_less.svg) | | |
+| <sub>[license](#license)</sub> | <sub>enc</sub> | ![license_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_license.svg) | | |
+| <sub>[license](#license)</sub> | <sub>**license**, **licence**, **license.md**, **license.txt**, **licence.md**, **licence.txt**</sub> | ![license_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_license.svg) | | |
+| <sub>[lisp](#lisp)</sub> | <sub>`lisp`</sub> | ![lisp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lisp.svg) | | |
+| <sub>[lime](#lime)</sub> | <sub>hxp</sub> | ![lime_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lime.svg) | | |
+| <sub>[lime](#lime)</sub> | <sub>**include.xml**</sub> | ![lime_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lime.svg) | | |
+| <sub>[liquid](#liquid)</sub> | <sub>liquid</sub> | ![liquid_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_liquid.svg) | | |
+| <sub>[livescript](#livescript)</sub> | <sub>ls</sub> | ![livescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_livescript.svg) | | |
+| <sub>[locale](#locale)</sub> | <sub></sub> | ![locale_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_locale.svg) | | |
+| <sub>[log](#log)</sub> | <sub>log, tlg</sub> | ![log_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_log.svg) | | |
+| <sub>[lolcode](#lolcode)</sub> | <sub>`lolcode`</sub> | ![lolcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lolcode.svg) | | |
+| <sub>[lsl](#lsl)</sub> | <sub>`lsl`</sub> | ![lsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lsl.svg) | | |
+| <sub>[lua](#lua)</sub> | <sub>`lua`</sub> | ![lua_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lua.svg) | | |
+| <sub>[lync](#lync)</sub> | <sub>crec, ocrec</sub> | ![lync_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lync.svg) | | |
+| <sub>[makefile](#makefile)</sub> | <sub>makefile</sub> | ![makefile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_makefile.svg) | | |
+| <sub>[makefile](#makefile)</sub> | <sub>`makefile`</sub> | ![makefile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_makefile.svg) | | |
+| <sub>[manifest](#manifest)</sub> | <sub>**manifest**</sub> | ![manifest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest.svg) | | |
+| <sub>[manifest_skip](#manifest_skip)</sub> | <sub>**manifest.skip**</sub> | ![manifest_skip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest_skip.svg) | | |
+| <sub>[manifest_bak](#manifest_bak)</sub> | <sub>**manifest.bak**</sub> | ![manifest_bak_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest_bak.svg) | | |
+| <sub>[map](#map)</sub> | <sub>map</sub> | ![map_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_map.svg) | | |
+| <sub>[markdown](#markdown)</sub> | <sub>mdown, markdown, `markdown`</sub> | ![markdown_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_markdown.svg) | | |
+| <sub>[markdownlint](#markdownlint)</sub> | <sub>**.markdownlint.json**</sub> | ![markdownlint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_markdownlint.svg) | | |
+| <sub>[marko](#marko)</sub> | <sub>`marko`</sub> | ![marko_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_marko.svg) | | |
+| <sub>[markojs](#markojs)</sub> | <sub>marko.js</sub> | ![markojs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_markojs.svg) | | |
+| <sub>[matlab](#matlab)</sub> | <sub>fig, mex, mexn, mexrs6, mn, mum, mx, mx3, rwd, slx, slddc, smv, tikz, xvc, `matlab`</sub> | ![matlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_matlab.png) | | |
+| <sub>[maxscript](#maxscript)</sub> | <sub>`maxscript`</sub> | ![maxscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maxscript.svg) | | |
+| <sub>[maven](#maven)</sub> | <sub>**maven.config**, **pom.xml**, **extensions.xml**, **settings.xml**</sub> | ![maven_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maven.svg) | | |
+| <sub>[maya](#maya)</sub> | <sub>`mel`</sub> | ![maya_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maya.svg) | | |
+| <sub>[mediawiki](#mediawiki)</sub> | <sub>`mediawiki`</sub> | ![mediawiki_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mediawiki.svg) | | |
+| <sub>[mercurial](#mercurial)</sub> | <sub>**.hgignore**</sub> | ![mercurial_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mercurial.svg) | | |
+| <sub>[meson](#meson)</sub> | <sub>`meson`</sub> | ![meson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meson.svg) | | |
+| <sub>[meteor](#meteor)</sub> | <sub></sub> | ![meteor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meteor.svg) | | |
+| <sub>[mjml](#mjml)</sub> | <sub>`mjml`</sub> | ![mjml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mjml.svg) | | |
+| <sub>[mlang](#mlang)</sub> | <sub>`mlang`, `powerquerymlanguage`</sub> | ![mlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mlang.svg) | ![mlang_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mlang.svg) |
+| <sub>[mocha](#mocha)</sub> | <sub>**mocha.opts**</sub> | ![mocha_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mocha.svg) | | |
+| <sub>[mojolicious](#mojolicious)</sub> | <sub>`mojolicious`</sub> | ![mojolicious_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mojolicious.svg) | | |
+| <sub>[monotone](#monotone)</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
+| <sub>[mson](#mson)</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
+| <sub>[mustache](#mustache)</sub> | <sub>mustache, mst</sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | ![mustache_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mustache.svg) |
+| <sub>[nginx](#nginx)</sub> | <sub>**nginx.conf**</sub> | ![nginx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nginx.svg) | | |
+| <sub>[nim](#nim)</sub> | <sub>`nim`, `nimble`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
+| <sub>[njsproj](#njsproj)</sub> | <sub>njsproj</sub> | ![njsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_njsproj.svg) | | |
+| <sub>[node](#node)</sub> | <sub>**.node-version**, **.nvmrc**</sub> | ![node_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node.svg) | | |
+| <sub>[node2](#node2)</sub> | <sub></sub> | ![node2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node2.svg) | | |
+| <sub>[nodemon](#nodemon)</sub> | <sub>**nodemon.json**</sub> | ![nodemon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nodemon.svg) | | |
+| <sub>[npm](#npm)</sub> | <sub>**.npmignore**, **.npmrc**, **package.json**, **package-lock.json**</sub> | ![npm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_npm.svg) | | |
+| <sub>[nsi](#nsi)</sub> | <sub>`nsis`, `nfl`, `nsl`, `bridlensis`</sub> | ![nsi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsi.svg) | | |
+| <sub>[nuget](#nuget)</sub> | <sub>nupkg, nuspec, psmdcp</sub> | ![nuget_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuget.svg) | | |
+| <sub>[nunjucks](#nunjucks)</sub> | <sub>nunj, njs, `nunjucks`</sub> | ![nunjucks_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nunjucks.svg) | | |
+| <sub>[nuxt](#nuxt)</sub> | <sub>**nuxt.config.js**, **nuxt.config.ts**</sub> | ![nuxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuxt.svg) | | |
+| <sub>[nyc](#nyc)</sub> | <sub>**.nycrc**, **.nycrc.json**</sub> | ![nyc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nyc.svg) | | |
+| <sub>[objectivec](#objectivec)</sub> | <sub>`objective-c`</sub> | ![objectivec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivec.svg) | | |
+| <sub>[objectivecpp](#objectivecpp)</sub> | <sub>`objective-cpp`</sub> | ![objectivecpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivecpp.svg) | | |
+| <sub>[ocaml](#ocaml)</sub> | <sub>**.merlin**, `ocaml`, `ocamllex`, `menhir`</sub> | ![ocaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ocaml.svg) | | |
+| <sub>[onenote](#onenote)</sub> | <sub>one, onepkg, onetoc, onetoc2, sig</sub> | ![onenote_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_onenote.svg) | | |
+| <sub>[opencl](#opencl)</sub> | <sub>cl, opencl</sub> | ![opencl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opencl.svg) | | |
+| <sub>[openHAB](#openHAB)</sub> | <sub>`openhab`</sub> | ![openHAB_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openHAB.svg) | ![openHAB_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_openHAB.svg) |
+| <sub>[org](#org)</sub> | <sub>org</sub> | ![org_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_org.svg) | | |
+| <sub>[outlook](#outlook)</sub> | <sub>pst, bcmx, otm, msg, oft</sub> | ![outlook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_outlook.svg) | | |
+| <sub>[package](#package)</sub> | <sub>pkg</sub> | ![package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_package.svg) | | |
+| <sub>[paket](#paket)</sub> | <sub>**paket.dependencies**, **paket.lock**, **paket.references**, **paket.template**, **paket.local**</sub> | ![paket_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_paket.svg) | | |
+| <sub>[patch](#patch)</sub> | <sub>patch</sub> | ![patch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_patch.svg) | | |
+| <sub>[pcl](#pcl)</sub> | <sub>pcd</sub> | ![pcl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pcl.svg) | ![pcl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_pcl.svg) |
+| <sub>[pdf](#pdf)</sub> | <sub>pdf</sub> | ![pdf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pdf.svg) | | |
+| <sub>[pdf2](#pdf2)</sub> | <sub>pdf</sub> | ![pdf2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pdf2.svg) | | |
+| <sub>[perl](#perl)</sub> | <sub>`perl`</sub> | ![perl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl.svg) | | |
+| <sub>[perl2](#perl2)</sub> | <sub>`perl`</sub> | ![perl2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl2.svg) | | |
+| <sub>[perl6](#perl6)</sub> | <sub>`perl6`</sub> | ![perl6_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl6.svg) | | |
+| <sub>[pgsql](#pgsql)</sub> | <sub>`pgsql`</sub> | ![pgsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pgsql.svg) | | |
+| <sub>[photoshop](#photoshop)</sub> | <sub>psd</sub> | ![photoshop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_photoshop.svg) | | |
+| <sub>[photoshop2](#photoshop2)</sub> | <sub>psd</sub> | ![photoshop2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_photoshop2.svg) | | |
+| <sub>[php](#php)</sub> | <sub>php1, php2, php3, php4, php5, php6, phps, phpsa, phpt, phtml, phar, `php`</sub> | ![php_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_php.svg) | | |
+| <sub>[php2](#php2)</sub> | <sub>php1, php2, php3, php4, php5, php6, phps, phpsa, phpt, phtml, phar, `php`</sub> | ![php2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_php2.svg) | | |
+| <sub>[php3](#php3)</sub> | <sub>php1, php2, php3, php4, php5, php6, phps, phpsa, phpt, phtml, phar, `php`</sub> | ![php3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_php3.svg) | | |
+| <sub>[phpcsfixer](#phpcsfixer)</sub> | <sub>**.php_cs**, **.php_cs.dist**</sub> | ![phpcsfixer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpcsfixer.svg) | | |
+| <sub>[phpunit](#phpunit)</sub> | <sub>**phpunit**, **phpunit.xml**, **phpunit.xml.dist**</sub> | ![phpunit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpunit.svg) | | |
+| <sub>[phraseapp](#phraseapp)</sub> | <sub>**.phraseapp.yml**</sub> | ![phraseapp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phraseapp.svg) | | |
+| <sub>[pip](#pip)</sub> | <sub>**pipfile**, **pipfile.lock**</sub> | ![pip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pip.svg) | | |
+| <sub>[plantuml](#plantuml)</sub> | <sub>pu, plantuml, iuml, puml</sub> | ![plantuml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plantuml.svg) | | |
+| <sub>[plsql](#plsql)</sub> | <sub>`plsql`, `oracle`</sub> | ![plsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql.svg) | | |
+| <sub>[plsql_package](#plsql_package)</sub> | <sub>pck</sub> | ![plsql_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package.svg) | | |
+| <sub>[plsql_package_body](#plsql_package_body)</sub> | <sub>pkb</sub> | ![plsql_package_body_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_body.svg) | | |
+| <sub>[plsql_package_header](#plsql_package_header)</sub> | <sub>pkh</sub> | ![plsql_package_header_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_header.svg) | | |
+| <sub>[plsql_package_spec](#plsql_package_spec)</sub> | <sub>pks</sub> | ![plsql_package_spec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_spec.svg) | | |
+| <sub>[poedit](#poedit)</sub> | <sub>po, mo</sub> | ![poedit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_poedit.svg) | | |
+| <sub>[polymer](#polymer)</sub> | <sub>`polymer`</sub> | ![polymer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_polymer.svg) | | |
+| <sub>[postcss](#postcss)</sub> | <sub>`postcss`</sub> | ![postcss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcss.svg) | | |
+| <sub>[postcssconfig](#postcssconfig)</sub> | <sub>**.postcssrc**, **.postcssrc.js**, **postcss.config.js**</sub> | ![postcssconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcssconfig.svg) | | |
+| <sub>[powerpoint](#powerpoint)</sub> | <sub>pot, potx, potm, pps, ppsx, ppsm, ppt, pptx, pptm, pa, ppa, ppam, sldm, sldx</sub> | ![powerpoint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powerpoint.svg) | | |
+| <sub>[powershell](#powershell)</sub> | <sub>`powershell`</sub> | ![powershell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powershell.svg) | | |
+| <sub>[prettier](#prettier)</sub> | <sub>**.prettierrc**, **.prettierignore**</sub> | ![prettier_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prettier.svg) | ![prettier_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_prettier.svg) |
+| <sub>[prettier](#prettier)</sub> | <sub>**prettier.config.js**, **prettier.config.ts**, **prettier.config.coffee**</sub> | ![prettier_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prettier.svg) | ![prettier_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_prettier.svg) |
+| <sub>[prettier](#prettier)</sub> | <sub>**.prettierrc.js**, **.prettierrc.json**, **.prettierrc.yml**, **.prettierrc.yaml**</sub> | ![prettier_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prettier.svg) | ![prettier_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_prettier.svg) |
+| <sub>[processinglang](#processinglang)</sub> | <sub>`pde`</sub> | ![processinglang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_processinglang.svg) | | |
+| <sub>[procfile](#procfile)</sub> | <sub>**procfile**</sub> | ![procfile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_procfile.svg) | | |
+| <sub>[progress](#progress)</sub> | <sub>`abl`</sub> | ![progress_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_progress.svg) | | |
+| <sub>[prolog](#prolog)</sub> | <sub>pro, P, `prolog`</sub> | ![prolog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prolog.svg) | | |
+| <sub>[prometheus](#prometheus)</sub> | <sub>`prometheus`</sub> | ![prometheus_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prometheus.svg) | | |
+| <sub>[protobuf](#protobuf)</sub> | <sub>`proto3`, `proto`</sub> | ![protobuf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_protobuf.svg) | | |
+| <sub>[protractor](#protractor)</sub> | <sub>**protractor.conf.js**, **protractor.conf.coffee**, **protractor.conf.ts**</sub> | ![protractor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_protractor.svg) | | |
+| <sub>[publisher](#publisher)</sub> | <sub>pub, puz</sub> | ![publisher_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_publisher.svg) | | |
+| <sub>[puppet](#puppet)</sub> | <sub>`puppet`</sub> | ![puppet_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_puppet.svg) | | |
+| <sub>[pug](#pug)</sub> | <sub>**.jade-lintrc**, **.pug-lintrc**, **.jade-lint.json**, **.pug-lintrc.js**, **.pug-lintrc.json**, `jade`</sub> | ![pug_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pug.svg) | | |
+| <sub>[purescript](#purescript)</sub> | <sub>`purescript`</sub> | ![purescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_purescript.svg) | ![purescript_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_purescript.svg) |
+| <sub>[pyret](#pyret)</sub> | <sub>`pyret`</sub> | ![pyret_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyret.svg) | | |
+| <sub>[python](#python)</sub> | <sub>`python`</sub> | ![python_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_python.svg) | | |
+| <sub>[q](#q)</sub> | <sub>q</sub> | ![q_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_q.svg) | | |
+| <sub>[qlikview](#qlikview)</sub> | <sub>qvd, qvw, `qlik`</sub> | ![qlikview_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qlikview.svg) | | |
+| <sub>[qsharp](#qsharp)</sub> | <sub>`qsharp`</sub> | ![qsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qsharp.svg) | | |
+| <sub>[quasar](#quasar)</sub> | <sub>**quasar.conf.js**</sub> | ![quasar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_quasar.svg) | | |
+| <sub>[r](#r)</sub> | <sub>`r`</sub> | ![r_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_r.svg) | | |
+| <sub>[racket](#racket)</sub> | <sub>`racket`</sub> | ![racket_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_racket.svg) | | |
+| <sub>[rails](#rails)</sub> | <sub></sub> | ![rails_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rails.svg) | | |
+| <sub>[rake](#rake)</sub> | <sub>rake</sub> | ![rake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rake.svg) | | |
+| <sub>[rake](#rake)</sub> | <sub>**rakefile**</sub> | ![rake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rake.svg) | | |
+| <sub>[raml](#raml)</sub> | <sub>`raml`</sub> | ![raml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_raml.svg) | | |
+| <sub>[razor](#razor)</sub> | <sub>`razor`</sub> | ![razor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_razor.svg) | | |
+| <sub>[reactjs](#reactjs)</sub> | <sub>`javascriptreact`</sub> | ![reactjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactjs.svg) | | |
+| <sub>[reacttemplate](#reacttemplate)</sub> | <sub>rt</sub> | ![reacttemplate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reacttemplate.svg) | | |
+| <sub>[reactts](#reactts)</sub> | <sub>`typescriptreact`</sub> | ![reactts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactts.svg) | | |
+| <sub>[reason](#reason)</sub> | <sub>`reason`</sub> | ![reason_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reason.svg) | | |
+| <sub>[rest](#rest)</sub> | <sub>`restructuredtext`</sub> | ![rest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rest.svg) | | |
+| <sub>[registry](#registry)</sub> | <sub>reg</sub> | ![registry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_registry.svg) | | |
+| <sub>[riot](#riot)</sub> | <sub>`riot`</sub> | ![riot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_riot.svg) | | |
+| <sub>[robotframework](#robotframework)</sub> | <sub>`robot`</sub> | ![robotframework_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_robotframework.svg) | | |
+| <sub>[robots](#robots)</sub> | <sub>**robots.txt**</sub> | ![robots_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_robots.svg) | | |
+| <sub>[rollup](#rollup)</sub> | <sub>**rollup.config.js**, **rollup.config.ts**</sub> | ![rollup_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rollup.svg) | | |
+| <sub>[rproj](#rproj)</sub> | <sub>rproj</sub> | ![rproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rproj.svg) | | |
+| <sub>[rspec](#rspec)</sub> | <sub>**.rspec**</sub> | ![rspec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rspec.svg) | | |
+| <sub>[rubocop](#rubocop)</sub> | <sub>**.rubocop.yml**, **.rubocop_todo.yml**</sub> | ![rubocop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rubocop.svg) | ![rubocop_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_rubocop.svg) |
+| <sub>[ruby](#ruby)</sub> | <sub>`ruby`</sub> | ![ruby_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ruby.svg) | | |
+| <sub>[rust](#rust)</sub> | <sub>`rust`</sub> | ![rust_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rust.svg) | | |
+| <sub>[saltstack](#saltstack)</sub> | <sub>sls</sub> | ![saltstack_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_saltstack.svg) | | |
+| <sub>[sass](#sass)</sub> | <sub>sass</sub> | ![sass_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sass.svg) | | |
+| <sub>[sbt](#sbt)</sub> | <sub>`sbt`</sub> | ![sbt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sbt.svg) | | |
+| <sub>[scala](#scala)</sub> | <sub>`scala`</sub> | ![scala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_scala.svg) | | |
+| <sub>[script](#script)</sub> | <sub>`vbscript`</sub> | ![script_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_script.svg) | | |
+| <sub>[scss](#scss)</sub> | <sub>scssm, `scss`</sub> | ![scss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_scss.svg) | | |
+| <sub>[scilab](#scilab)</sub> | <sub>`scilab`</sub> | ![scilab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_scilab.svg) | | |
+| <sub>[sdlang](#sdlang)</sub> | <sub>`sdl`</sub> | ![sdlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sdlang.svg) | | |
+| <sub>[sequelize](#sequelize)</sub> | <sub>**.sequelizerc**</sub> | ![sequelize_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sequelize.svg) | | |
+| <sub>[shaderlab](#shaderlab)</sub> | <sub>`shaderlab`</sub> | ![shaderlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shaderlab.svg) | ![shaderlab_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_shaderlab.svg) |
+| <sub>[shell](#shell)</sub> | <sub>fish, `shellscript`</sub> | ![shell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shell.svg) | | |
+| <sub>[sketch](#sketch)</sub> | <sub>sketch</sub> | ![sketch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sketch.svg) | | |
+| <sub>[slang](#slang)</sub> | <sub>`slang`</sub> | ![slang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slang.svg) | | |
+| <sub>[slice](#slice)</sub> | <sub>`slice`</sub> | ![slice_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slice.svg) | | |
+| <sub>[slim](#slim)</sub> | <sub>`slim`</sub> | ![slim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slim.svg) | | |
+| <sub>[sln](#sln)</sub> | <sub>sln</sub> | ![sln_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sln.svg) | | |
+| <sub>[silverstripe](#silverstripe)</sub> | <sub>`silverstripe`</sub> | ![silverstripe_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_silverstripe.svg) | | |
+| <sub>[skipper](#skipper)</sub> | <sub>eskip, `eskip`</sub> | ![skipper_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_skipper.svg) | | |
+| <sub>[smarty](#smarty)</sub> | <sub>`smarty`</sub> | ![smarty_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smarty.svg) | | |
+| <sub>[snort](#snort)</sub> | <sub>`snort`</sub> | ![snort_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snort.svg) | | |
+| <sub>[snyk](#snyk)</sub> | <sub>**.snyk**</sub> | ![snyk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snyk.svg) | | |
+| <sub>[solidarity](#solidarity)</sub> | <sub>**.solidarity**, **.solidarity.json**</sub> | ![solidarity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_solidarity.svg) | | |
+| <sub>[solidity](#solidity)</sub> | <sub>`solidity`</sub> | ![solidity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_solidity.svg) | ![solidity_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_solidity.svg) |
+| <sub>[source](#source)</sub> | <sub></sub> | ![source_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_source.svg) | | |
+| <sub>[sqf](#sqf)</sub> | <sub>`sqf`</sub> | ![sqf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqf.svg) | | |
+| <sub>[sql](#sql)</sub> | <sub>`sql`</sub> | ![sql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sql.svg) | | |
+| <sub>[sqlite](#sqlite)</sub> | <sub>sqlite, sqlite3, db3</sub> | ![sqlite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqlite.svg) | | |
+| <sub>[squirrel](#squirrel)</sub> | <sub>`squirrel`</sub> | ![squirrel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_squirrel.svg) | | |
+| <sub>[sss](#sss)</sub> | <sub>sss</sub> | ![sss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sss.svg) | | |
+| <sub>[stata](#stata)</sub> | <sub>dta, `stata`</sub> | ![stata_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stata.svg) | | |
+| <sub>[style](#style)</sub> | <sub></sub> | ![style_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_style.svg) | | |
+| <sub>[stylelint](#stylelint)</sub> | <sub>**.stylelintrc**, **.stylelintignore**, **.stylelintcache**, **stylelint.config.js**, **stylelint.config.json**, **stylelint.config.yaml**, **stylelint.config.yml**, **stylelint.config.ts**, **.stylelintrc.js**, **.stylelintrc.json**, **.stylelintrc.yaml**, **.stylelintrc.yml**, **.stylelintrc.ts**</sub> | ![stylelint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stylelint.svg) | ![stylelint_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_stylelint.svg) |
+| <sub>[stylable](#stylable)</sub> | <sub>`stylable`</sub> | ![stylable_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stylable.svg) | | |
+| <sub>[stylus](#stylus)</sub> | <sub>`stylus`</sub> | ![stylus_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stylus.svg) | ![stylus_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_stylus.svg) |
+| <sub>[storyboard](#storyboard)</sub> | <sub>storyboard</sub> | ![storyboard_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_storyboard.svg) | | |
+| <sub>[storybook](#storybook)</sub> | <sub></sub> | ![storybook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_storybook.svg) | | |
+| <sub>[subversion](#subversion)</sub> | <sub>**.svnignore**</sub> | ![subversion_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_subversion.svg) | | |
+| <sub>[svg](#svg)</sub> | <sub>svg</sub> | ![svg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svg.svg) | | |
+| <sub>[swagger](#swagger)</sub> | <sub>`Swagger`, `swagger`</sub> | ![swagger_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swagger.svg) | | |
+| <sub>[swift](#swift)</sub> | <sub>**package.pins**, `swift`</sub> | ![swift_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swift.svg) | | |
+| <sub>[swig](#swig)</sub> | <sub>`swig`</sub> | ![swig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swig.svg) | | |
+| <sub>[symfony](#symfony)</sub> | <sub>**symfony.lock**</sub> | ![symfony_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_symfony.svg) | ![symfony_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_symfony.svg) |
+| <sub>[systemverilog](#systemverilog)</sub> | <sub>`systemverilog`</sub> | ![systemverilog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_systemverilog.svg) | ![systemverilog_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_systemverilog.svg) |
+| <sub>[t4tt](#t4tt)</sub> | <sub>`t4`</sub> | ![t4tt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_t4tt.svg) | | |
+| <sub>[tcl](#tcl)</sub> | <sub>tcl, exp</sub> | ![tcl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tcl.svg) | | |
+| <sub>[terraform](#terraform)</sub> | <sub>tfstate, `terraform`</sub> | ![terraform_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_terraform.svg) | | |
+| <sub>[test](#test)</sub> | <sub>tst</sub> | ![test_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_test.svg) | | |
+| <sub>[testjs](#testjs)</sub> | <sub></sub> | ![testjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_testjs.svg) | ![testjs_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_testjs.svg) |
+| <sub>[testts](#testts)</sub> | <sub></sub> | ![testts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_testts.svg) | | |
+| <sub>[tex](#tex)</sub> | <sub>texi, `tex`, `latex`, `bibtex`, `doctex`</sub> | ![tex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tex.svg) | ![tex_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_tex.svg) |
+| <sub>[text](#text)</sub> | <sub>csv, `plaintext`</sub> | ![text_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_text.svg) | | |
+| <sub>[textile](#textile)</sub> | <sub>`textile`</sub> | ![textile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_textile.svg) | | |
+| <sub>[tfs](#tfs)</sub> | <sub>**.tfignore**</sub> | ![tfs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tfs.svg) | | |
+| <sub>[todo](#todo)</sub> | <sub>todo</sub> | ![todo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_todo.svg) | ![todo_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_todo.svg) |
+| <sub>[toml](#toml)</sub> | <sub>`toml`</sub> | ![toml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toml.svg) | | |
+| <sub>[travis](#travis)</sub> | <sub>**.travis.yml**</sub> | ![travis_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_travis.svg) | | |
+| <sub>[tsconfig](#tsconfig)</sub> | <sub>**tsconfig.json**, **tsconfig.app.json**, **tsconfig.spec.json**, **tsconfig.e2e.json**, **tsconfig.base.json**, **tsconfig.common.json**, **tsconfig.dev.json**, **tsconfig.development.json**, **tsconfig.staging.json**, **tsconfig.test.json**, **tsconfig.prod.json**, **tsconfig.production.json**</sub> | ![tsconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tsconfig.svg) | | |
+| <sub>[tslint](#tslint)</sub> | <sub>**tslint.json**, **tslint.yaml**, **tslint.yml**</sub> | ![tslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tslint.svg) | | |
+| <sub>[twig](#twig)</sub> | <sub>`twig`</sub> | ![twig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_twig.svg) | | |
+| <sub>[typescript](#typescript)</sub> | <sub>`typescript`</sub> | ![typescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescript.svg) | | |
+| <sub>[typescript_official](#typescript_official)</sub> | <sub>`typescript`</sub> | ![typescript_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescript_official.svg) | | |
+| <sub>[typescriptdef](#typescriptdef)</sub> | <sub>d.ts</sub> | ![typescriptdef_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescriptdef.svg) | | |
+| <sub>[typescriptdef_official](#typescriptdef_official)</sub> | <sub>d.ts</sub> | ![typescriptdef_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescriptdef_official.svg) | | |
+| <sub>[typo3](#typo3)</sub> | <sub>`typoscript`</sub> | ![typo3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typo3.svg) | | |
+| <sub>[vagrant](#vagrant)</sub> | <sub>**vagrantfile**</sub> | ![vagrant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vagrant.svg) | | |
+| <sub>[vala](#vala)</sub> | <sub>vala</sub> | ![vala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vala.svg) | | |
+| <sub>[vapi](#vapi)</sub> | <sub>vapi</sub> | ![vapi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vapi.svg) | | |
+| <sub>[vash](#vash)</sub> | <sub>vash</sub> | ![vash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vash.svg) | ![vash_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vash.svg) |
+| <sub>[vb](#vb)</sub> | <sub>`vb`</sub> | ![vb_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vb.svg) | | |
+| <sub>[vba](#vba)</sub> | <sub>`vba`</sub> | ![vba_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vba.svg) | | |
+| <sub>[vbhtml](#vbhtml)</sub> | <sub>vbhtml</sub> | ![vbhtml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vbhtml.svg) | | |
+| <sub>[vbproj](#vbproj)</sub> | <sub>vbproj</sub> | ![vbproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vbproj.svg) | | |
+| <sub>[vcxproj](#vcxproj)</sub> | <sub>vcxproj</sub> | ![vcxproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vcxproj.svg) | | |
+| <sub>[velocity](#velocity)</sub> | <sub>`velocity`</sub> | ![velocity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_velocity.svg) | | |
+| <sub>[verilog](#verilog)</sub> | <sub>`verilog`</sub> | ![verilog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_verilog.svg) | | |
+| <sub>[vhdl](#vhdl)</sub> | <sub>`vhdl`</sub> | ![vhdl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vhdl.svg) | | |
+| <sub>[video](#video)</sub> | <sub>3g2, 3gp, asf, amv, avi, divx, qt, f4a, f4b, f4p, f4v, flv, m2v, m4v, mkv, mk3d, mov, mp2, mp4, mpe, mpeg, mpeg2, mpg, mpv, nsv, ogv, rm, rmvb, svi, vob, webm, wmv</sub> | ![video_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_video.svg) | | |
+| <sub>[view](#view)</sub> | <sub></sub> | ![view_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_view.svg) | | |
+| <sub>[vim](#vim)</sub> | <sub>**.vimrc**, **.gvimrc**, `viml`</sub> | ![vim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vim.svg) | | |
+| <sub>[volt](#volt)</sub> | <sub>`volt`</sub> | ![volt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_volt.svg) | | |
+| <sub>[vscode](#vscode)</sub> | <sub>**.vscodeignore**, **launch.json**, **tasks.json**, **vscodeignore.json**</sub> | ![vscode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vscode.svg) | | |
+| <sub>[vscode2](#vscode2)</sub> | <sub>**.vscodeignore**, **launch.json**, **tasks.json**, **vscodeignore.json**</sub> | ![vscode2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vscode2.svg) | | |
+| <sub>[vsix](#vsix)</sub> | <sub>vsix</sub> | ![vsix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vsix.svg) | ![vsix_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vsix.svg) |
+| <sub>[vue](#vue)</sub> | <sub>`vue`</sub> | ![vue_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vue.svg) | | |
+| <sub>[wallaby](#wallaby)</sub> | <sub>**wallaby.json**, **wallaby.js**, **wallaby.ts**, **wallaby.coffee**, **wallaby.conf.json**, **wallaby.conf.js**, **wallaby.conf.ts**, **wallaby.conf.coffee**, **.wallaby.json**, **.wallaby.js**, **.wallaby.ts**, **.wallaby.coffee**, **.wallaby.conf.json**, **.wallaby.conf.js**, **.wallaby.conf.ts**, **.wallaby.conf.coffee**</sub> | ![wallaby_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wallaby.svg) | | |
+| <sub>[watchmanconfig](#watchmanconfig)</sub> | <sub>**.watchmanconfig**</sub> | ![watchmanconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_watchmanconfig.svg) | | |
+| <sub>[webpack](#webpack)</sub> | <sub>**webpack.base.conf.js**, **webpack.base.conf.coffee**, **webpack.base.conf.ts**, **webpack.common.js**, **webpack.common.coffee**, **webpack.common.ts**, **webpack.config.js**, **webpack.config.coffee**, **webpack.config.ts**, **webpack.config.base.js**, **webpack.config.base.coffee**, **webpack.config.base.ts**, **webpack.config.common.js**, **webpack.config.common.coffee**, **webpack.config.common.ts**, **webpack.config.dev.js**, **webpack.config.dev.coffee**, **webpack.config.dev.ts**, **webpack.config.development.js**, **webpack.config.development.coffee**, **webpack.config.development.ts**, **webpack.config.staging.js**, **webpack.config.staging.coffee**, **webpack.config.staging.ts**, **webpack.config.test.js**, **webpack.config.test.coffee**, **webpack.config.test.ts**, **webpack.config.prod.js**, **webpack.config.prod.coffee**, **webpack.config.prod.ts**, **webpack.config.production.js**, **webpack.config.production.coffee**, **webpack.config.production.ts**, **webpack.config.babel.js**, **webpack.config.babel.coffee**, **webpack.config.babel.ts**, **webpack.config.base.babel.js**, **webpack.config.base.babel.coffee**, **webpack.config.base.babel.ts**, **webpack.config.common.babel.js**, **webpack.config.common.babel.coffee**, **webpack.config.common.babel.ts**, **webpack.config.dev.babel.js**, **webpack.config.dev.babel.coffee**, **webpack.config.dev.babel.ts**, **webpack.config.development.babel.js**, **webpack.config.development.babel.coffee**, **webpack.config.development.babel.ts**, **webpack.config.staging.babel.js**, **webpack.config.staging.babel.coffee**, **webpack.config.staging.babel.ts**, **webpack.config.test.babel.js**, **webpack.config.test.babel.coffee**, **webpack.config.test.babel.ts**, **webpack.config.prod.babel.js**, **webpack.config.prod.babel.coffee**, **webpack.config.prod.babel.ts**, **webpack.config.production.babel.js**, **webpack.config.production.babel.coffee**, **webpack.config.production.babel.ts**, **webpack.dev.js**, **webpack.dev.coffee**, **webpack.dev.ts**, **webpack.dev.conf.js**, **webpack.dev.conf.coffee**, **webpack.dev.conf.ts**, **webpack.prod.js**, **webpack.prod.coffee**, **webpack.prod.ts**, **webpack.prod.conf.js**, **webpack.prod.conf.coffee**, **webpack.prod.conf.ts**, **webpack.mix.js**, **webpack.mix.coffee**, **webpack.mix.ts**, **webpack.test.conf.js**, **webpack.test.conf.coffee**, **webpack.test.conf.ts**</sub> | ![webpack_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_webpack.svg) | | |
+| <sub>[wercker](#wercker)</sub> | <sub>**wercker.yml**</sub> | ![wercker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wercker.svg) | | |
+| <sub>[wolfram](#wolfram)</sub> | <sub>`wolfram`</sub> | ![wolfram_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wolfram.svg) | | |
+| <sub>[word](#word)</sub> | <sub>doc, docx, docm, dot, dotx, dotm, wll</sub> | ![word_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_word.svg) | | |
+| <sub>[wurst](#wurst)</sub> | <sub>`wurstlang`, `wurst`</sub> | ![wurst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wurst.svg) | | |
+| <sub>[wxml](#wxml)</sub> | <sub>wxml</sub> | ![wxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxml.svg) | | |
+| <sub>[wxss](#wxss)</sub> | <sub>wxss</sub> | ![wxss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxss.svg) | | |
+| <sub>[xcode](#xcode)</sub> | <sub>xcodeproj</sub> | ![xcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xcode.svg) | | |
+| <sub>[xib](#xib)</sub> | <sub>xib</sub> | ![xib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xib.svg) | | |
+| <sub>[xliff](#xliff)</sub> | <sub>xliff, xlf</sub> | ![xliff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xliff.svg) | | |
+| <sub>[xml](#xml)</sub> | <sub>pex, tmlanguage, `xml`</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
+| <sub>[xsl](#xsl)</sub> | <sub>`xsl`</sub> | ![xsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xsl.svg) | | |
+| <sub>[yaml](#yaml)</sub> | <sub>`yaml`, `yaml-tmlanguage`</sub> | ![yaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yaml.svg) | ![yaml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_yaml.svg) |
+| <sub>[yamllint](#yamllint)</sub> | <sub>**.yamllint**</sub> | ![yamllint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yamllint.svg) | | |
+| <sub>[yang](#yang)</sub> | <sub>`yang`</sub> | ![yang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yang.svg) | | |
+| <sub>[yarn](#yarn)</sub> | <sub>**yarn.lock**, **.yarnrc**, **.yarnclean**, **.yarn-integrity**, **.yarn-metadata.json**, **.yarnignore**</sub> | ![yarn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yarn.svg) | | |
+| <sub>[yeoman](#yeoman)</sub> | <sub>**.yo-rc.json**</sub> | ![yeoman_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yeoman.svg) | | |
+| <sub>[zip](#zip)</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2</sub> | ![zip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip.svg) | | |
+| <sub>[zip2](#zip2)</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2</sub> | ![zip2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip2.svg) | | |
