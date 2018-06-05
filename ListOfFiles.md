@@ -236,9 +236,9 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[jar](#jar)</sub> | <sub>jar</sub> | ![jar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jar.svg) | | |
 | <sub>[java](#java)</sub> | <sub>`java`</sub> | ![java_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_java.svg) | | |
 | <sub>[jbuilder](#jbuilder)</sub> | <sub>jbuilder</sub> | ![jbuilder_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jbuilder.svg) | | |
-| <sub>[jenkins](#jenkins)</sub> | <sub>**jenkinsfile**</sub> | ![jenkins_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jenkins.svg) | | |
 | <sub>[jest](#jest)</sub> | <sub>**jest.config.js**, **jest.json**, **jest.config.json**, **.jestrc**</sub> | ![jest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jest.svg) | | |
 | <sub>[jekyll](#jekyll)</sub> | <sub>`jekyll`</sub> | ![jekyll_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jekyll.svg) | | |
+| <sub>[jenkins](#jenkins)</sub> | <sub>`jenkins`, `declarative`</sub> | ![jenkins_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jenkins.svg) | | |
 | <sub>[jinja](#jinja)</sub> | <sub>`jinja`</sub> | ![jinja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jinja.svg) | | |
 | <sub>[jpm](#jpm)</sub> | <sub>**.jpmignore**</sub> | ![jpm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jpm.svg) | | |
 | <sub>[js](#js)</sub> | <sub>`javascript`</sub> | ![js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_js.svg) | ![js_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_js.svg) |
