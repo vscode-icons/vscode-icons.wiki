@@ -142,7 +142,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[db](#db)</sub> | <sub>db</sub> | ![db_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_db.svg) | ![db_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_db.svg) |
 | <sub>[dependencies](#dependencies)</sub> | <sub>**dependencies.yml**</sub> | ![dependencies_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dependencies.svg) | | |
 | <sub>[delphi](#delphi)</sub> | <sub>`pascal`, `objectpascal`</sub> | ![delphi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_delphi.svg) | | |
-| <sub>[django](#django)</sub> | <sub>djt</sub> | ![django_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_django.svg) | | |
+| <sub>[django](#django)</sub> | <sub>djt, `django-html`, `django-txt`</sub> | ![django_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_django.svg) | | |
 | <sub>[dlang](#dlang)</sub> | <sub>`d`, `dscript`, `dml`, `diet`</sub> | ![dlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dlang.svg) | | |
 | <sub>[diff](#diff)</sub> | <sub>`diff`</sub> | ![diff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_diff.svg) | | |
 | <sub>[docker](#docker)</sub> | <sub>**.dockerignore**, **docker-compose.yml**, **docker-compose.ci-build.yml**, **docker-compose.override.yml**, **docker-compose.vs.debug.yml**, **docker-compose.vs.release.yml**, **docker-cloud.yml**, `dockerfile`</sub> | ![docker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docker.svg) | | |
