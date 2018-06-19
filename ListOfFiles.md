@@ -118,7 +118,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[coffeelint](#coffeelint)</sub> | <sub>**coffeelint.json**, **.coffeelintignore**</sub> | ![coffeelint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeelint.svg) | | |
 | <sub>[coffeescript](#coffeescript)</sub> | <sub>`coffeescript`</sub> | ![coffeescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeescript.svg) | | |
 | <sub>[conan](#conan)</sub> | <sub>**conanfile.txt**, **conanfile.py**</sub> | ![conan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_conan.svg) | | |
-| <sub>[config](#config)</sub> | <sub>`properties`, `dotenv`</sub> | ![config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_config.svg) | ![config_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_config.svg) |
+| <sub>[config](#config)</sub> | <sub>plist, `properties`, `dotenv`</sub> | ![config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_config.svg) | ![config_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_config.svg) |
 | <sub>[compass](#compass)</sub> | <sub></sub> | ![compass_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_compass.svg) | | |
 | <sub>[composer](#composer)</sub> | <sub>**composer.json**, **composer.lock**</sub> | ![composer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_composer.svg) | | |
 | <sub>[coveralls](#coveralls)</sub> | <sub>**.coveralls.yml**</sub> | ![coveralls_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coveralls.svg) | | |
