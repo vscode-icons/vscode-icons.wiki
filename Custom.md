@@ -1,21 +1,54 @@
 # Custom Icons
 
-In order to place your custom icons you will have to create a specific folder. Depending on your OS the path will be:
+In order to place your custom icons you will have to create a specific folder.
+
+On `Installed mode`, depending on your OS the path will be:
 
 - Windows: `C:\Users\<your_user>\AppData\Roaming\<Code Folder>\User\vsicons-custom-icons`
 - Linux: `/home/<your_user>/.config/<Code Folder>/User/vsicons-custom-icons`
 - Mac: `/Users/<your_user>/Library/Application Support/<Code Folder>/User/vsicons-custom-icons`
 
-`<Code Folder>` refers to the name of the folder of VSCode depending on the version:
+`<Code Folder>` refers to the name of the folder of `VSCode` depending on the version:
 
 - `Code` for the stable version.
 - `Code - Insiders` for the insiders version.
+- `Code - OSS` for the 3rd party distribution version.
+- `code-oss-dev` for the development version.
+
+On `Portable mode`, depending on your OS the path will be:
+
+- Windows: `<path_to_the_application>\<Data Folder>\user-data\vsicons-custom-icons`
+- Linux: `<path_to_the_application>/<Data Folder>/user-data/vsicons-custom-icons`
+- Mac: `<path_to_the_application>/<Data Folder>/user-data/vsicons-custom-icons`
+
+`<Data Folder>` refers to the name of the folder where `VSCode` stores the data depending on the OS:
+
+- `data` for `Winodws` and `Linux`, no matter the `VSCode` version.
+- `code-portable-data` for `Mac` and the stable `VSCode` version.
+- `code-insiders-portable-data` for `Mac` and the insiders `VSCode` version.
+
+More info on `Portable Mode` can be found [here](https://code.visualstudio.com/docs/editor/portable).
 
 Once you have created the folder you can put all your custom icons there. But, again, they have to follow `vscode-icons` naming conventions:
 
 - Files: `file_type_<value_of_icon_property>.svg`
 - Folders: `folder_type_<value_of_icon_property>.svg` & `folder_type_<value_of_icon_property>_opened.svg`
 - Default Files & Folders: `default_<value_of_icon_property>.svg`
+
+For example if you have declared a new icon like:
+
+```json
+{ "icon": "my-awesome-icon", "extensions": ["mai"], "format": "svg" }
+```
+
+then for file icons the filename of the icon must be
+
+- `file_type_mai.svg`
+
+and for folder icons
+
+- `folder_type_mai.svg`
+- `folder_type_mai_opened.svg`
 
 **Note that folders must have two icons!!**
 
