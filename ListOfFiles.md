@@ -174,7 +174,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[erlang2](#erlang2)</sub> | <sub>**emakefile**, **.emakerfile**, `erlang`</sub> | ![erlang2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erlang2.svg) | | |
 | <sub>[eslint](#eslint)</sub> | <sub>**.eslintrc**, **.eslintignore**, **.eslintcache**, **.eslintrc.js**, **.eslintrc.json**, **.eslintrc.yaml**, **.eslintrc.yml**</sub> | ![eslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eslint.svg) | | |
 | <sub>[eslint2](#eslint2)</sub> | <sub>**.eslintrc**, **.eslintignore**, **.eslintcache**, **.eslintrc.js**, **.eslintrc.json**, **.eslintrc.yaml**, **.eslintrc.yml**</sub> | ![eslint2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eslint2.svg) | | |
-| <sub>[excel](#excel)</sub> | <sub>xls, xlsx, xlsm, ods</sub> | ![excel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_excel.svg) | | |
+| <sub>[excel](#excel)</sub> | <sub>xls, xlsx, xlsm, ods, fods</sub> | ![excel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_excel.svg) | | |
 | <sub>[favicon](#favicon)</sub> | <sub>**favicon.ico**</sub> | ![favicon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_favicon.svg) | | |
 | <sub>[fbx](#fbx)</sub> | <sub>fbx</sub> | ![fbx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fbx.svg) | | |
 | <sub>[firebase](#firebase)</sub> | <sub>**.firebaserc**</sub> | ![firebase_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebase.svg) | | |
