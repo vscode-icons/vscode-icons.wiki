@@ -9,9 +9,11 @@ We're currently supporting:
 - :de: `German`
 - :it: `Italian`
 - :jp: `Japanese`
+- :brazil: `Portuguese (Brazil)`
 - :ru: `Russian`
 - :cn: `Simplified Chinese`
 - :es: `Spanish`
+- :tr: `Turkish`
 
 ----
 
@@ -34,6 +36,8 @@ Special thanks to the following translation contributors:
 - :de: [@jens1o](https://github.com/jens1o)
 - :it: [@mariotsi](https://github.com/mariotsi) [@sabinrimni](https://github.com/sabinrimni)
 - :jp: [@kimushu](https://github.com/kimushu)
+- :brazil: [@cgarbin](https://github.com/cgarbin)
 - :ru: [@ksvitkovsky](https://github.com/ksvitkovsky)
 - :cn: [@iFun](https://github.com/iFun) [@g-plane](https://github.com/g-plane)
 - :es: [@robertohuertasm](https://github.com/robertohuertasm)
+- :tr: [@kendinikertenkelebek](https://github.com/kendinikertenkelebek)
