@@ -2,7 +2,7 @@
 
 If you're a designer and you're willing to collaborate by showing your icons to the world you're more than welcome!!
 
-Please follow this few conventions:
+Please follow these few conventions:
 
 1. We're using SVG or PNG-24 but we prefer SVG if possible.
 1. 32x32
