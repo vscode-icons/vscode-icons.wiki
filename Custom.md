@@ -43,12 +43,12 @@ For example if you have declared a new icon like:
 
 then for file icons the filename of the icon must be
 
-- `file_type_mai.svg`
+- `file_type_my-awesome-icon.svg`
 
 and for folder icons
 
-- `folder_type_mai.svg`
-- `folder_type_mai_opened.svg`
+- `folder_type_my-awesome-icon.svg`
+- `folder_type_my-awesome-icon_opened.svg`
 
 **Note that folders must have two icons!!**
 
