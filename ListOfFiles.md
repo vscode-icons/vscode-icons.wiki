@@ -79,7 +79,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[babel2](#babel2)</sub> | <sub>**.babelrc**, **babelrc.js**, **.babelrc.js**, **babelrc.json**, **babel.config.js**, **.babelignore**</sub> | ![babel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel2.svg) | ![babel2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel2.svg) |
 | <sub>[bat](#bat)</sub> | <sub>`bat`</sub> | ![bat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bat.svg) | | |
 | <sub>[bazaar](#bazaar)</sub> | <sub>**.bzrignore**</sub> | ![bazaar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazaar.svg) | | |
-| <sub>[bazel](#bazel)</sub> | <sub>`bazel`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
+| <sub>[bazel](#bazel)</sub> | <sub>**.bazelrc**, **bazel.rc**, **bazel.bazelrc**, `bazel`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
 | <sub>[binary](#binary)</sub> | <sub>a, app, bin, cmo, cmx, cma, cmxa, cmi, dll, exe, hl, ilk, lib, n, ndll, o, obj, pyc, pyd, pyo, pdb, scpt, scptd, so</sub> | ![binary_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_binary.svg) | | |
 | <sub>[bithound](#bithound)</sub> | <sub>**.bithoundrc**</sub> | ![bithound_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bithound.svg) | | |
 | <sub>[blade](#blade)</sub> | <sub>`blade`, `laravel-blade`</sub> | ![blade_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_blade.svg) | | |
