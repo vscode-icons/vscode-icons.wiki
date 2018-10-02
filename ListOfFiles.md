@@ -445,6 +445,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[symfony](#symfony)</sub> | <sub>**symfony.lock**</sub> | ![symfony_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_symfony.svg) | ![symfony_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_symfony.svg) |
 | <sub>[systemverilog](#systemverilog)</sub> | <sub>`systemverilog`</sub> | ![systemverilog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_systemverilog.svg) | ![systemverilog_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_systemverilog.svg) |
 | <sub>[t4tt](#t4tt)</sub> | <sub>`t4`</sub> | ![t4tt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_t4tt.svg) | | |
+| <sub>[tt](#tt)</sub> | <sub>tt2, `tt`</sub> | ![tt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tt.svg) | | |
 | <sub>[tcl](#tcl)</sub> | <sub>tcl, exp</sub> | ![tcl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tcl.svg) | | |
 | <sub>[terraform](#terraform)</sub> | <sub>tfstate, `terraform`</sub> | ![terraform_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_terraform.svg) | | |
 | <sub>[test](#test)</sub> | <sub>tst</sub> | ![test_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_test.svg) | | |
