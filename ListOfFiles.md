@@ -74,7 +74,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[autoit](#autoit)</sub> | <sub>`autoit`</sub> | ![autoit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autoit.svg) | | |
 | <sub>[avro](#avro)</sub> | <sub>`avro`</sub> | ![avro_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_avro.svg) | | |
 | <sub>[aws](#aws)</sub> | <sub></sub> | ![aws_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aws.svg) | | |
-| <sub>[azure](#azure)</sub> | <sub>**azure-pipelines.yml**, `azcli`</sub> | ![azure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_azure.svg) | | |
+| <sub>[azure](#azure)</sub> | <sub>`azcli`</sub> | ![azure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_azure.svg) | | |
+| <sub>[azurepipelines](#azurepipelines)</sub> | <sub>**azure-pipelines.yml**, `azure-pipelines`</sub> | ![azurepipelines_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_azurepipelines.svg) | | |
 | <sub>[babel](#babel)</sub> | <sub>**.babelrc**, **babelrc.js**, **.babelrc.js**, **babelrc.json**, **babel.config.js**, **.babelignore**</sub> | ![babel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel.svg) | ![babel_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel.svg) |
 | <sub>[babel2](#babel2)</sub> | <sub>**.babelrc**, **babelrc.js**, **.babelrc.js**, **babelrc.json**, **babel.config.js**, **.babelignore**</sub> | ![babel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel2.svg) | ![babel2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel2.svg) |
 | <sub>[bat](#bat)</sub> | <sub>`bat`</sub> | ![bat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bat.svg) | | |
