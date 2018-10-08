@@ -28,4 +28,4 @@ npm run example -- --files actionscript angular
 npm run example -- --all
 ```
 
-The above syntax will create examples for all supported files and folders.
+The above syntax will create examples for all supported files and folders
