@@ -182,6 +182,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[firebase](#firebase)</sub> | <sub>**.firebaserc**</sub> | ![firebase_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebase.svg) | | |
 | <sub>[firestore](#firestore)</sub> | <sub>**firestore.rules**</sub> | ![firestore_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firestore.svg) | | |
 | <sub>[flash](#flash)</sub> | <sub>swf, swc</sub> | ![flash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flash.svg) | | |
+| <sub>[fla](#fla)</sub> | <sub>fla</sub> | ![fla_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fla.svg) | ![fla_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_fla.svg) |
 | <sub>[floobits](#floobits)</sub> | <sub>**.flooignore**</sub> | ![floobits_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_floobits.svg) | | |
 | <sub>[flow](#flow)</sub> | <sub>js.flow</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
 | <sub>[flow](#flow)</sub> | <sub>**.flowconfig**</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
@@ -498,6 +499,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[wxml](#wxml)</sub> | <sub>wxml</sub> | ![wxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxml.svg) | | |
 | <sub>[wxss](#wxss)</sub> | <sub>wxss</sub> | ![wxss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxss.svg) | | |
 | <sub>[xcode](#xcode)</sub> | <sub>xcodeproj</sub> | ![xcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xcode.svg) | | |
+| <sub>[xfl](#xfl)</sub> | <sub>xfl</sub> | ![xfl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xfl.svg) | ![xfl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_xfl.svg) |
 | <sub>[xib](#xib)</sub> | <sub>xib</sub> | ![xib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xib.svg) | | |
 | <sub>[xliff](#xliff)</sub> | <sub>xliff, xlf</sub> | ![xliff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xliff.svg) | | |
 | <sub>[xml](#xml)</sub> | <sub>pex, tmlanguage, `xml`</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
