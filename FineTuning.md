@@ -1,5 +1,7 @@
 # Fine tuning
 
+In this section you will find out how to change the icons associated to each extension. If you're looking for further customization in the [Custon Icons section](https://github.com/vscode-icons/vscode-icons/wiki/Custom) you will find information about how to use your own custom icons instead of the ones provided with the extension. Take into account that it's strongly recommended to read this section before proceeding to the [Custon Icons section](https://github.com/vscode-icons/vscode-icons/wiki/Custom).
+
 Along with the commands we introduced in the [Preset section](https://github.com/vscode-icons/vscode-icons/wiki/Presets), you will find some more (just press `F1` and type `icons`):
 
 - `Apply Icons Customization`: This command will regenerate the `Icons manifest` with your customizations and restart the IDE for the changes to take effect.
@@ -15,6 +17,16 @@ Each item of the array represents a file or a folder icon. The functionality is 
 
 Note that it's important to know what the current [supported file extensions / icons](https://github.com/vscode-icons/vscode-icons/blob/master/src/icon-manifest/supportedExtensions.ts) and [supported folder extensions / icons](https://github.com/vscode-icons/vscode-icons/blob/master/src/icon-manifest/supportedFolders.ts) are.
 
+The basic steps for customization are:
+
+1. Find the extension or folder you want to customize in the [supported file extensions file](https://github.com/vscode-icons/vscode-icons/blob/master/src/icon-manifest/supportedExtensions.ts) or in the [supported folder file](https://github.com/vscode-icons/vscode-icons/blob/master/src/icon-manifest/supportedFolders.ts).
+
+1. Copy the whole entry.
+
+1. Paste the content into your settings in one of the provided keys (i.e. *"vsicons.associations.files": [your copied entry here]*).
+
+1. Modify the copied to suit your needs (see the `Some Examples` section below).
+
 Along with the previous arrays you will have 4 more settings available that will help you customize how the default icons for files and folders look like:
 
 - `vsicons.associations.fileDefault.file`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
@@ -24,7 +36,7 @@ Along with the previous arrays you will have 4 more settings available that will
 
 ```js
 // this is a very simple interface.
-// your configuration will simply replace the default icon. See Custom Icons sections below.
+// your configuration will simply replace the default icon. See Custom Icons sections.
 "vsicons.associations.fileDefault.file": { "icon": "myfile", "format": "svg" },
 
 // if you want to disable default icons for folders that will do the trick
