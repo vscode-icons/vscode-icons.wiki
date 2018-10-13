@@ -1,6 +1,6 @@
 # Fine tuning
 
-Along with the commands we introduced above, you will find some more (just press `F1` and type `icons`):
+Along with the commands we introduced in the [Preset section](https://github.com/vscode-icons/vscode-icons/wiki/Presets), you will find some more (just press `F1` and type `icons`):
 
 - `Apply Icons Customization`: This command will regenerate the `Icons manifest` with your customizations and restart the IDE for the changes to take effect.
 - `Reset Project Detection Defaults`: This command will reset the project detection settings to their default values.
