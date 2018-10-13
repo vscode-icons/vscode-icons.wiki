@@ -24,6 +24,6 @@ These `presets` can also be automatically set by leveraging a new set of command
 
 Note that some of the `preset commands` will modify your `settings` at a different level. If you choose to modify them manually then you can also choose what `setting` are you going to use.
 
-**It's also important to say that if you choose to make a manual modification you will have to execute the `Apply Icons Customization` command *(see below)*.**
+**It's also important to say that if you choose to make a manual modification you will have to execute the `Apply Icons Customization` command *(see [Fine tuning section](https://github.com/vscode-icons/vscode-icons/wiki/FineTuning))*.**
 
 The `Angular Preset` will affect all icons beginning with `ng_` so you'd better name your custom icons accordingly if you want it to work flawlessly. :stuck_out_tongue_winking_eye:
