@@ -234,6 +234,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[image](#image)</sub> | <sub>jpeg, jpg, gif, png, bmp, tiff, ico</sub> | ![image_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_image.svg) | | |
 | <sub>[ini](#ini)</sub> | <sub>`ini`</sub> | ![ini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ini.svg) | ![ini_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ini.svg) |
 | <sub>[infopath](#infopath)</sub> | <sub>infopathxml, xsn, xsf, xtp2</sub> | ![infopath_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_infopath.svg) | | |
+| <sub>[ink](#ink)</sub> | <sub>`ink`</sub> | ![ink_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ink.svg) | | |
 | <sub>[ionic](#ionic)</sub> | <sub>**ionic.project**, **ionic.config.json**</sub> | ![ionic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ionic.svg) | | |
 | <sub>[jake](#jake)</sub> | <sub>**jakefile**, **jakefile.js**</sub> | ![jake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jake.svg) | | |
 | <sub>[jar](#jar)</sub> | <sub>jar</sub> | ![jar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jar.svg) | | |
