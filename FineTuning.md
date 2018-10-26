@@ -1,6 +1,6 @@
 # Fine tuning
 
-In this section you will find out how to change the icons associated to each extension. If you're looking for further customization in the [Custon Icons section](https://github.com/vscode-icons/vscode-icons/wiki/Custom) you will find information about how to use your own custom icons instead of the ones provided with the extension. Take into account that it's strongly recommended to read this section before proceeding to the [Custon Icons section](https://github.com/vscode-icons/vscode-icons/wiki/Custom).
+In this section you will find out how to change the icons associated to each extension. If you're looking for further customization in the [Custom Icons section](https://github.com/vscode-icons/vscode-icons/wiki/Custom) you will find information about how to use your own custom icons instead of the ones provided with the extension. Take into account that it's strongly recommended to read this section before proceeding to the [Custom Icons section](https://github.com/vscode-icons/vscode-icons/wiki/Custom).
 
 Along with the commands we introduced in the [Preset section](https://github.com/vscode-icons/vscode-icons/wiki/Presets), you will find some more (just press `F1` and type `icons`):
 
