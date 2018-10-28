@@ -17,6 +17,9 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[ai](#ai)</sub> | <sub>ai</sub> | ![ai_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai.svg) | | |
 | <sub>[ai2](#ai2)</sub> | <sub>ai</sub> | ![ai2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai2.svg) | | |
 | <sub>[al](#al)</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
+| <sub>[affinitydesigner](#affinitydesigner)</sub> | <sub>afdesign, affinitydesigner</sub> | ![affinitydesigner_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinitydesigner.svg) | | |
+| <sub>[affinityphoto](#affinityphoto)</sub> | <sub>afphoto, affinityphoto</sub> | ![affinityphoto_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinityphoto.svg) | | |
+| <sub>[affinitypublisher](#affinitypublisher)</sub> | <sub>afpub, affinitypublisher</sub> | ![affinitypublisher_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinitypublisher.svg) | | |
 | <sub>[angular](#angular)</sub> | <sub>**.angular-cli.json**, **angular-cli.json**, **angular.json**, **.angular.json**</sub> | ![angular_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_angular.svg) | | |
 | <sub>[ng_component_ts](#ng_component_ts)</sub> | <sub>component.ts</sub> | ![ng_component_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_ts.svg) | | |
 | <sub>[ng_component_js](#ng_component_js)</sub> | <sub>component.js</sub> | ![ng_component_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_js.svg) | | |
