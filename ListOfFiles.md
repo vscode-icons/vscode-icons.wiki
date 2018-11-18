@@ -97,6 +97,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[c2](#c2)</sub> | <sub>`c`</sub> | ![c2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c2.svg) | | |
 | <sub>[c_al](#c_al)</sub> | <sub>`c-al`</sub> | ![c_al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c_al.svg) | | |
 | <sub>[cabal](#cabal)</sub> | <sub>`cabal`</sub> | ![cabal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cabal.svg) | | |
+| <sub>[caddy](#caddy)</sub> | <sub>`caddyfile`</sub> | ![caddy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_caddy.svg) | | |
 | <sub>[cake](#cake)</sub> | <sub>cake</sub> | ![cake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cake.svg) | | |
 | <sub>[cakephp](#cakephp)</sub> | <sub></sub> | ![cakephp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cakephp.svg) | | |
 | <sub>[cargo](#cargo)</sub> | <sub>**cargo.toml**, **cargo.lock**</sub> | ![cargo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cargo.svg) | | |
