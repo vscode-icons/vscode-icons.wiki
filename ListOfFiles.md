@@ -14,6 +14,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[file](#file)</sub> | <sub></sub> | ![file_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_file.svg) | |
 | <sub>[access](#access)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access.svg) | | |
 | <sub>[actionscript](#actionscript)</sub> | <sub>`nextgenas`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | | |
+| <sub>[actionscript2](#actionscript2)</sub> | <sub>`nextgenas`</sub> | ![actionscript2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript2.svg) | ![actionscript2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_actionscript2.svg) |
 | <sub>[ai](#ai)</sub> | <sub>ai</sub> | ![ai_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai.svg) | | |
 | <sub>[ai2](#ai2)</sub> | <sub>ai</sub> | ![ai2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai2.svg) | | |
 | <sub>[al](#al)</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
