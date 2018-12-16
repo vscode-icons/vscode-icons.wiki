@@ -394,7 +394,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[rake](#rake)</sub> | <sub>rake</sub> | ![rake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rake.svg) | | |
 | <sub>[rake](#rake)</sub> | <sub>**rakefile**</sub> | ![rake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rake.svg) | | |
 | <sub>[raml](#raml)</sub> | <sub>`raml`</sub> | ![raml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_raml.svg) | | |
-| <sub>[razor](#razor)</sub> | <sub>`razor`</sub> | ![razor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_razor.svg) | | |
+| <sub>[razor](#razor)</sub> | <sub>`razor`, `aspnetcorerazor`</sub> | ![razor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_razor.svg) | | |
 | <sub>[reactjs](#reactjs)</sub> | <sub>`javascriptreact`</sub> | ![reactjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactjs.svg) | | |
 | <sub>[reacttemplate](#reacttemplate)</sub> | <sub>rt</sub> | ![reacttemplate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reacttemplate.svg) | | |
 | <sub>[reactts](#reactts)</sub> | <sub>`typescriptreact`</sub> | ![reactts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactts.svg) | | |
