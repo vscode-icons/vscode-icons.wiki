@@ -1,4 +1,3 @@
-## Project Auto-Detection
 # Project Auto-Detection
 
 With the introduction of the project specific icons toggling feature, we also introduced the auto project detection feature, that will automatically detect what type of project you have opened in your workspace and prompt you to toggle the icons accordingly.
