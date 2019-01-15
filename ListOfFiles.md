@@ -215,6 +215,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[gradle](#gradle)</sub> | <sub>gradle</sub> | ![gradle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle.svg) | | |
 | <sub>[graphql](#graphql)</sub> | <sub>**.gqlconfig**, `graphql`</sub> | ![graphql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphql.svg) | | |
 | <sub>[graphviz](#graphviz)</sub> | <sub>`dot`</sub> | ![graphviz_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphviz.svg) | | |
+| <sub>[gridsome](#gridsome)</sub> | <sub>**gridsome.config.js**, **gridsome.config.ts**</sub> | ![gridsome_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gridsome.svg) | | |
 | <sub>[groovy](#groovy)</sub> | <sub>`groovy`</sub> | ![groovy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy.svg) | | |
 | <sub>[groovy2](#groovy2)</sub> | <sub>`groovy`</sub> | ![groovy2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy2.svg) | | |
 | <sub>[grunt](#grunt)</sub> | <sub>**gruntfile.js**, **gruntfile.coffee**, **gruntfile.ts**, **gruntfile.babel.js**, **gruntfile.babel.coffee**, **gruntfile.babel.ts**</sub> | ![grunt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_grunt.svg) | | |
@@ -367,7 +368,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[poedit](#poedit)</sub> | <sub>po, mo</sub> | ![poedit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_poedit.svg) | | |
 | <sub>[polymer](#polymer)</sub> | <sub>`polymer`</sub> | ![polymer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_polymer.svg) | | |
 | <sub>[postcss](#postcss)</sub> | <sub>`postcss`</sub> | ![postcss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcss.svg) | | |
-| <sub>[postcssconfig](#postcssconfig)</sub> | <sub>**.postcssrc**, **.postcssrc.js**, **postcss.config.js**</sub> | ![postcssconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcssconfig.svg) | | |
+| <sub>[postcssconfig](#postcssconfig)</sub> | <sub>**.postcssrc**, **.postcssrc.json**, **.postcssrc.yml**, **.postcssrc.js**, **postcss.config.js**</sub> | ![postcssconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcssconfig.svg) | | |
 | <sub>[powerpoint](#powerpoint)</sub> | <sub>pot, potx, potm, pps, ppsx, ppsm, ppt, pptx, pptm, pa, ppa, ppam, sldm, sldx</sub> | ![powerpoint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powerpoint.svg) | | |
 | <sub>[powershell](#powershell)</sub> | <sub>`powershell`</sub> | ![powershell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powershell.svg) | | |
 | <sub>[prettier](#prettier)</sub> | <sub>**.prettierrc**, **.prettierignore**</sub> | ![prettier_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prettier.svg) | ![prettier_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_prettier.svg) |
@@ -467,7 +468,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[textile](#textile)</sub> | <sub>`textile`</sub> | ![textile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_textile.svg) | | |
 | <sub>[tfs](#tfs)</sub> | <sub>**.tfignore**</sub> | ![tfs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tfs.svg) | | |
 | <sub>[todo](#todo)</sub> | <sub>todo</sub> | ![todo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_todo.svg) | ![todo_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_todo.svg) |
-| <sub>[toml](#toml)</sub> | <sub>`toml`</sub> | ![toml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toml.svg) | | |
+| <sub>[toml](#toml)</sub> | <sub>`toml`</sub> | ![toml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toml.svg) | ![toml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_toml.svg) |
 | <sub>[travis](#travis)</sub> | <sub>**.travis.yml**</sub> | ![travis_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_travis.svg) | | |
 | <sub>[tsconfig](#tsconfig)</sub> | <sub>**tsconfig.json**, **tsconfig.app.json**, **tsconfig.spec.json**, **tsconfig.e2e.json**, **tsconfig.base.json**, **tsconfig.common.json**, **tsconfig.dev.json**, **tsconfig.development.json**, **tsconfig.staging.json**, **tsconfig.test.json**, **tsconfig.prod.json**, **tsconfig.production.json**</sub> | ![tsconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tsconfig.svg) | | |
 | <sub>[tslint](#tslint)</sub> | <sub>**tslint.json**, **tslint.yaml**, **tslint.yml**</sub> | ![tslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tslint.svg) | | |
