@@ -186,6 +186,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[favicon](#favicon)</sub> | <sub>**favicon.ico**</sub> | ![favicon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_favicon.svg) | | |
 | <sub>[fbx](#fbx)</sub> | <sub>fbx</sub> | ![fbx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fbx.svg) | | |
 | <sub>[firebase](#firebase)</sub> | <sub>**.firebaserc**</sub> | ![firebase_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebase.svg) | | |
+| <sub>[firebasehosting](#firebasehosting)</sub> | <sub>**firebase.json**</sub> | ![firebasehosting_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebasehosting.svg) | ![firebasehosting_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_firebasehosting.svg) |
 | <sub>[firestore](#firestore)</sub> | <sub>**firestore.rules**</sub> | ![firestore_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firestore.svg) | | |
 | <sub>[flash](#flash)</sub> | <sub>swf, swc</sub> | ![flash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flash.svg) | | |
 | <sub>[fla](#fla)</sub> | <sub>fla</sub> | ![fla_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fla.svg) | ![fla_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_fla.svg) |
@@ -514,6 +515,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[xsl](#xsl)</sub> | <sub>`xsl`</sub> | ![xsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xsl.svg) | | |
 | <sub>[yaml](#yaml)</sub> | <sub>`yaml`, `yaml-tmlanguage`</sub> | ![yaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yaml.svg) | ![yaml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_yaml.svg) |
 | <sub>[yamllint](#yamllint)</sub> | <sub>**.yamllint**</sub> | ![yamllint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yamllint.svg) | | |
+| <sub>[yandex](#yandex)</sub> | <sub>**.yaspellerrc**, **.yaspeller.json**</sub> | ![yandex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yandex.svg) | | |
 | <sub>[yang](#yang)</sub> | <sub>`yang`</sub> | ![yang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yang.svg) | | |
 | <sub>[yarn](#yarn)</sub> | <sub>**yarn.lock**, **.yarnrc**, **.yarnclean**, **.yarn-integrity**, **.yarn-metadata.json**, **.yarnignore**</sub> | ![yarn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yarn.svg) | | |
 | <sub>[yeoman](#yeoman)</sub> | <sub>**.yo-rc.json**</sub> | ![yeoman_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yeoman.svg) | | |
