@@ -403,6 +403,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[reacttemplate](#reacttemplate)</sub> | <sub>rt</sub> | ![reacttemplate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reacttemplate.svg) | | |
 | <sub>[reactts](#reactts)</sub> | <sub>`typescriptreact`</sub> | ![reactts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactts.svg) | | |
 | <sub>[reason](#reason)</sub> | <sub>`reason`</sub> | ![reason_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reason.svg) | | |
+| <sub>[red](#red)</sub> | <sub>`red`</sub> | ![red_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_red.svg) | | |
 | <sub>[rest](#rest)</sub> | <sub>`restructuredtext`</sub> | ![rest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rest.svg) | | |
 | <sub>[registry](#registry)</sub> | <sub>reg</sub> | ![registry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_registry.svg) | | |
 | <sub>[riot](#riot)</sub> | <sub>`riot`</sub> | ![riot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_riot.svg) | | |
