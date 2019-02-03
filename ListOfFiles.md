@@ -194,6 +194,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[floobits](#floobits)</sub> | <sub>**.flooignore**</sub> | ![floobits_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_floobits.svg) | | |
 | <sub>[flow](#flow)</sub> | <sub>js.flow</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
 | <sub>[flow](#flow)</sub> | <sub>**.flowconfig**</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
+| <sub>[flutter](#flutter)</sub> | <sub>**.flutter-plugins**, **.metadata**</sub> | ![flutter_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flutter.svg) | | |
+| <sub>[flutter_package](#flutter_package)</sub> | <sub>**pubspec.lock**, **pubspec.yaml**, **.packages**</sub> | ![flutter_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flutter_package.svg) | | |
 | <sub>[font](#font)</sub> | <sub>woff, woff2, ttf, otf, eot, pfa, pfb, sfd</sub> | ![font_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_font.svg) | ![font_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_font.svg) |
 | <sub>[fortran](#fortran)</sub> | <sub>`fortran`, `fortran-modern`</sub> | ![fortran_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fortran.svg) | | |
 | <sub>[fossa](#fossa)</sub> | <sub>**.fossaignore**</sub> | ![fossa_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossa.svg) | | |
@@ -212,6 +214,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[glide](#glide)</sub> | <sub>**glide.yml**</sub> | ![glide_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glide.svg) | | |
 | <sub>[glsl](#glsl)</sub> | <sub>`glsl`</sub> | ![glsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glsl.svg) | | |
 | <sub>[go](#go)</sub> | <sub>`go`</sub> | ![go_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go.svg) | | |
+| <sub>[go_package](#go_package)</sub> | <sub>**go.sum**, **go.mod**</sub> | ![go_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go_package.svg) | | |
 | <sub>[godot](#godot)</sub> | <sub>`gdscript`</sub> | ![godot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_godot.svg) | | |
 | <sub>[gradle](#gradle)</sub> | <sub>gradle</sub> | ![gradle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle.svg) | | |
 | <sub>[graphql](#graphql)</sub> | <sub>**.gqlconfig**, `graphql`</sub> | ![graphql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphql.svg) | | |
