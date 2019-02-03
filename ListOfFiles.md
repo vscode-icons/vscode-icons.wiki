@@ -341,6 +341,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[openHAB](#openHAB)</sub> | <sub>`openhab`</sub> | ![openHAB_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openHAB.svg) | ![openHAB_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_openHAB.svg) |
 | <sub>[org](#org)</sub> | <sub>org</sub> | ![org_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_org.svg) | | |
 | <sub>[outlook](#outlook)</sub> | <sub>pst, bcmx, otm, msg, oft</sub> | ![outlook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_outlook.svg) | | |
+| <sub>[ovpn](#ovpn)</sub> | <sub>ovpn</sub> | ![ovpn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ovpn.svg) | | |
 | <sub>[package](#package)</sub> | <sub>pkg</sub> | ![package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_package.svg) | | |
 | <sub>[paket](#paket)</sub> | <sub>**paket.dependencies**, **paket.lock**, **paket.references**, **paket.template**, **paket.local**</sub> | ![paket_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_paket.svg) | | |
 | <sub>[patch](#patch)</sub> | <sub>patch</sub> | ![patch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_patch.svg) | | |
