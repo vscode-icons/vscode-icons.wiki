@@ -345,6 +345,9 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[paket](#paket)</sub> | <sub>**paket.dependencies**, **paket.lock**, **paket.references**, **paket.template**, **paket.local**</sub> | ![paket_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_paket.svg) | | |
 | <sub>[patch](#patch)</sub> | <sub>patch</sub> | ![patch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_patch.svg) | | |
 | <sub>[pcl](#pcl)</sub> | <sub>pcd</sub> | ![pcl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pcl.svg) | ![pcl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_pcl.svg) |
+| <sub>[pddl](#pddl)</sub> | <sub>`pddl`</sub> | ![pddl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pddl.svg) | | |
+| <sub>[pddl_plan](#pddl_plan)</sub> | <sub>`plan`</sub> | ![pddl_plan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pddl_plan.svg) | | |
+| <sub>[pddl_happenings](#pddl_happenings)</sub> | <sub>`happenings`</sub> | ![pddl_happenings_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pddl_happenings.svg) | | |
 | <sub>[pdf](#pdf)</sub> | <sub>pdf</sub> | ![pdf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pdf.svg) | | |
 | <sub>[pdf2](#pdf2)</sub> | <sub>pdf</sub> | ![pdf2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pdf2.svg) | | |
 | <sub>[perl](#perl)</sub> | <sub>`perl`</sub> | ![perl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl.svg) | | |
