@@ -87,6 +87,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[bazel](#bazel)</sub> | <sub>**.bazelrc**, **bazel.rc**, **bazel.bazelrc**, `bazel`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
 | <sub>[binary](#binary)</sub> | <sub>a, app, bin, cmo, cmx, cma, cmxa, cmi, dll, exe, hl, ilk, lib, n, ndll, o, obj, pyc, pyd, pyo, pdb, scpt, scptd, so</sub> | ![binary_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_binary.svg) | | |
 | <sub>[bithound](#bithound)</sub> | <sub>**.bithoundrc**</sub> | ![bithound_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bithound.svg) | | |
+| <sub>[bitbucketpipeline](#bitbucketpipeline)</sub> | <sub>**bitbucket-pipelines.yml**</sub> | ![bitbucketpipeline_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bitbucketpipeline.svg) | | |
 | <sub>[blade](#blade)</sub> | <sub>`blade`, `laravel-blade`</sub> | ![blade_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_blade.svg) | | |
 | <sub>[bolt](#bolt)</sub> | <sub>`bolt`</sub> | ![bolt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bolt.svg) | | |
 | <sub>[bower](#bower)</sub> | <sub>**.bowerrc**, **bower.json**</sub> | ![bower_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bower.svg) | | |
