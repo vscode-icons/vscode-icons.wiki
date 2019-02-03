@@ -15,11 +15,11 @@ But before you can even use them you will have to go to your `settings` and make
 
 Each item of the array represents a file or a folder icon. The functionality is the same for `files` and `folders`.
 
-Note that it's important to know what the current [supported file extensions / icons](https://github.com/vscode-icons/vscode-icons/blob/master/src/icon-manifest/supportedExtensions.ts) and [supported folder extensions / icons](https://github.com/vscode-icons/vscode-icons/blob/master/src/icon-manifest/supportedFolders.ts) are.
+Note that it's important to know what the current [supported file extensions / icons](https://github.com/vscode-icons/vscode-icons/blob/master/src/iconsManifest/supportedExtensions.ts) and [supported folder extensions / icons](https://github.com/vscode-icons/vscode-icons/blob/master/src/iconsManifest/supportedFolders.ts) are.
 
 The basic steps for customization are:
 
-1. Find the extension or folder you want to customize in the [supported file extensions file](https://github.com/vscode-icons/vscode-icons/blob/master/src/icon-manifest/supportedExtensions.ts) or in the [supported folder file](https://github.com/vscode-icons/vscode-icons/blob/master/src/icon-manifest/supportedFolders.ts).
+1. Find the extension or folder you want to customize in the [supported file extensions file](https://github.com/vscode-icons/vscode-icons/blob/master/src/iconsManifest/supportedExtensions.ts) or in the [supported folder file](https://github.com/vscode-icons/vscode-icons/blob/master/src/iconsManifest/supportedFolders.ts).
 
 1. Copy the whole entry.
 
@@ -55,7 +55,8 @@ Along with the previous arrays you will have 4 more settings available that will
 // Adding new filename extensions to an already supported icon.
 // note: the format must match the existing one. If not, it will use the extension you provide.
 "vsicons.associations.files": [
-    { "icon": "webpack",  "extensions": ["webpack.config.test.js"], "filename": true, "format": "svg" }
+  { "icon": "webpack",  "extensions": ["webpack.config.test.js"], "filename": true, "format": "svg" }
+]
 
 // Disabling an already supported icon.
 // note: this is, indeed, the functionality that presets are leveraging.
@@ -90,6 +91,6 @@ Along with the previous arrays you will have 4 more settings available that will
 // and the other defined icons. You may be tempted to use the `disabled` property but `overrides`
 // is your friend here. Just remember that `overrides` will remove the older entry and add yours.
 "vsicons.associations.folders": [
-    { "icon": "src", "extensions": ["src"], "format": "svg", "overrides": "src" }
+  { "icon": "src", "extensions": ["src"], "format": "svg", "overrides": "src" }
 ]
 ```
