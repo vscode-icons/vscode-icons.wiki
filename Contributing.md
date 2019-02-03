@@ -9,3 +9,7 @@ Please follow these few conventions:
 1. Add a 2 pixel margin around it.
 1. Center the icon.
 1. It must be transparent.
+
+In case you're using Adobe Illustrator use `Export for Screens` with the following configuration:
+
+![](http://downloads.codecoding.com/wiki_vscode_illustrator_settings.PNG)
