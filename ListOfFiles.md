@@ -198,7 +198,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[flutter](#flutter)</sub> | <sub>**.flutter-plugins**, **.metadata**</sub> | ![flutter_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flutter.svg) | | |
 | <sub>[flutter_package](#flutter_package)</sub> | <sub>**pubspec.lock**, **pubspec.yaml**, **.packages**</sub> | ![flutter_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flutter_package.svg) | | |
 | <sub>[font](#font)</sub> | <sub>woff, woff2, ttf, otf, eot, pfa, pfb, sfd</sub> | ![font_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_font.svg) | ![font_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_font.svg) |
-| <sub>[fortran](#fortran)</sub> | <sub>`fortran`, `fortran-modern`</sub> | ![fortran_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fortran.svg) | | |
+| <sub>[fortran](#fortran)</sub> | <sub>`fortran`, `fortran-modern`, `FortranFreeForm`, `fortran_fixed-form`</sub> | ![fortran_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fortran.svg) | | |
 | <sub>[fossa](#fossa)</sub> | <sub>**.fossaignore**</sub> | ![fossa_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossa.svg) | | |
 | <sub>[fossil](#fossil)</sub> | <sub>**ignore-glob**</sub> | ![fossil_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossil.svg) | | |
 | <sub>[fsharp](#fsharp)</sub> | <sub>`fsharp`</sub> | ![fsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsharp.svg) | | |
@@ -245,6 +245,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[idrisbin](#idrisbin)</sub> | <sub>ibc</sub> | ![idrisbin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idrisbin.svg) | | |
 | <sub>[idrispkg](#idrispkg)</sub> | <sub>ipkg</sub> | ![idrispkg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idrispkg.svg) | | |
 | <sub>[image](#image)</sub> | <sub>jpeg, jpg, gif, png, bmp, tiff, ico</sub> | ![image_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_image.svg) | | |
+| <sub>[imba](#imba)</sub> | <sub>`imba`</sub> | ![imba_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_imba.svg) | | |
 | <sub>[ini](#ini)</sub> | <sub>`ini`</sub> | ![ini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ini.svg) | ![ini_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ini.svg) |
 | <sub>[infopath](#infopath)</sub> | <sub>infopathxml, xsn, xsf, xtp2</sub> | ![infopath_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_infopath.svg) | | |
 | <sub>[ink](#ink)</sub> | <sub>`ink`</sub> | ![ink_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ink.svg) | | |
