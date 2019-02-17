@@ -82,6 +82,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[azurepipelines](#azurepipelines)</sub> | <sub>**azure-pipelines.yml**, `azure-pipelines`</sub> | ![azurepipelines_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_azurepipelines.svg) | | |
 | <sub>[babel](#babel)</sub> | <sub>**.babelrc**, **babelrc.js**, **.babelrc.js**, **babelrc.json**, **babel.config.js**, **.babelignore**</sub> | ![babel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel.svg) | ![babel_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel.svg) |
 | <sub>[babel2](#babel2)</sub> | <sub>**.babelrc**, **babelrc.js**, **.babelrc.js**, **babelrc.json**, **babel.config.js**, **.babelignore**</sub> | ![babel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_babel2.svg) | ![babel2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_babel2.svg) |
+| <sub>[ballerina](#ballerina)</sub> | <sub>`ballerina`</sub> | ![ballerina_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ballerina.svg) | | |
 | <sub>[bat](#bat)</sub> | <sub>`bat`</sub> | ![bat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bat.svg) | | |
 | <sub>[bazaar](#bazaar)</sub> | <sub>**.bzrignore**</sub> | ![bazaar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazaar.svg) | | |
 | <sub>[bazel](#bazel)</sub> | <sub>**.bazelrc**, **bazel.rc**, **bazel.bazelrc**, `bazel`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
@@ -324,6 +325,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[monotone](#monotone)</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
 | <sub>[mson](#mson)</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
 | <sub>[mustache](#mustache)</sub> | <sub>mustache, mst</sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | ![mustache_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mustache.svg) |
+| <sub>[netlify](#netlify)</sub> | <sub>**netlify.toml**</sub> | ![netlify_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_netlify.svg) | | |
 | <sub>[nginx](#nginx)</sub> | <sub>**nginx.conf**</sub> | ![nginx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nginx.svg) | | |
 | <sub>[nim](#nim)</sub> | <sub>`nim`, `nimble`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
 | <sub>[njsproj](#njsproj)</sub> | <sub>njsproj</sub> | ![njsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_njsproj.svg) | | |
@@ -375,6 +377,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[plsql_package_spec](#plsql_package_spec)</sub> | <sub>pks</sub> | ![plsql_package_spec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_spec.svg) | | |
 | <sub>[poedit](#poedit)</sub> | <sub>po, mo</sub> | ![poedit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_poedit.svg) | | |
 | <sub>[polymer](#polymer)</sub> | <sub>`polymer`</sub> | ![polymer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_polymer.svg) | | |
+| <sub>[pony](#pony)</sub> | <sub>`pony`</sub> | ![pony_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pony.svg) | | |
 | <sub>[postcss](#postcss)</sub> | <sub>`postcss`</sub> | ![postcss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcss.svg) | | |
 | <sub>[postcssconfig](#postcssconfig)</sub> | <sub>**.postcssrc**, **.postcssrc.json**, **.postcssrc.yml**, **.postcssrc.js**, **postcss.config.js**</sub> | ![postcssconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcssconfig.svg) | | |
 | <sub>[powerpoint](#powerpoint)</sub> | <sub>pot, potx, potm, pps, ppsx, ppsm, ppt, pptx, pptm, pa, ppa, ppam, sldm, sldx</sub> | ![powerpoint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powerpoint.svg) | | |
