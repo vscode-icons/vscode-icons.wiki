@@ -338,6 +338,29 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[monotone](#monotone)</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
 | <sub>[mson](#mson)</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
 | <sub>[mustache](#mustache)</sub> | <sub>mustache, mst</sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | ![mustache_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mustache.svg) |
+| <sub>[nestjs](#nestjs)</sub> | <sub>**.nest-cli.json**, **nest-cli.json**, **nestconfig.json**, **.nestconfig.json**</sub> | ![nestjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nestjs.svg) | | |
+| <sub>[nest_adapter_js](#nest_adapter_js)</sub> | <sub>adapter.js</sub> | ![nest_adapter_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_adapter_js.svg) | | |
+| <sub>[nest_adapter_ts](#nest_adapter_ts)</sub> | <sub>adapter.ts</sub> | ![nest_adapter_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_adapter_ts.svg) | | |
+| <sub>[nest_controller_js](#nest_controller_js)</sub> | <sub>controller.js</sub> | ![nest_controller_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_controller_js.svg) | | |
+| <sub>[nest_controller_ts](#nest_controller_ts)</sub> | <sub>controller.ts</sub> | ![nest_controller_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_controller_ts.svg) | | |
+| <sub>[nest_decorator_js](#nest_decorator_js)</sub> | <sub>decorator.js</sub> | ![nest_decorator_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_decorator_js.svg) | | |
+| <sub>[nest_decorator_ts](#nest_decorator_ts)</sub> | <sub>decorator.ts</sub> | ![nest_decorator_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_decorator_ts.svg) | | |
+| <sub>[nest_filter_js](#nest_filter_js)</sub> | <sub>filter.js</sub> | ![nest_filter_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_filter_js.svg) | | |
+| <sub>[nest_filter_ts](#nest_filter_ts)</sub> | <sub>filter.ts</sub> | ![nest_filter_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_filter_ts.svg) | | |
+| <sub>[nest_gateway_js](#nest_gateway_js)</sub> | <sub>gateway.js</sub> | ![nest_gateway_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_gateway_js.svg) | | |
+| <sub>[nest_gateway_ts](#nest_gateway_ts)</sub> | <sub>gateway.ts</sub> | ![nest_gateway_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_gateway_ts.svg) | | |
+| <sub>[nest_guard_js](#nest_guard_js)</sub> | <sub>guard.js</sub> | ![nest_guard_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_guard_js.svg) | | |
+| <sub>[nest_guard_ts](#nest_guard_ts)</sub> | <sub>guard.ts</sub> | ![nest_guard_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_guard_ts.svg) | | |
+| <sub>[nest_interceptor_js](#nest_interceptor_js)</sub> | <sub>interceptor.js</sub> | ![nest_interceptor_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_interceptor_js.svg) | | |
+| <sub>[nest_interceptor_ts](#nest_interceptor_ts)</sub> | <sub>interceptor.ts</sub> | ![nest_interceptor_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_interceptor_ts.svg) | | |
+| <sub>[nest_middleware_js](#nest_middleware_js)</sub> | <sub>middleware.js</sub> | ![nest_middleware_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_middleware_js.svg) | | |
+| <sub>[nest_middleware_ts](#nest_middleware_ts)</sub> | <sub>middleware.ts</sub> | ![nest_middleware_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_middleware_ts.svg) | | |
+| <sub>[nest_module_js](#nest_module_js)</sub> | <sub>module.js</sub> | ![nest_module_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_module_js.svg) | | |
+| <sub>[nest_module_ts](#nest_module_ts)</sub> | <sub>module.ts</sub> | ![nest_module_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_module_ts.svg) | | |
+| <sub>[nest_pipe_js](#nest_pipe_js)</sub> | <sub>pipe.js</sub> | ![nest_pipe_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_pipe_js.svg) | | |
+| <sub>[nest_pipe_ts](#nest_pipe_ts)</sub> | <sub>pipe.ts</sub> | ![nest_pipe_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_pipe_ts.svg) | | |
+| <sub>[nest_service_js](#nest_service_js)</sub> | <sub>service.js</sub> | ![nest_service_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_service_js.svg) | | |
+| <sub>[nest_service_ts](#nest_service_ts)</sub> | <sub>service.ts</sub> | ![nest_service_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_service_ts.svg) | | |
 | <sub>[netlify](#netlify)</sub> | <sub>**netlify.toml**</sub> | ![netlify_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_netlify.svg) | | |
 | <sub>[nginx](#nginx)</sub> | <sub>**nginx.conf**</sub> | ![nginx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nginx.svg) | | |
 | <sub>[nim](#nim)</sub> | <sub>`nim`, `nimble`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
