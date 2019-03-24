@@ -140,6 +140,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[config](#config)</sub> | <sub>plist, `properties`, `dotenv`</sub> | ![config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_config.svg) | ![config_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_config.svg) |
 | <sub>[compass](#compass)</sub> | <sub></sub> | ![compass_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_compass.svg) | | |
 | <sub>[composer](#composer)</sub> | <sub>**composer.json**, **composer.lock**</sub> | ![composer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_composer.svg) | | |
+| <sub>[chef_cookbook](#chef_cookbook)</sub> | <sub>`cookbook`</sub> | ![chef_cookbook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_chef_cookbook.svg) | | |
 | <sub>[coveralls](#coveralls)</sub> | <sub>**.coveralls.yml**</sub> | ![coveralls_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coveralls.svg) | | |
 | <sub>[cpp](#cpp)</sub> | <sub>`cpp`</sub> | ![cpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp.svg) | | |
 | <sub>[cpp2](#cpp2)</sub> | <sub>`cpp`</sub> | ![cpp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp2.svg) | | |
@@ -335,6 +336,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[mlang](#mlang)</sub> | <sub>`mlang`, `powerquerymlanguage`</sub> | ![mlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mlang.svg) | ![mlang_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mlang.svg) |
 | <sub>[mocha](#mocha)</sub> | <sub>**.mocharc**, **mocha.opts**, **.mocharc.js**, **.mocharc.json**, **.mocharc.yaml**, **.mocharc.yml**</sub> | ![mocha_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mocha.svg) | | |
 | <sub>[mojolicious](#mojolicious)</sub> | <sub>`mojolicious`</sub> | ![mojolicious_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mojolicious.svg) | | |
+| <sub>[mongo](#mongo)</sub> | <sub>`mongo`</sub> | ![mongo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mongo.svg) | | |
 | <sub>[monotone](#monotone)</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
 | <sub>[mson](#mson)</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
 | <sub>[mustache](#mustache)</sub> | <sub>mustache, mst</sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | ![mustache_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mustache.svg) |
@@ -404,7 +406,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[phpcsfixer](#phpcsfixer)</sub> | <sub>**.php_cs**, **.php_cs.dist**</sub> | ![phpcsfixer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpcsfixer.svg) | | |
 | <sub>[phpunit](#phpunit)</sub> | <sub>**phpunit**, **phpunit.xml**, **phpunit.xml.dist**</sub> | ![phpunit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpunit.svg) | | |
 | <sub>[phraseapp](#phraseapp)</sub> | <sub>**.phraseapp.yml**</sub> | ![phraseapp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phraseapp.svg) | | |
-| <sub>[pip](#pip)</sub> | <sub>**pipfile**, **pipfile.lock**</sub> | ![pip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pip.svg) | | |
+| <sub>[pip](#pip)</sub> | <sub>**pipfile**, **pipfile.lock**, `pip-requirements`</sub> | ![pip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pip.svg) | | |
 | <sub>[plantuml](#plantuml)</sub> | <sub>pu, plantuml, iuml, puml</sub> | ![plantuml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plantuml.svg) | | |
 | <sub>[plsql](#plsql)</sub> | <sub>`plsql`, `oracle`</sub> | ![plsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql.svg) | | |
 | <sub>[plsql_package](#plsql_package)</sub> | <sub>pck</sub> | ![plsql_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package.svg) | | |
