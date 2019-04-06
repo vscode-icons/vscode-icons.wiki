@@ -1,6 +1,12 @@
 <!-- markdownlint-disable MD041-->
 <!-- markdownlint-disable MD004-->
 
+**Use imperative for the title.**
+
+Since this usually will be the same as the commit message, use imperative for it too.
+For more info, see this [guideline](
+https://github.com/trein/dev-best-practices/wiki/Git-Commit-Best-Practices#write-good-commit-messages).
+
 > _**Fixes #IssueNumber**_
 
 Reference the issue, if it exists. Use:
