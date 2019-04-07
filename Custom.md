@@ -23,7 +23,7 @@ On `Portable mode`, depending on your OS the path will be:
 
 `<Data Folder>` refers to the name of the folder where `VSCode` stores the data depending on the OS:
 
-- `data` for `Winodws` and `Linux`, no matter the `VSCode` version.
+- `data` for `Windows` and `Linux`, no matter the `VSCode` version.
 - `code-portable-data` for `Mac` and the stable `VSCode` version.
 - `code-insiders-portable-data` for `Mac` and the insiders `VSCode` version.
 
