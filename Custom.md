@@ -1,6 +1,6 @@
 # Custom Icons
 
-In order to place your custom icons you will have to create a specific folder.
+In order to place your custom icons you will have to create a specific folder named `vsicons-custom-icons`.
 
 On `Installed mode`, depending on your OS the path will be:
 
