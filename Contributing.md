@@ -9,6 +9,7 @@ Please follow these few conventions:
 1. Add a 2 pixel margin around it.
 1. Center the icon.
 1. It must be transparent.
+1. Avoid using white color `(#ffffff)` in icons. Use a light gray instead `(#d2d2d2)`.
 
 In case you're using Adobe Illustrator use `Export for Screens` with the following configuration:
 
