@@ -76,6 +76,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[apache](#apache)</sub> | <sub>`apacheconf`</sub> | ![apache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apache.svg) | | |
 | <sub>[apex](#apex)</sub> | <sub>`apex`</sub> | ![apex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apex.svg) | | |
 | <sub>[apib](#apib)</sub> | <sub>`apiblueprint`</sub> | ![apib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apib.svg) | | |
+| <sub>[apl](#apl)</sub> | <sub>`apl`</sub> | ![apl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apl.svg) | ![apl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_apl.svg) |
 | <sub>[applescript](#applescript)</sub> | <sub>`applescript`</sub> | ![applescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_applescript.svg) | | |
 | <sub>[appveyor](#appveyor)</sub> | <sub>**appveyor.yml**, **.appveyor.yml**</sub> | ![appveyor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_appveyor.svg) | | |
 | <sub>[arduino](#arduino)</sub> | <sub>ino, pde</sub> | ![arduino_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_arduino.svg) | | |
@@ -289,6 +290,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[json5](#json5)</sub> | <sub>json5, `json5`</sub> | ![json5_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json5.svg) | ![json5_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_json5.svg) |
 | <sub>[jsonld](#jsonld)</sub> | <sub>jsonld, json-ld</sub> | ![jsonld_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsonld.svg) | ![jsonld_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_jsonld.svg) |
 | <sub>[jsp](#jsp)</sub> | <sub>jsp</sub> | ![jsp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsp.svg) | | |
+| <sub>[jss](#jss)</sub> | <sub>jss</sub> | ![jss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jss.svg) | | |
 | <sub>[julia](#julia)</sub> | <sub>`julia`, `juliamarkdown`</sub> | ![julia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia.svg) | | |
 | <sub>[julia2](#julia2)</sub> | <sub>`julia`, `juliamarkdown`</sub> | ![julia2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia2.svg) | | |
 | <sub>[jupyter](#jupyter)</sub> | <sub>ipynb</sub> | ![jupyter_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jupyter.svg) | | |
@@ -485,6 +487,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[scss](#scss)</sub> | <sub>scssm, `scss`</sub> | ![scss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_scss.svg) | | |
 | <sub>[scilab](#scilab)</sub> | <sub>`scilab`</sub> | ![scilab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_scilab.svg) | | |
 | <sub>[sdlang](#sdlang)</sub> | <sub>`sdl`</sub> | ![sdlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sdlang.svg) | | |
+| <sub>[sentry](#sentry)</sub> | <sub>**.sentryclirc**</sub> | ![sentry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sentry.svg) | | |
 | <sub>[serverless](#serverless)</sub> | <sub>**serverless.yml**</sub> | ![serverless_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_serverless.svg) | | |
 | <sub>[sequelize](#sequelize)</sub> | <sub>**.sequelizerc**</sub> | ![sequelize_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sequelize.svg) | | |
 | <sub>[shaderlab](#shaderlab)</sub> | <sub>`shaderlab`</sub> | ![shaderlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shaderlab.svg) | ![shaderlab_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_shaderlab.svg) |
