@@ -520,6 +520,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[storyboard](#storyboard)</sub> | <sub>storyboard</sub> | ![storyboard_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_storyboard.svg) | | |
 | <sub>[storybook](#storybook)</sub> | <sub>story.js, story.jsx, story.ts, story.tsx, stories.js, stories.jsx, stories.ts, stories.tsx</sub> | ![storybook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_storybook.svg) | | |
 | <sub>[subversion](#subversion)</sub> | <sub>**.svnignore**</sub> | ![subversion_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_subversion.svg) | | |
+| <sub>[svelte](#svelte)</sub> | <sub>`svelte`</sub> | ![svelte_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svelte.svg) | | |
 | <sub>[svg](#svg)</sub> | <sub>svg</sub> | ![svg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svg.svg) | | |
 | <sub>[swagger](#swagger)</sub> | <sub>`Swagger`, `swagger`</sub> | ![swagger_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swagger.svg) | | |
 | <sub>[swift](#swift)</sub> | <sub>**package.pins**, `swift`</sub> | ![swift_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swift.svg) | | |
@@ -534,7 +535,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[terraform](#terraform)</sub> | <sub>tfstate, `terraform`</sub> | ![terraform_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_terraform.svg) | | |
 | <sub>[test](#test)</sub> | <sub>tst</sub> | ![test_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_test.svg) | | |
 | <sub>[testjs](#testjs)</sub> | <sub>test.js, test.jsx, test.mjs, spec.js, spec.jsx, spec.mjs</sub> | ![testjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_testjs.svg) | ![testjs_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_testjs.svg) |
-| <sub>[testts](#testts)</sub> | <sub>test.ts, test.tsx, spec.ts, spec.tsx</sub> | ![testts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_testts.svg) | | |
+| <sub>[testts](#testts)</sub> | <sub>test.ts, test.tsx, spec.ts, spec.tsx, e2e-test.ts, e2e-test.tsx, e2e-spec.ts, e2e-spec.tsx</sub> | ![testts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_testts.svg) | | |
 | <sub>[tex](#tex)</sub> | <sub>texi, tikz, `tex`, `latex`, `bibtex`, `doctex`</sub> | ![tex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tex.svg) | ![tex_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_tex.svg) |
 | <sub>[text](#text)</sub> | <sub>csv, `plaintext`</sub> | ![text_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_text.svg) | | |
 | <sub>[textile](#textile)</sub> | <sub>`textile`</sub> | ![textile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_textile.svg) | | |
@@ -590,6 +591,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[xib](#xib)</sub> | <sub>xib</sub> | ![xib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xib.svg) | | |
 | <sub>[xliff](#xliff)</sub> | <sub>xliff, xlf</sub> | ![xliff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xliff.svg) | | |
 | <sub>[xml](#xml)</sub> | <sub>pex, tmlanguage, `xml`</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
+| <sub>[xquery](#xquery)</sub> | <sub>`xquery`</sub> | ![xquery_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xquery.svg) | | |
 | <sub>[xsl](#xsl)</sub> | <sub>`xsl`</sub> | ![xsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xsl.svg) | | |
 | <sub>[yaml](#yaml)</sub> | <sub>`yaml`, `yaml-tmlanguage`</sub> | ![yaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yaml.svg) | ![yaml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_yaml.svg) |
 | <sub>[yamllint](#yamllint)</sub> | <sub>**.yamllint**</sub> | ![yamllint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yamllint.svg) | | |
