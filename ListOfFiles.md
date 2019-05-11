@@ -343,7 +343,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[meteor](#meteor)</sub> | <sub></sub> | ![meteor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meteor.svg) | | |
 | <sub>[mjml](#mjml)</sub> | <sub>`mjml`</sub> | ![mjml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mjml.svg) | | |
 | <sub>[mlang](#mlang)</sub> | <sub>`mlang`, `powerquerymlanguage`</sub> | ![mlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mlang.svg) | ![mlang_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mlang.svg) |
-| <sub>[mocha](#mocha)</sub> | <sub>**.mocharc**, **mocha.opts**, **.mocharc.js**, **.mocharc.json**, **.mocharc.yaml**, **.mocharc.yml**</sub> | ![mocha_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mocha.svg) | | |
+| <sub>[mocha](#mocha)</sub> | <sub>**mocha.opts**, **.mocharc.js**, **.mocharc.json**, **.mocharc.jsonc**, **.mocharc.yaml**, **.mocharc.yml**</sub> | ![mocha_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mocha.svg) | | |
 | <sub>[mojolicious](#mojolicious)</sub> | <sub>`mojolicious`</sub> | ![mojolicious_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mojolicious.svg) | | |
 | <sub>[moleculer](#moleculer)</sub> | <sub>**moleculer.config.js**, **moleculer.config.json**, **moleculer.config.ts**</sub> | ![moleculer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_moleculer.svg) | | |
 | <sub>[mongo](#mongo)</sub> | <sub>`mongo`</sub> | ![mongo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mongo.svg) | | |
