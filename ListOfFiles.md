@@ -255,6 +255,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[helm](#helm)</sub> | <sub>`helm`</sub> | ![helm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helm.svg) | | |
 | <sub>[hjson](#hjson)</sub> | <sub>`hjson`</sub> | ![hjson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hjson.svg) | ![hjson_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_hjson.svg) |
 | <sub>[hlsl](#hlsl)</sub> | <sub>`hlsl`</sub> | ![hlsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hlsl.svg) | | |
+| <sub>[homeassistant](#homeassistant)</sub> | <sub>`home-assistant`</sub> | ![homeassistant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_homeassistant.svg) | | |
 | <sub>[host](#host)</sub> | <sub>`hosts`</sub> | ![host_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_host.svg) | | |
 | <sub>[html](#html)</sub> | <sub>`html`</sub> | ![html_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_html.svg) | | |
 | <sub>[htmlhint](#htmlhint)</sub> | <sub>**.htmlhintrc**</sub> | ![htmlhint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_htmlhint.svg) | | |
