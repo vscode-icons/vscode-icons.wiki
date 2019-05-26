@@ -173,6 +173,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[dockertest](#dockertest)</sub> | <sub>**docker-compose.test.yml**</sub> | ![dockertest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dockertest.svg) | | |
 | <sub>[dockertest2](#dockertest2)</sub> | <sub>**docker-compose.test.yml**</sub> | ![dockertest2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dockertest2.svg) | | |
 | <sub>[docpad](#docpad)</sub> | <sub>eco</sub> | ![docpad_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docpad.svg) | ![docpad_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_docpad.svg) |
+| <sub>[docz](#docz)</sub> | <sub>**.doczrc**, **docz.js**, **docz.json**, **.docz.js**, **.docz.json**, **doczrc.js**, **doczrc.json**, **docz.config.js**, **docz.config.json**</sub> | ![docz_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docz.svg) | | |
 | <sub>[doxygen](#doxygen)</sub> | <sub>`doxygen`</sub> | ![doxygen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_doxygen.svg) | | |
 | <sub>[drone](#drone)</sub> | <sub>**.drone.yml**, **.drone.yml.sig**</sub> | ![drone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_drone.svg) | ![drone_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_drone.svg) |
 | <sub>[drools](#drools)</sub> | <sub>`drools`</sub> | ![drools_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_drools.svg) | | |
@@ -267,9 +268,10 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[idrispkg](#idrispkg)</sub> | <sub>ipkg</sub> | ![idrispkg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idrispkg.svg) | | |
 | <sub>[image](#image)</sub> | <sub>jpeg, jpg, gif, png, bmp, tiff, ico</sub> | ![image_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_image.svg) | | |
 | <sub>[imba](#imba)</sub> | <sub>`imba`</sub> | ![imba_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_imba.svg) | | |
-| <sub>[ini](#ini)</sub> | <sub>`ini`</sub> | ![ini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ini.svg) | ![ini_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ini.svg) |
 | <sub>[infopath](#infopath)</sub> | <sub>infopathxml, xsn, xsf, xtp2</sub> | ![infopath_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_infopath.svg) | | |
+| <sub>[ini](#ini)</sub> | <sub>`ini`</sub> | ![ini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ini.svg) | ![ini_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ini.svg) |
 | <sub>[ink](#ink)</sub> | <sub>`ink`</sub> | ![ink_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ink.svg) | | |
+| <sub>[innosetup](#innosetup)</sub> | <sub>`innosetup`</sub> | ![innosetup_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_innosetup.svg) | | |
 | <sub>[ionic](#ionic)</sub> | <sub>**ionic.project**, **ionic.config.json**</sub> | ![ionic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ionic.svg) | | |
 | <sub>[jake](#jake)</sub> | <sub>**jakefile**, **jakefile.js**</sub> | ![jake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jake.svg) | | |
 | <sub>[jar](#jar)</sub> | <sub>jar</sub> | ![jar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jar.svg) | | |
