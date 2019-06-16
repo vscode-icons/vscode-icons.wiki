@@ -128,6 +128,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[class](#class)</sub> | <sub>class</sub> | ![class_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_class.svg) | | |
 | <sub>[circleci](#circleci)</sub> | <sub>**circle.yml**</sub> | ![circleci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_circleci.svg) | ![circleci_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_circleci.svg) |
 | <sub>[clojure](#clojure)</sub> | <sub>cjm, cljc, `clojure`</sub> | ![clojure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clojure.svg) | | |
+| <sub>[clojurescript](#clojurescript)</sub> | <sub>cljs, `clojurescript`</sub> | ![clojurescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clojurescript.svg) | | |
 | <sub>[cloudfoundry](#cloudfoundry)</sub> | <sub>**.cfignore**</sub> | ![cloudfoundry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cloudfoundry.svg) | ![cloudfoundry_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_cloudfoundry.svg) |
 | <sub>[cmake](#cmake)</sub> | <sub>`cmake`, `cmake-cache`</sub> | ![cmake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cmake.svg) | | |
 | <sub>[cobol](#cobol)</sub> | <sub>`cobol`</sub> | ![cobol_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cobol.svg) | | |
