@@ -357,6 +357,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[monotone](#monotone)</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
 | <sub>[mson](#mson)</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
 | <sub>[mustache](#mustache)</sub> | <sub>mustache, mst</sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | ![mustache_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mustache.svg) |
+| <sub>[nearly](#nearly)</sub> | <sub>`nearley`</sub> | ![nearly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nearly.svg) | | |
 | <sub>[nestjs](#nestjs)</sub> | <sub>**.nest-cli.json**, **nest-cli.json**, **nestconfig.json**, **.nestconfig.json**</sub> | ![nestjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nestjs.svg) | | |
 | <sub>[nest_adapter_js](#nest_adapter_js)</sub> | <sub>adapter.js</sub> | ![nest_adapter_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_adapter_js.svg) | | |
 | <sub>[nest_adapter_ts](#nest_adapter_ts)</sub> | <sub>adapter.ts</sub> | ![nest_adapter_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_adapter_ts.svg) | | |
@@ -508,6 +509,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[slice](#slice)</sub> | <sub>`slice`</sub> | ![slice_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slice.svg) | | |
 | <sub>[slim](#slim)</sub> | <sub>`slim`</sub> | ![slim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slim.svg) | | |
 | <sub>[sln](#sln)</sub> | <sub>sln</sub> | ![sln_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sln.svg) | | |
+| <sub>[sln2](#sln2)</sub> | <sub>sln</sub> | ![sln2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sln2.svg) | | |
 | <sub>[silverstripe](#silverstripe)</sub> | <sub>`silverstripe`</sub> | ![silverstripe_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_silverstripe.svg) | | |
 | <sub>[skipper](#skipper)</sub> | <sub>eskip, `eskip`</sub> | ![skipper_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_skipper.svg) | | |
 | <sub>[smarty](#smarty)</sub> | <sub>`smarty`</sub> | ![smarty_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smarty.svg) | | |
@@ -583,6 +585,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[volt](#volt)</sub> | <sub>`volt`</sub> | ![volt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_volt.svg) | | |
 | <sub>[vscode](#vscode)</sub> | <sub>**.vscodeignore**, **launch.json**, **tasks.json**, **vscodeignore.json**</sub> | ![vscode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vscode.svg) | | |
 | <sub>[vscode2](#vscode2)</sub> | <sub>**.vscodeignore**, **launch.json**, **tasks.json**, **vscodeignore.json**</sub> | ![vscode2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vscode2.svg) | | |
+| <sub>[vscode3](#vscode3)</sub> | <sub>**.vscodeignore**, **launch.json**, **tasks.json**, **vscodeignore.json**</sub> | ![vscode3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vscode3.svg) | | |
+| <sub>[vscode-insiders](#vscode-insiders)</sub> | <sub>**.vscodeignore**, **launch.json**, **tasks.json**, **vscodeignore.json**</sub> | ![vscode-insiders_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vscode-insiders.svg) | | |
 | <sub>[vsix](#vsix)</sub> | <sub>vsix</sub> | ![vsix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vsix.svg) | ![vsix_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vsix.svg) |
 | <sub>[vsixmanifest](#vsixmanifest)</sub> | <sub>vsixmanifest</sub> | ![vsixmanifest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vsixmanifest.svg) | ![vsixmanifest_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vsixmanifest.svg) |
 | <sub>[vue](#vue)</sub> | <sub>`vue`</sub> | ![vue_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vue.svg) | | |
