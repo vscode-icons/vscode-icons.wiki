@@ -241,7 +241,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[graphql](#graphql)</sub> | <sub>**.gqlconfig**, `graphql`</sub> | ![graphql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphql.svg) | | |
 | <sub>[graphviz](#graphviz)</sub> | <sub>`dot`</sub> | ![graphviz_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphviz.svg) | | |
 | <sub>[greenkeeper](#greenkeeper)</sub> | <sub>**greenkeeper.json**</sub> | ![greenkeeper_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_greenkeeper.svg) | | |
-| <sub>[gridsome](#gridsome)</sub> | <sub>**gridsome.config.js**, **gridsome.config.ts**</sub> | ![gridsome_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gridsome.svg) | | |
+| <sub>[gridsome](#gridsome)</sub> | <sub>**gridsome.config.js**, **gridsome.config.ts**, **gridsome.server.js**, **gridsome.server.ts**</sub> | ![gridsome_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gridsome.svg) | | |
 | <sub>[groovy](#groovy)</sub> | <sub>`groovy`</sub> | ![groovy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy.svg) | | |
 | <sub>[groovy2](#groovy2)</sub> | <sub>`groovy`</sub> | ![groovy2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy2.svg) | | |
 | <sub>[grunt](#grunt)</sub> | <sub>**gruntfile.js**, **gruntfile.coffee**, **gruntfile.ts**, **gruntfile.babel.js**, **gruntfile.babel.coffee**, **gruntfile.babel.ts**</sub> | ![grunt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_grunt.svg) | | |
@@ -281,6 +281,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[java](#java)</sub> | <sub>`java`</sub> | ![java_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_java.svg) | | |
 | <sub>[jbuilder](#jbuilder)</sub> | <sub>jbuilder</sub> | ![jbuilder_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jbuilder.svg) | | |
 | <sub>[jest](#jest)</sub> | <sub>**jest.config.js**, **jest.json**, **jest.config.json**, **.jestrc**</sub> | ![jest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jest.svg) | | |
+| <sub>[jest_snapshot](#jest_snapshot)</sub> | <sub>js.snap, jsx.snap, ts.snap, tsx.snap</sub> | ![jest_snapshot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jest_snapshot.svg) | | |
 | <sub>[jekyll](#jekyll)</sub> | <sub>`jekyll`</sub> | ![jekyll_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jekyll.svg) | | |
 | <sub>[jenkins](#jenkins)</sub> | <sub>`jenkins`, `declarative`</sub> | ![jenkins_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jenkins.svg) | | |
 | <sub>[jinja](#jinja)</sub> | <sub>`jinja`</sub> | ![jinja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jinja.svg) | | |
