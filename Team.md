@@ -6,6 +6,7 @@ Please, meet the team behind this extension:
 
 - [@jens1o](https://github.com/jens1o)
 - [@JimiC](https://github.com/JimiC)
+- [@KingDarBoja](https://github.com/KingDarBoja)
 - [@robertohuertasm](https://github.com/robertohuertasm)
 
 If you're willing to collaborate with us feel free to join our [GitHub repository](https://github.com/vscode-icons/vscode-icons/). :wink:
