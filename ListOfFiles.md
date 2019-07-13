@@ -145,6 +145,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[compass](#compass)</sub> | <sub></sub> | ![compass_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_compass.svg) | | |
 | <sub>[composer](#composer)</sub> | <sub>**composer.json**, **composer.lock**</sub> | ![composer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_composer.svg) | | |
 | <sub>[chef_cookbook](#chef_cookbook)</sub> | <sub>`cookbook`</sub> | ![chef_cookbook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_chef_cookbook.svg) | | |
+| <sub>[confluence](#confluence)</sub> | <sub>`confluence`</sub> | ![confluence_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_confluence.svg) | | |
 | <sub>[coveralls](#coveralls)</sub> | <sub>**.coveralls.yml**</sub> | ![coveralls_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coveralls.svg) | | |
 | <sub>[cpp](#cpp)</sub> | <sub>`cpp`</sub> | ![cpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp.svg) | | |
 | <sub>[cpp2](#cpp2)</sub> | <sub>`cpp`</sub> | ![cpp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp2.svg) | | |
@@ -232,6 +233,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[gamemaker2](#gamemaker2)</sub> | <sub>yy, yyp, `gml-gms2`</sub> | ![gamemaker2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker2.svg) | ![gamemaker2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_gamemaker2.svg) |
 | <sub>[gamemaker81](#gamemaker81)</sub> | <sub>`gml-gm81`</sub> | ![gamemaker81_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gamemaker81.svg) | | |
 | <sub>[gatsby](#gatsby)</sub> | <sub>**gatsby-config.js**, **gatsby-config.ts**, **gatsby-node.js**, **gatsby-node.ts**, **gatsby-browser.js**, **gatsby-browser.ts**, **gatsby-ssr.js**, **gatsby-ssr.ts**</sub> | ![gatsby_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gatsby.svg) | | |
+| <sub>[gcode](#gcode)</sub> | <sub>`gcode`</sub> | ![gcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gcode.svg) | | |
 | <sub>[gitlab](#gitlab)</sub> | <sub>**.gitlab-ci.yml**</sub> | ![gitlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gitlab.svg) | | |
 | <sub>[glide](#glide)</sub> | <sub>**glide.yml**</sub> | ![glide_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glide.svg) | | |
 | <sub>[glsl](#glsl)</sub> | <sub>`glsl`</sub> | ![glsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glsl.svg) | | |
@@ -284,7 +286,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[jest](#jest)</sub> | <sub>**jest.config.js**, **jest.json**, **jest.config.json**, **.jestrc**</sub> | ![jest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jest.svg) | | |
 | <sub>[jest_snapshot](#jest_snapshot)</sub> | <sub>js.snap, jsx.snap, ts.snap, tsx.snap</sub> | ![jest_snapshot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jest_snapshot.svg) | | |
 | <sub>[jekyll](#jekyll)</sub> | <sub>`jekyll`</sub> | ![jekyll_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jekyll.svg) | | |
-| <sub>[jenkins](#jenkins)</sub> | <sub>`jenkins`, `declarative`</sub> | ![jenkins_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jenkins.svg) | | |
+| <sub>[jenkins](#jenkins)</sub> | <sub>`jenkins`, `declarative`, `jenkinsfile`</sub> | ![jenkins_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jenkins.svg) | | |
 | <sub>[jinja](#jinja)</sub> | <sub>`jinja`</sub> | ![jinja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jinja.svg) | | |
 | <sub>[jpm](#jpm)</sub> | <sub>**.jpmignore**</sub> | ![jpm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jpm.svg) | | |
 | <sub>[js](#js)</sub> | <sub>`javascript`</sub> | ![js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_js.svg) | ![js_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_js.svg) |
@@ -392,6 +394,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[nodemon](#nodemon)</sub> | <sub>**nodemon.json**</sub> | ![nodemon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nodemon.svg) | | |
 | <sub>[npm](#npm)</sub> | <sub>**.npmignore**, **.npmrc**, **package.json**, **package-lock.json**, **npm-shrinkwrap.json**</sub> | ![npm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_npm.svg) | | |
 | <sub>[nsi](#nsi)</sub> | <sub>`nsis`, `nfl`, `nsl`, `bridlensis`</sub> | ![nsi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsi.svg) | | |
+| <sub>[nsri](#nsri)</sub> | <sub>**.nsrirc**, **.nsriignore**, **.nsrirc.js**, **.nsrirc.json**, **.nsrirc.yaml**, **.nsrirc.yml**, **.nsrirc.config.js**</sub> | ![nsri_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsri.svg) | | |
+| <sub>[nsri-integrity](#nsri-integrity)</sub> | <sub>**.integrity.json**</sub> | ![nsri-integrity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsri-integrity.svg) | | |
 | <sub>[nuget](#nuget)</sub> | <sub>nupkg, nuspec, psmdcp</sub> | ![nuget_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuget.svg) | | |
 | <sub>[nunjucks](#nunjucks)</sub> | <sub>nunj, njs, `nunjucks`</sub> | ![nunjucks_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nunjucks.svg) | | |
 | <sub>[nuxt](#nuxt)</sub> | <sub>**nuxt.config.js**, **nuxt.config.ts**</sub> | ![nuxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuxt.svg) | | |
