@@ -80,6 +80,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[applescript](#applescript)</sub> | <sub>`applescript`</sub> | ![applescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_applescript.svg) | | |
 | <sub>[appveyor](#appveyor)</sub> | <sub>**appveyor.yml**, **.appveyor.yml**</sub> | ![appveyor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_appveyor.svg) | | |
 | <sub>[arduino](#arduino)</sub> | <sub>ino, pde</sub> | ![arduino_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_arduino.svg) | | |
+| <sub>[asciidoc](#asciidoc)</sub> | <sub>`asciidoc`</sub> | ![asciidoc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_asciidoc.svg) | | |
 | <sub>[asp](#asp)</sub> | <sub>`asp`, `asp (html)`</sub> | ![asp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_asp.svg) | | |
 | <sub>[aspx](#aspx)</sub> | <sub>aspx, ascx</sub> | ![aspx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aspx.svg) | | |
 | <sub>[assembly](#assembly)</sub> | <sub>`arm`, `asm`</sub> | ![assembly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_assembly.svg) | | |
