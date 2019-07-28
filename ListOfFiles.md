@@ -465,6 +465,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[purescript](#purescript)</sub> | <sub>`purescript`</sub> | ![purescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_purescript.svg) | ![purescript_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_purescript.svg) |
 | <sub>[pyret](#pyret)</sub> | <sub>`pyret`</sub> | ![pyret_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyret.svg) | | |
 | <sub>[python](#python)</sub> | <sub>`python`</sub> | ![python_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_python.svg) | | |
+| <sub>[pyup](#pyup)</sub> | <sub>**.pyup**, **.pyup.yml**</sub> | ![pyup_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyup.svg) | | |
 | <sub>[q](#q)</sub> | <sub>q</sub> | ![q_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_q.svg) | | |
 | <sub>[qbs](#qbs)</sub> | <sub>qbs</sub> | ![qbs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qbs.svg) | | |
 | <sub>[qlikview](#qlikview)</sub> | <sub>qvd, qvw, `qlik`</sub> | ![qlikview_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qlikview.svg) | | |
