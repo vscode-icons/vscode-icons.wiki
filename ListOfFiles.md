@@ -511,7 +511,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[sdlang](#sdlang)</sub> | <sub>`sdl`</sub> | ![sdlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sdlang.svg) | | |
 | <sub>[sentry](#sentry)</sub> | <sub>**.sentryclirc**</sub> | ![sentry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sentry.svg) | | |
 | <sub>[serverless](#serverless)</sub> | <sub>**serverless.yml**</sub> | ![serverless_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_serverless.svg) | | |
-| <sub>[sequelize](#sequelize)</sub> | <sub>**.sequelizerc**</sub> | ![sequelize_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sequelize.svg) | | |
+| <sub>[sequelize](#sequelize)</sub> | <sub>**.sequelizerc**, **.sequelizerc.js**, **.sequelizerc.json**</sub> | ![sequelize_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sequelize.svg) | | |
 | <sub>[shaderlab](#shaderlab)</sub> | <sub>`shaderlab`</sub> | ![shaderlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shaderlab.svg) | ![shaderlab_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_shaderlab.svg) |
 | <sub>[shell](#shell)</sub> | <sub>fish, `shellscript`</sub> | ![shell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shell.svg) | | |
 | <sub>[sketch](#sketch)</sub> | <sub>sketch</sub> | ![sketch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sketch.svg) | | |
