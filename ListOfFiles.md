@@ -15,6 +15,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[access](#access)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access.svg) | | |
 | <sub>[actionscript](#actionscript)</sub> | <sub>`nextgenas`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | | |
 | <sub>[actionscript2](#actionscript2)</sub> | <sub>`nextgenas`</sub> | ![actionscript2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript2.svg) | ![actionscript2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_actionscript2.svg) |
+| <sub>[ada](#ada)</sub> | <sub>`ada`</sub> | ![ada_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ada.svg) | ![ada_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ada.svg) |
 | <sub>[ai](#ai)</sub> | <sub>ai</sub> | ![ai_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai.svg) | | |
 | <sub>[ai2](#ai2)</sub> | <sub>ai</sub> | ![ai2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai2.svg) | | |
 | <sub>[al](#al)</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
@@ -278,11 +279,13 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[image](#image)</sub> | <sub>jpeg, jpg, gif, png, bmp, tiff, ico</sub> | ![image_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_image.svg) | | |
 | <sub>[imba](#imba)</sub> | <sub>`imba`</sub> | ![imba_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_imba.svg) | | |
 | <sub>[infopath](#infopath)</sub> | <sub>infopathxml, xsn, xsf, xtp2</sub> | ![infopath_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_infopath.svg) | | |
+| <sub>[informix](#informix)</sub> | <sub>`4GL`</sub> | ![informix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_informix.svg) | | |
 | <sub>[ini](#ini)</sub> | <sub>`ini`</sub> | ![ini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ini.svg) | ![ini_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ini.svg) |
 | <sub>[ink](#ink)</sub> | <sub>`ink`</sub> | ![ink_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ink.svg) | | |
 | <sub>[innosetup](#innosetup)</sub> | <sub>`innosetup`</sub> | ![innosetup_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_innosetup.svg) | | |
 | <sub>[ionic](#ionic)</sub> | <sub>**ionic.project**, **ionic.config.json**</sub> | ![ionic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ionic.svg) | | |
 | <sub>[jake](#jake)</sub> | <sub>**jakefile**, **jakefile.js**</sub> | ![jake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jake.svg) | | |
+| <sub>[janet](#janet)</sub> | <sub>`janet`</sub> | ![janet_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_janet.svg) | | |
 | <sub>[jar](#jar)</sub> | <sub>jar</sub> | ![jar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jar.svg) | | |
 | <sub>[java](#java)</sub> | <sub>`java`</sub> | ![java_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_java.svg) | | |
 | <sub>[jbuilder](#jbuilder)</sub> | <sub>jbuilder</sub> | ![jbuilder_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jbuilder.svg) | | |
@@ -390,6 +393,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[netlify](#netlify)</sub> | <sub>**netlify.toml**</sub> | ![netlify_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_netlify.svg) | | |
 | <sub>[nginx](#nginx)</sub> | <sub>**nginx.conf**</sub> | ![nginx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nginx.svg) | | |
 | <sub>[nim](#nim)</sub> | <sub>`nim`, `nimble`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
+| <sub>[ninja](#ninja)</sub> | <sub>**build.ninja**</sub> | ![ninja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ninja.svg) | | |
 | <sub>[njsproj](#njsproj)</sub> | <sub>njsproj</sub> | ![njsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_njsproj.svg) | | |
 | <sub>[node](#node)</sub> | <sub>**.node-version**, **.nvmrc**</sub> | ![node_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node.svg) | | |
 | <sub>[node2](#node2)</sub> | <sub>**.node-version**, **.nvmrc**</sub> | ![node2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node2.svg) | | |
@@ -433,6 +437,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[phpunit](#phpunit)</sub> | <sub>**phpunit**, **phpunit.xml**, **phpunit.xml.dist**</sub> | ![phpunit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpunit.svg) | | |
 | <sub>[phraseapp](#phraseapp)</sub> | <sub>**.phraseapp.yml**</sub> | ![phraseapp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phraseapp.svg) | | |
 | <sub>[pip](#pip)</sub> | <sub>**pipfile**, **pipfile.lock**, `pip-requirements`</sub> | ![pip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pip.svg) | | |
+| <sub>[platformio](#platformio)</sub> | <sub>**platformio.ini**, `platformio-debug.disassembly`, `platformio-debug.memoryview`, `platformio-debug.asm`</sub> | ![platformio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_platformio.svg) | | |
 | <sub>[plantuml](#plantuml)</sub> | <sub>pu, plantuml, iuml, puml</sub> | ![plantuml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plantuml.svg) | | |
 | <sub>[plsql](#plsql)</sub> | <sub>`plsql`, `oracle`</sub> | ![plsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql.svg) | | |
 | <sub>[plsql_package](#plsql_package)</sub> | <sub>pck</sub> | ![plsql_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package.svg) | | |
