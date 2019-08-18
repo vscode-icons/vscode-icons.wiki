@@ -84,6 +84,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[asp](#asp)</sub> | <sub>`asp`, `asp (html)`</sub> | ![asp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_asp.svg) | | |
 | <sub>[aspx](#aspx)</sub> | <sub>aspx, ascx</sub> | ![aspx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aspx.svg) | | |
 | <sub>[assembly](#assembly)</sub> | <sub>`arm`, `asm`</sub> | ![assembly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_assembly.svg) | | |
+| <sub>[ats](#ats)</sub> | <sub>`ats`</sub> | ![ats_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ats.svg) | | |
 | <sub>[audio](#audio)</sub> | <sub>aac, act, aiff, amr, ape, au, dct, dss, dvf, flac, gsm, iklax, ivs, m4a, m4b, m4p, mmf, mogg, mp3, mpc, msv, oga, ogg, opus, ra, raw, tta, vox, wav, wma</sub> | ![audio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_audio.svg) | | |
 | <sub>[aurelia](#aurelia)</sub> | <sub>**aurelia.json**</sub> | ![aurelia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aurelia.svg) | | |
 | <sub>[autohotkey](#autohotkey)</sub> | <sub>`ahk`</sub> | ![autohotkey_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autohotkey.svg) | | |
