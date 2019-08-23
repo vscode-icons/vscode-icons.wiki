@@ -71,6 +71,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[ng_smart_component_js2](#ng_smart_component_js2)</sub> | <sub>page.js, container.js</sub> | ![ng_smart_component_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_smart_component_js2.svg) | | |
 | <sub>[ng_service_ts2](#ng_service_ts2)</sub> | <sub>service.ts</sub> | ![ng_service_ts2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_ts2.svg) | | |
 | <sub>[ng_service_js2](#ng_service_js2)</sub> | <sub>service.js</sub> | ![ng_service_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_js2.svg) | | |
+| <sub>[affectscript](#affectscript)</sub> | <sub>`affectscript`</sub> | ![affectscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affectscript.svg) | | |
 | <sub>[ansible](#ansible)</sub> | <sub>`ansible`</sub> | ![ansible_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ansible.svg) | | |
 | <sub>[antlr](#antlr)</sub> | <sub>`antlr`</sub> | ![antlr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_antlr.svg) | | |
 | <sub>[anyscript](#anyscript)</sub> | <sub>`anyscript`</sub> | ![anyscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_anyscript.svg) | | |
