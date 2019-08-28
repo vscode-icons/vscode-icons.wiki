@@ -40,4 +40,4 @@ Special thanks to the following translation contributors:
 - :ru: [@ksvitkovsky](https://github.com/ksvitkovsky)
 - :cn: [@iFun](https://github.com/iFun) [@g-plane](https://github.com/g-plane)
 - :es: [@robertohuertasm](https://github.com/robertohuertasm)
-- :tr: [@kendinikertenkelebek](https://github.com/kendinikertenkelebek)
+- :tr: [@kendinikertenkelebek](https://github.com/kendinikertenkelebek) [@fsws](https://github.com/fsws)
