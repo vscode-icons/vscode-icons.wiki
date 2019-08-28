@@ -32,7 +32,7 @@ We'll really appreciate it! :stuck_out_tongue_winking_eye:
 
 Special thanks to the following translation contributors:
 
-- :fr: [@MonsieurMan](https://github.com/MonsieurMan)
+- :fr: [@MonsieurMan](https://github.com/MonsieurMan) [@Arnaud73](https://github.com/Arnaud73)
 - :de: [@jens1o](https://github.com/jens1o)
 - :it: [@mariotsi](https://github.com/mariotsi) [@sabinrimni](https://github.com/sabinrimni)
 - :jp: [@kimushu](https://github.com/kimushu)
