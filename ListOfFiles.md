@@ -16,6 +16,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[actionscript](#actionscript)</sub> | <sub>`nextgenas`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | | |
 | <sub>[actionscript2](#actionscript2)</sub> | <sub>`nextgenas`</sub> | ![actionscript2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript2.svg) | ![actionscript2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_actionscript2.svg) |
 | <sub>[ada](#ada)</sub> | <sub>`ada`</sub> | ![ada_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ada.svg) | ![ada_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ada.svg) |
+| <sub>[advpl](#advpl)</sub> | <sub>`advpl`</sub> | ![advpl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_advpl.svg) | | |
 | <sub>[ai](#ai)</sub> | <sub>ai</sub> | ![ai_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai.svg) | | |
 | <sub>[ai2](#ai2)</sub> | <sub>ai</sub> | ![ai2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai2.svg) | | |
 | <sub>[al](#al)</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
