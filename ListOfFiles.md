@@ -274,6 +274,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[html](#html)</sub> | <sub>`html`</sub> | ![html_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_html.svg) | | |
 | <sub>[htmlhint](#htmlhint)</sub> | <sub>**.htmlhintrc**</sub> | ![htmlhint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_htmlhint.svg) | | |
 | <sub>[http](#http)</sub> | <sub>`http`</sub> | ![http_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_http.svg) | | |
+| <sub>[hunspell](#hunspell)</sub> | <sub>`hunspell.aff`, `hunspell.dic`</sub> | ![hunspell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hunspell.svg) | | |
 | <sub>[husky](#husky)</sub> | <sub>**.huskyrc**, **.huskyrc.js**, **.huskyrc.json**, **.huskyrc.yaml**, **.huskyrc.yml**</sub> | ![husky_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_husky.svg) | | |
 | <sub>[icl](#icl)</sub> | <sub>`icl`</sub> | ![icl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_icl.svg) | | |
 | <sub>[idris](#idris)</sub> | <sub>idr, lidr</sub> | ![idris_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idris.svg) | | |
