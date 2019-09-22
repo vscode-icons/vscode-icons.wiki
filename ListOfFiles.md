@@ -116,6 +116,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[bundler](#bundler)</sub> | <sub>**gemfile**, **gemfile.lock**</sub> | ![bundler_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bundler.svg) | | |
 | <sub>[c](#c)</sub> | <sub>`c`</sub> | ![c_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c.svg) | | |
 | <sub>[c2](#c2)</sub> | <sub>`c`</sub> | ![c2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c2.svg) | | |
+| <sub>[c3](#c3)</sub> | <sub>`c`</sub> | ![c3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c3.svg) | | |
 | <sub>[c_al](#c_al)</sub> | <sub>`c-al`</sub> | ![c_al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c_al.svg) | | |
 | <sub>[cabal](#cabal)</sub> | <sub>`cabal`</sub> | ![cabal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cabal.svg) | | |
 | <sub>[caddy](#caddy)</sub> | <sub>`caddyfile`</sub> | ![caddy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_caddy.svg) | | |
@@ -156,10 +157,12 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[coveralls](#coveralls)</sub> | <sub>**.coveralls.yml**</sub> | ![coveralls_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coveralls.svg) | | |
 | <sub>[cpp](#cpp)</sub> | <sub>`cpp`</sub> | ![cpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp.svg) | | |
 | <sub>[cpp2](#cpp2)</sub> | <sub>`cpp`</sub> | ![cpp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp2.svg) | | |
+| <sub>[cpp3](#cpp3)</sub> | <sub>`cpp`</sub> | ![cpp3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp3.svg) | | |
 | <sub>[cppheader](#cppheader)</sub> | <sub>hpp</sub> | ![cppheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cppheader.svg) | | |
 | <sub>[crowdin](#crowdin)</sub> | <sub>**crowdin.yml**</sub> | ![crowdin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crowdin.svg) | | |
 | <sub>[crystal](#crystal)</sub> | <sub>`crystal`</sub> | ![crystal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crystal.svg) | ![crystal_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_crystal.svg) |
 | <sub>[csharp](#csharp)</sub> | <sub>csx, `csharp`</sub> | ![csharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csharp.svg) | | |
+| <sub>[csharp2](#csharp2)</sub> | <sub>csx, `csharp`</sub> | ![csharp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csharp2.svg) | | |
 | <sub>[csproj](#csproj)</sub> | <sub>csproj</sub> | ![csproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csproj.svg) | | |
 | <sub>[css](#css)</sub> | <sub>`css`</sub> | ![css_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_css.svg) | | |
 | <sub>[csscomb](#csscomb)</sub> | <sub>**.csscomb.json**</sub> | ![csscomb_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csscomb.svg) | | |
