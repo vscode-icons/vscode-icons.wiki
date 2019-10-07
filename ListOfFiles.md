@@ -250,7 +250,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[go](#go)</sub> | <sub>`go`</sub> | ![go_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go.svg) | | |
 | <sub>[go_package](#go_package)</sub> | <sub>**go.sum**, **go.mod**</sub> | ![go_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go_package.svg) | | |
 | <sub>[godot](#godot)</sub> | <sub>`gdscript`</sub> | ![godot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_godot.svg) | | |
-| <sub>[gradle](#gradle)</sub> | <sub>gradle</sub> | ![gradle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle.svg) | | |
+| <sub>[gradle](#gradle)</sub> | <sub>gradle</sub> | ![gradle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle.svg) | ![gradle_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_gradle.svg) |
 | <sub>[graphql](#graphql)</sub> | <sub>**.gqlconfig**, `graphql`</sub> | ![graphql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphql.svg) | | |
 | <sub>[graphviz](#graphviz)</sub> | <sub>`dot`</sub> | ![graphviz_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphviz.svg) | | |
 | <sub>[greenkeeper](#greenkeeper)</sub> | <sub>**greenkeeper.json**</sub> | ![greenkeeper_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_greenkeeper.svg) | | |
