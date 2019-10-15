@@ -13,6 +13,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | :---: | :---: | :---: | :---: |
 | <sub>[file](#file)</sub> | <sub></sub> | ![file_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_file.svg) | |
 | <sub>[access](#access)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access.svg) | | |
+| <sub>[access2](#access2)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access2.svg) | | |
 | <sub>[actionscript](#actionscript)</sub> | <sub>`nextgenas`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | | |
 | <sub>[actionscript2](#actionscript2)</sub> | <sub>`nextgenas`</sub> | ![actionscript2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript2.svg) | ![actionscript2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_actionscript2.svg) |
 | <sub>[ada](#ada)</sub> | <sub>`ada`</sub> | ![ada_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ada.svg) | ![ada_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ada.svg) |
@@ -215,6 +216,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[eslint](#eslint)</sub> | <sub>**.eslintrc**, **.eslintignore**, **.eslintcache**, **.eslintrc.js**, **.eslintrc.json**, **.eslintrc.yaml**, **.eslintrc.yml**</sub> | ![eslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eslint.svg) | | |
 | <sub>[eslint2](#eslint2)</sub> | <sub>**.eslintrc**, **.eslintignore**, **.eslintcache**, **.eslintrc.js**, **.eslintrc.json**, **.eslintrc.yaml**, **.eslintrc.yml**</sub> | ![eslint2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eslint2.svg) | | |
 | <sub>[excel](#excel)</sub> | <sub>xls, xlsx, xlsm, ods, fods</sub> | ![excel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_excel.svg) | | |
+| <sub>[excel2](#excel2)</sub> | <sub>xls, xlsx, xlsm, ods, fods</sub> | ![excel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_excel2.svg) | | |
 | <sub>[falcon](#falcon)</sub> | <sub>`falcon`</sub> | ![falcon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_falcon.svg) | | |
 | <sub>[favicon](#favicon)</sub> | <sub>**favicon.ico**</sub> | ![favicon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_favicon.svg) | | |
 | <sub>[fbx](#fbx)</sub> | <sub>fbx</sub> | ![fbx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fbx.svg) | | |
@@ -459,6 +461,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[postcss](#postcss)</sub> | <sub>`postcss`</sub> | ![postcss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcss.svg) | | |
 | <sub>[postcssconfig](#postcssconfig)</sub> | <sub>**.postcssrc**, **.postcssrc.json**, **.postcssrc.yml**, **.postcssrc.js**, **postcss.config.js**</sub> | ![postcssconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcssconfig.svg) | | |
 | <sub>[powerpoint](#powerpoint)</sub> | <sub>pot, potx, potm, pps, ppsx, ppsm, ppt, pptx, pptm, pa, ppa, ppam, sldm, sldx</sub> | ![powerpoint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powerpoint.svg) | | |
+| <sub>[powerpoint2](#powerpoint2)</sub> | <sub>pot, potx, potm, pps, ppsx, ppsm, ppt, pptx, pptm, pa, ppa, ppam, sldm, sldx</sub> | ![powerpoint2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powerpoint2.svg) | | |
 | <sub>[powershell](#powershell)</sub> | <sub>`powershell`</sub> | ![powershell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powershell.svg) | | |
 | <sub>[powershell_psm](#powershell_psm)</sub> | <sub>psm1</sub> | ![powershell_psm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powershell_psm.svg) | | |
 | <sub>[powershell_psd](#powershell_psd)</sub> | <sub>psd1</sub> | ![powershell_psd_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powershell_psd.svg) | | |
@@ -500,6 +503,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[rake](#rake)</sub> | <sub>**rakefile**</sub> | ![rake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rake.svg) | | |
 | <sub>[raml](#raml)</sub> | <sub>`raml`</sub> | ![raml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_raml.svg) | | |
 | <sub>[razor](#razor)</sub> | <sub>`razor`, `aspnetcorerazor`</sub> | ![razor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_razor.svg) | | |
+| <sub>[razzle](#razzle)</sub> | <sub>**razzle.config.js**</sub> | ![razzle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_razzle.svg) | ![razzle_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_razzle.svg) |
 | <sub>[reactjs](#reactjs)</sub> | <sub>`javascriptreact`</sub> | ![reactjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactjs.svg) | | |
 | <sub>[reacttemplate](#reacttemplate)</sub> | <sub>rt</sub> | ![reacttemplate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reacttemplate.svg) | | |
 | <sub>[reactts](#reactts)</sub> | <sub>`typescriptreact`</sub> | ![reactts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactts.svg) | | |
@@ -631,6 +635,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[wercker](#wercker)</sub> | <sub>**wercker.yml**</sub> | ![wercker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wercker.svg) | | |
 | <sub>[wolfram](#wolfram)</sub> | <sub>`wolfram`</sub> | ![wolfram_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wolfram.svg) | | |
 | <sub>[word](#word)</sub> | <sub>doc, docx, docm, dot, dotx, dotm, wll</sub> | ![word_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_word.svg) | | |
+| <sub>[word2](#word2)</sub> | <sub>doc, docx, docm, dot, dotx, dotm, wll</sub> | ![word2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_word2.svg) | | |
 | <sub>[wpml](#wpml)</sub> | <sub>**wpml-config.xml**</sub> | ![wpml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wpml.svg) | | |
 | <sub>[wurst](#wurst)</sub> | <sub>`wurstlang`, `wurst`</sub> | ![wurst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wurst.svg) | | |
 | <sub>[wxml](#wxml)</sub> | <sub>wxml</sub> | ![wxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxml.svg) | | |
