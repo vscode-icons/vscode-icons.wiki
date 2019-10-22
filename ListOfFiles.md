@@ -358,7 +358,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[markdownlint](#markdownlint)</sub> | <sub>**.markdownlint.json**</sub> | ![markdownlint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_markdownlint.svg) | | |
 | <sub>[marko](#marko)</sub> | <sub>`marko`</sub> | ![marko_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_marko.svg) | | |
 | <sub>[markojs](#markojs)</sub> | <sub>marko.js</sub> | ![markojs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_markojs.svg) | | |
-| <sub>[matlab](#matlab)</sub> | <sub>fig, mex, mexn, mexrs6, mn, mum, mx, mx3, rwd, slx, slddc, smv, xvc, `matlab`</sub> | ![matlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_matlab.png) | | |
+| <sub>[matlab](#matlab)</sub> | <sub>fig, mex, mexn, mexrs6, mn, mum, mx, mx3, rwd, slx, slddc, smv, xvc, `matlab`</sub> | ![matlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_matlab.svg) | | |
 | <sub>[maxscript](#maxscript)</sub> | <sub>`maxscript`</sub> | ![maxscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maxscript.svg) | | |
 | <sub>[maven](#maven)</sub> | <sub>**maven.config**, **pom.xml**, **extensions.xml**, **settings.xml**</sub> | ![maven_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maven.svg) | | |
 | <sub>[maya](#maya)</sub> | <sub>`mel`</sub> | ![maya_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_maya.svg) | | |
