@@ -558,6 +558,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[sqlite](#sqlite)</sub> | <sub>sqlite, sqlite3, db3</sub> | ![sqlite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqlite.svg) | | |
 | <sub>[squirrel](#squirrel)</sub> | <sub>`squirrel`</sub> | ![squirrel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_squirrel.svg) | | |
 | <sub>[sss](#sss)</sub> | <sub>sss</sub> | ![sss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sss.svg) | | |
+| <sub>[stan](#stan)</sub> | <sub>`stan`</sub> | ![stan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stan.svg) | | |
 | <sub>[stata](#stata)</sub> | <sub>dta, `stata`</sub> | ![stata_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stata.svg) | | |
 | <sub>[stencil](#stencil)</sub> | <sub>`stencil`, `stencil-html`</sub> | ![stencil_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_stencil.svg) | | |
 | <sub>[style](#style)</sub> | <sub></sub> | ![style_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_style.svg) | | |
