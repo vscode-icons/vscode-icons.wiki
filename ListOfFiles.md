@@ -146,7 +146,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[codeclimate](#codeclimate)</sub> | <sub>**.codeclimate.yml**</sub> | ![codeclimate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeclimate.svg) | ![codeclimate_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_codeclimate.svg) |
 | <sub>[codecov](#codecov)</sub> | <sub>**codecov.yml**, **.codecov.yml**</sub> | ![codecov_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codecov.svg) | | |
 | <sub>[codekit](#codekit)</sub> | <sub>kit</sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | | |
-| <sub>[codekit](#codekit)</sub> | <sub>**config.codekit**, **config.codekit2**, **config.codekit3**</sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | | |
+| <sub>[codekit](#codekit)</sub> | <sub>**config.codekit**, **config.codekit2**, **config.codekit3**, **.config.codekit**, **.config.codekit2**, **.config.codekit3**</sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | | |
 | <sub>[coffeelint](#coffeelint)</sub> | <sub>**coffeelint.json**, **.coffeelintignore**</sub> | ![coffeelint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeelint.svg) | | |
 | <sub>[coffeescript](#coffeescript)</sub> | <sub>`coffeescript`</sub> | ![coffeescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeescript.svg) | | |
 | <sub>[conan](#conan)</sub> | <sub>**conanfile.txt**, **conanfile.py**</sub> | ![conan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_conan.svg) | | |
@@ -222,7 +222,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[fbx](#fbx)</sub> | <sub>fbx</sub> | ![fbx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fbx.svg) | | |
 | <sub>[firebase](#firebase)</sub> | <sub>**.firebaserc**</sub> | ![firebase_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebase.svg) | | |
 | <sub>[firebasehosting](#firebasehosting)</sub> | <sub>**firebase.json**</sub> | ![firebasehosting_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebasehosting.svg) | ![firebasehosting_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_firebasehosting.svg) |
-| <sub>[firestore](#firestore)</sub> | <sub>**firestore.rules**</sub> | ![firestore_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firestore.svg) | | |
+| <sub>[firestore](#firestore)</sub> | <sub>**firestore.rules**, **firestore.indexes.json**</sub> | ![firestore_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firestore.svg) | | |
 | <sub>[flash](#flash)</sub> | <sub>swf, swc</sub> | ![flash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flash.svg) | | |
 | <sub>[fla](#fla)</sub> | <sub>fla</sub> | ![fla_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fla.svg) | ![fla_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_fla.svg) |
 | <sub>[floobits](#floobits)</sub> | <sub>**.flooignore**</sub> | ![floobits_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_floobits.svg) | | |
@@ -655,5 +655,6 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[yang](#yang)</sub> | <sub>`yang`</sub> | ![yang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yang.svg) | | |
 | <sub>[yarn](#yarn)</sub> | <sub>**yarn.lock**, **.yarnrc**, **.yarnclean**, **.yarn-integrity**, **.yarn-metadata.json**, **.yarnignore**</sub> | ![yarn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yarn.svg) | | |
 | <sub>[yeoman](#yeoman)</sub> | <sub>**.yo-rc.json**</sub> | ![yeoman_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yeoman.svg) | | |
+| <sub>[zeit](#zeit)</sub> | <sub>**now.json**, **.nowignore**</sub> | ![zeit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zeit.svg) | ![zeit_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_zeit.svg) |
 | <sub>[zip](#zip)</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2</sub> | ![zip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip.svg) | | |
 | <sub>[zip2](#zip2)</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2</sub> | ![zip2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip2.svg) | | |
