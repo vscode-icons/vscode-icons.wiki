@@ -250,6 +250,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[gitlab](#gitlab)</sub> | <sub>**.gitlab-ci.yml**</sub> | ![gitlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gitlab.svg) | | |
 | <sub>[glide](#glide)</sub> | <sub>**glide.yml**</sub> | ![glide_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glide.svg) | | |
 | <sub>[glsl](#glsl)</sub> | <sub>`glsl`</sub> | ![glsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_glsl.svg) | | |
+| <sub>[gnuplot](#gnuplot)</sub> | <sub>`gnuplot`</sub> | ![gnuplot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gnuplot.svg) | | |
 | <sub>[go](#go)</sub> | <sub>`go`</sub> | ![go_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go.svg) | | |
 | <sub>[go_package](#go_package)</sub> | <sub>**go.sum**, **go.mod**</sub> | ![go_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go_package.svg) | | |
 | <sub>[godot](#godot)</sub> | <sub>`gdscript`</sub> | ![godot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_godot.svg) | | |
@@ -371,6 +372,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[mjml](#mjml)</sub> | <sub>`mjml`</sub> | ![mjml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mjml.svg) | | |
 | <sub>[mlang](#mlang)</sub> | <sub>`mlang`, `powerquerymlanguage`</sub> | ![mlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mlang.svg) | ![mlang_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mlang.svg) |
 | <sub>[mocha](#mocha)</sub> | <sub>**mocha.opts**, **.mocharc.js**, **.mocharc.json**, **.mocharc.jsonc**, **.mocharc.yaml**, **.mocharc.yml**</sub> | ![mocha_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mocha.svg) | | |
+| <sub>[modernizr](#modernizr)</sub> | <sub>**modernizr**, **modernizr.js**, **modernizrrc.js**, **.modernizr.js**, **.modernizrrc.js**</sub> | ![modernizr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_modernizr.svg) | | |
 | <sub>[mojolicious](#mojolicious)</sub> | <sub>`mojolicious`</sub> | ![mojolicious_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mojolicious.svg) | | |
 | <sub>[moleculer](#moleculer)</sub> | <sub>**moleculer.config.js**, **moleculer.config.json**, **moleculer.config.ts**</sub> | ![moleculer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_moleculer.svg) | | |
 | <sub>[mongo](#mongo)</sub> | <sub>`mongo`</sub> | ![mongo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mongo.svg) | | |
