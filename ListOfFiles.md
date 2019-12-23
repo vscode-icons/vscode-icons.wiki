@@ -516,6 +516,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[renovate](#renovate)</sub> | <sub>**.renovaterc**, **renovate.json**, **.renovaterc.json**</sub> | ![renovate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_renovate.svg) | | |
 | <sub>[rest](#rest)</sub> | <sub>`restructuredtext`</sub> | ![rest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rest.svg) | | |
 | <sub>[retext](#retext)</sub> | <sub>**.retextrc**, **.retextignore**, **.retextrc.js**, **.retextrc.json**, **.retextrc.yml**, **.retextrc.yaml**</sub> | ![retext_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_retext.svg) | ![retext_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_retext.svg) |
+| <sub>[rexx](#rexx)</sub> | <sub>`rexx`</sub> | ![rexx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rexx.svg) | | |
 | <sub>[riot](#riot)</sub> | <sub>`riot`</sub> | ![riot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_riot.svg) | | |
 | <sub>[robotframework](#robotframework)</sub> | <sub>`robot`</sub> | ![robotframework_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_robotframework.svg) | | |
 | <sub>[robots](#robots)</sub> | <sub>**robots.txt**</sub> | ![robots_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_robots.svg) | | |
