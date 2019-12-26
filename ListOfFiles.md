@@ -337,6 +337,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[layout](#layout)</sub> | <sub>**layout.html**, **layout.htm**</sub> | ![layout_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_layout.svg) | | |
 | <sub>[lerna](#lerna)</sub> | <sub>**lerna.json**</sub> | ![lerna_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lerna.svg) | ![lerna_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_lerna.svg) |
 | <sub>[less](#less)</sub> | <sub>`less`</sub> | ![less_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_less.svg) | | |
+| <sub>[lex](#lex)</sub> | <sub>`lex`</sub> | ![lex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lex.svg) | | |
 | <sub>[license](#license)</sub> | <sub>enc</sub> | ![license_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_license.svg) | | |
 | <sub>[license](#license)</sub> | <sub>**license**, **licence**, **license.md**, **license.txt**, **licence.md**, **licence.txt**</sub> | ![license_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_license.svg) | | |
 | <sub>[lisp](#lisp)</sub> | <sub>`lisp`</sub> | ![lisp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lisp.svg) | | |
@@ -654,6 +655,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[xml](#xml)</sub> | <sub>pex, tmlanguage, `xml`</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
 | <sub>[xquery](#xquery)</sub> | <sub>`xquery`</sub> | ![xquery_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xquery.svg) | | |
 | <sub>[xsl](#xsl)</sub> | <sub>`xsl`</sub> | ![xsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xsl.svg) | | |
+| <sub>[yacc](#yacc)</sub> | <sub>`yacc`</sub> | ![yacc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yacc.svg) | | |
 | <sub>[yaml](#yaml)</sub> | <sub>`yaml`, `yaml-tmlanguage`</sub> | ![yaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yaml.svg) | ![yaml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_yaml.svg) |
 | <sub>[yamllint](#yamllint)</sub> | <sub>**.yamllint**</sub> | ![yamllint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yamllint.svg) | | |
 | <sub>[yandex](#yandex)</sub> | <sub>**.yaspellerrc**, **.yaspeller.json**</sub> | ![yandex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yandex.svg) | | |
