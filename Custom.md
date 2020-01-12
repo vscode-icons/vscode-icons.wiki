@@ -17,9 +17,9 @@ On `Installed mode`, depending on your OS the path will be:
 
 On `Portable mode`, depending on your OS the path will be:
 
-- Windows: `<path_to_the_application>\<Data Folder>\user-data\vsicons-custom-icons`
-- Linux: `<path_to_the_application>/<Data Folder>/user-data/vsicons-custom-icons`
-- Mac: `<path_to_the_application>/<Data Folder>/user-data/vsicons-custom-icons`
+- Windows: `<path_to_the_application>\<Data Folder>\user-data\User\vsicons-custom-icons`
+- Linux: `<path_to_the_application>/<Data Folder>/user-data/User/vsicons-custom-icons`
+- Mac: `<path_to_the_application>/<Data Folder>/user-data/User/vsicons-custom-icons`
 
 `<Data Folder>` refers to the name of the folder where `VSCode` stores the data depending on the OS:
 
