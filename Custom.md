@@ -63,3 +63,5 @@ If you want to take advantage of this feature, just go to your settings and set 
 You have to specifically set the path, to the folder where this folder is going to be placed, not the folder itself. This is very important as it may lead to confusion.
 
 i.e. If the path to the above folder is `/path/to/custom/icons/folder/vsicons-custom-icons/`, then the path set in the configuration has to be `/path/to/custom/icons/folder/`.
+
+On `Windows` the folder containing your custom icons (a.k.a.`vsicons-custom-icons`) must be on the same drive as your `vscode` installation. This is because `vscode` resolves the path to the icon from a relative path to the `vscode` installation. A workaround is to assign the drive as a network drive.
