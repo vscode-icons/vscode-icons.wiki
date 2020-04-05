@@ -532,6 +532,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[ruby](#ruby)</sub> | <sub>`ruby`</sub> | ![ruby_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ruby.svg) | | |
 | <sub>[rust](#rust)</sub> | <sub>`rust`</sub> | ![rust_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rust.svg) | | |
 | <sub>[rust_toolchain](#rust_toolchain)</sub> | <sub>**rust-toolchain**</sub> | ![rust_toolchain_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rust_toolchain.svg) | | |
+| <sub>[sails](#sails)</sub> | <sub>**.sailsrc**</sub> | ![sails_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sails.svg) | | |
 | <sub>[saltstack](#saltstack)</sub> | <sub>sls</sub> | ![saltstack_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_saltstack.svg) | | |
 | <sub>[san](#san)</sub> | <sub>`san`</sub> | ![san_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_san.svg) | | |
 | <sub>[sas](#sas)</sub> | <sub>`SAS`</sub> | ![sas_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sas.svg) | | |
