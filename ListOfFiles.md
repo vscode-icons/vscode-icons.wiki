@@ -409,7 +409,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[nest_service_ts](#nest_service_ts)</sub> | <sub>service.ts</sub> | ![nest_service_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_service_ts.svg) | | |
 | <sub>[netlify](#netlify)</sub> | <sub>**netlify.toml**</sub> | ![netlify_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_netlify.svg) | | |
 | <sub>[nginx](#nginx)</sub> | <sub>**nginx.conf**</sub> | ![nginx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nginx.svg) | | |
-| <sub>[nim](#nim)</sub> | <sub>`nim`, `nimble`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
+| <sub>[nim](#nim)</sub> | <sub>`nim`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
+| <sub>[nimble](#nimble)</sub> | <sub>`nimble`</sub> | ![nimble_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nimble.svg) | | |
 | <sub>[ninja](#ninja)</sub> | <sub>**build.ninja**</sub> | ![ninja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ninja.svg) | | |
 | <sub>[njsproj](#njsproj)</sub> | <sub>njsproj</sub> | ![njsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_njsproj.svg) | | |
 | <sub>[node](#node)</sub> | <sub>**.node-version**, **.nvmrc**</sub> | ![node_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node.svg) | | |
