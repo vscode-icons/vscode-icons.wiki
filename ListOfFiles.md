@@ -462,6 +462,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[plsql_package_body](#plsql_package_body)</sub> | <sub>pkb</sub> | ![plsql_package_body_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_body.svg) | | |
 | <sub>[plsql_package_header](#plsql_package_header)</sub> | <sub>pkh</sub> | ![plsql_package_header_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_header.svg) | | |
 | <sub>[plsql_package_spec](#plsql_package_spec)</sub> | <sub>pks</sub> | ![plsql_package_spec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_spec.svg) | | |
+| <sub>[pnpm](#pnpm)</sub> | <sub>**pnpmfile.js**, **pnpm-lock.yaml**, **pnpm-workspace.yaml**</sub> | ![pnpm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pnpm.svg) | ![pnpm_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_pnpm.svg) |
 | <sub>[poedit](#poedit)</sub> | <sub>po, mo</sub> | ![poedit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_poedit.svg) | | |
 | <sub>[polymer](#polymer)</sub> | <sub>`polymer`</sub> | ![polymer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_polymer.svg) | | |
 | <sub>[pony](#pony)</sub> | <sub>`pony`</sub> | ![pony_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pony.svg) | | |
