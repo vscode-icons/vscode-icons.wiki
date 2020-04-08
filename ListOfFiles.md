@@ -350,6 +350,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[lintstagedrc](#lintstagedrc)</sub> | <sub>**.lintstagedrc**, **lint-staged.config.js**, **.lintstagedrc.js**, **.lintstagedrc.json**, **.lintstagedrc.yaml**, **.lintstagedrc.yml**</sub> | ![lintstagedrc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lintstagedrc.svg) | | |
 | <sub>[liquid](#liquid)</sub> | <sub>liquid</sub> | ![liquid_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_liquid.svg) | | |
 | <sub>[livescript](#livescript)</sub> | <sub>ls</sub> | ![livescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_livescript.svg) | | |
+| <sub>[lnk](#lnk)</sub> | <sub>lnk</sub> | ![lnk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lnk.svg) | | |
 | <sub>[locale](#locale)</sub> | <sub></sub> | ![locale_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_locale.svg) | | |
 | <sub>[log](#log)</sub> | <sub>log, tlg</sub> | ![log_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_log.svg) | | |
 | <sub>[lolcode](#lolcode)</sub> | <sub>`lolcode`</sub> | ![lolcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lolcode.svg) | | |
