@@ -80,6 +80,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[apache](#apache)</sub> | <sub>`apacheconf`</sub> | ![apache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apache.svg) | | |
 | <sub>[apex](#apex)</sub> | <sub>`apex`</sub> | ![apex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apex.svg) | | |
 | <sub>[apib](#apib)</sub> | <sub>`apiblueprint`</sub> | ![apib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apib.svg) | | |
+| <sub>[api_extractor](#api_extractor)</sub> | <sub>**api-extractor.json**, **api-extractor-base.json**</sub> | ![api_extractor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_api_extractor.svg) | | |
 | <sub>[apl](#apl)</sub> | <sub>`apl`</sub> | ![apl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apl.svg) | ![apl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_apl.svg) |
 | <sub>[applescript](#applescript)</sub> | <sub>`applescript`</sub> | ![applescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_applescript.svg) | | |
 | <sub>[appveyor](#appveyor)</sub> | <sub>**appveyor.yml**, **.appveyor.yml**</sub> | ![appveyor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_appveyor.svg) | | |
