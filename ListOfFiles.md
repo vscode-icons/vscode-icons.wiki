@@ -676,5 +676,6 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[yarn](#yarn)</sub> | <sub>**yarn.lock**, **.yarnrc**, **.yarnclean**, **.yarn-integrity**, **.yarn-metadata.json**, **.yarnignore**</sub> | ![yarn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yarn.svg) | | |
 | <sub>[yeoman](#yeoman)</sub> | <sub>**.yo-rc.json**</sub> | ![yeoman_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yeoman.svg) | | |
 | <sub>[zeit](#zeit)</sub> | <sub>**now.json**, **.nowignore**</sub> | ![zeit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zeit.svg) | ![zeit_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_zeit.svg) |
+| <sub>[zig](#zig)</sub> | <sub>`zig`</sub> | ![zig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zig.svg) | | |
 | <sub>[zip](#zip)</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2, zipx</sub> | ![zip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip.svg) | | |
 | <sub>[zip2](#zip2)</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2, zipx</sub> | ![zip2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip2.svg) | | |
