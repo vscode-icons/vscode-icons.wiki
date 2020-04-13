@@ -421,7 +421,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[nodemon](#nodemon)</sub> | <sub>**nodemon.json**</sub> | ![nodemon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nodemon.svg) | | |
 | <sub>[npm](#npm)</sub> | <sub>**.npmignore**, **.npmrc**, **package.json**, **package-lock.json**, **npm-shrinkwrap.json**</sub> | ![npm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_npm.svg) | | |
 | <sub>[nsi](#nsi)</sub> | <sub>`nsis`, `nfl`, `nsl`, `bridlensis`</sub> | ![nsi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsi.svg) | | |
-| <sub>[nsri](#nsri)</sub> | <sub>**.nsrirc**, **.nsriignore**, **.nsrirc.js**, **.nsrirc.json**, **.nsrirc.yaml**, **.nsrirc.yml**, **.nsrirc.config.js**</sub> | ![nsri_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsri.svg) | | |
+| <sub>[nsri](#nsri)</sub> | <sub>**.nsrirc**, **.nsriignore**, **nsri.config.js**, **.nsrirc.js**, **.nsrirc.json**, **.nsrirc.yaml**, **.nsrirc.yml**</sub> | ![nsri_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsri.svg) | | |
 | <sub>[nsri-integrity](#nsri-integrity)</sub> | <sub>**.integrity.json**</sub> | ![nsri-integrity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nsri-integrity.svg) | | |
 | <sub>[nuget](#nuget)</sub> | <sub>nupkg, nuspec, psmdcp</sub> | ![nuget_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuget.svg) | | |
 | <sub>[nunjucks](#nunjucks)</sub> | <sub>nunj, njs, `nunjucks`</sub> | ![nunjucks_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nunjucks.svg) | | |
