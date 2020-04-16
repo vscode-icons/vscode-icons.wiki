@@ -338,6 +338,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[kivy](#kivy)</sub> | <sub>`kivy`</sub> | ![kivy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kivy.svg) | | |
 | <sub>[kos](#kos)</sub> | <sub>`kos`</sub> | ![kos_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kos.svg) | | |
 | <sub>[kotlin](#kotlin)</sub> | <sub>`kotlin`</sub> | ![kotlin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kotlin.svg) | | |
+| <sub>[latino](#latino)</sub> | <sub>`latino`</sub> | ![latino_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_latino.svg) | | |
 | <sub>[layout](#layout)</sub> | <sub>master, layout.html, layout.htm</sub> | ![layout_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_layout.svg) | | |
 | <sub>[layout](#layout)</sub> | <sub>**layout.html**, **layout.htm**</sub> | ![layout_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_layout.svg) | | |
 | <sub>[lerna](#lerna)</sub> | <sub>**lerna.json**</sub> | ![lerna_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lerna.svg) | ![lerna_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_lerna.svg) |
