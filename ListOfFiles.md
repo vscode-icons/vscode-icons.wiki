@@ -458,7 +458,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[phpcsfixer](#phpcsfixer)</sub> | <sub>**.php_cs**, **.php_cs.dist**</sub> | ![phpcsfixer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpcsfixer.svg) | | |
 | <sub>[phpunit](#phpunit)</sub> | <sub>**phpunit**, **phpunit.xml**, **phpunit.xml.dist**</sub> | ![phpunit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpunit.svg) | | |
 | <sub>[phraseapp](#phraseapp)</sub> | <sub>**.phraseapp.yml**</sub> | ![phraseapp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phraseapp.svg) | | |
-| <sub>[pine](#pine)</sub> | <sub>`pine`</sub> | ![pine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pine.svg) | | |
+| <sub>[pine](#pine)</sub> | <sub>`pine`, `pinescript`</sub> | ![pine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pine.svg) | | |
 | <sub>[pip](#pip)</sub> | <sub>**pipfile**, **pipfile.lock**, `pip-requirements`</sub> | ![pip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pip.svg) | | |
 | <sub>[platformio](#platformio)</sub> | <sub>**platformio.ini**, `platformio-debug.disassembly`, `platformio-debug.memoryview`, `platformio-debug.asm`</sub> | ![platformio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_platformio.svg) | | |
 | <sub>[plantuml](#plantuml)</sub> | <sub>pu, plantuml, iuml, puml</sub> | ![plantuml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plantuml.svg) | | |
