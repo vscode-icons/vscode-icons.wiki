@@ -27,12 +27,14 @@ The basic steps for customization are:
 
 1. Modify the copied to suit your needs (see the `Some Examples` section below).
 
-Along with the previous arrays you will have 4 more settings available that will help you customize how the default icons for files and folders look like:
+Along with the previous arrays, you will have 6 more settings available that will help you customize how the default icons for files and folders look like:
 
 - `vsicons.associations.fileDefault.file`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
 - `vsicons.associations.fileDefault.file_light`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
-- `vsicons.associations.fileDefault.folder`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
-- `vsicons.associations.fileDefault.folder_light`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+- `vsicons.associations.folderDefault.folder`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+- `vsicons.associations.folderDefault.folder_light`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+- `vsicons.associations.folderDefault.root_folder`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+- `vsicons.associations.folderDefault.root_folder_light`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
 
 ```js
 // this is a very simple interface.
