@@ -681,6 +681,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[xfl](#xfl)</sub> | <sub>xfl</sub> | ![xfl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xfl.svg) | ![xfl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_xfl.svg) |
 | <sub>[xib](#xib)</sub> | <sub>xib</sub> | ![xib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xib.svg) | | |
 | <sub>[xliff](#xliff)</sub> | <sub>xliff, xlf</sub> | ![xliff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xliff.svg) | | |
+| <sub>[xmake](#xmake)</sub> | <sub>`xmake`</sub> | ![xmake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xmake.svg) | | |
 | <sub>[xml](#xml)</sub> | <sub>pex, tmlanguage, `xml`</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
 | <sub>[xquery](#xquery)</sub> | <sub>`xquery`</sub> | ![xquery_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xquery.svg) | | |
 | <sub>[xsl](#xsl)</sub> | <sub>`xsl`</sub> | ![xsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xsl.svg) | | |
