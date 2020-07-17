@@ -429,6 +429,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[nim](#nim)</sub> | <sub>`nim`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
 | <sub>[nimble](#nimble)</sub> | <sub>`nimble`</sub> | ![nimble_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nimble.svg) | | |
 | <sub>[ninja](#ninja)</sub> | <sub>**build.ninja**</sub> | ![ninja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ninja.svg) | | |
+| <sub>[nix](#nix)</sub> | <sub>`nix`</sub> | ![nix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nix.svg) | | |
 | <sub>[njsproj](#njsproj)</sub> | <sub>njsproj</sub> | ![njsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_njsproj.svg) | | |
 | <sub>[node](#node)</sub> | <sub>**.node-version**, **.nvmrc**</sub> | ![node_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node.svg) | | |
 | <sub>[node2](#node2)</sub> | <sub>**.node-version**, **.nvmrc**</sub> | ![node2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node2.svg) | | |
