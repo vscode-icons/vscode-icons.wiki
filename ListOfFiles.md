@@ -129,6 +129,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[cakephp](#cakephp)</sub> | <sub></sub> | ![cakephp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cakephp.svg) | | |
 | <sub>[capacitor](#capacitor)</sub> | <sub>**capacitor.config.json**</sub> | ![capacitor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_capacitor.svg) | | |
 | <sub>[cargo](#cargo)</sub> | <sub>**cargo.toml**, **cargo.lock**</sub> | ![cargo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cargo.svg) | | |
+| <sub>[cddl](#cddl)</sub> | <sub>`cddl`</sub> | ![cddl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cddl.svg) | | |
 | <sub>[cert](#cert)</sub> | <sub>csr, crt, cer, der, pfx, p12, p7b, p7r, src, crl, sst, stl</sub> | ![cert_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cert.svg) | | |
 | <sub>[ceylon](#ceylon)</sub> | <sub>`ceylon`</sub> | ![ceylon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ceylon.svg) | | |
 | <sub>[cf](#cf)</sub> | <sub>lucee, `cfml`, `lang-cfml`</sub> | ![cf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cf.svg) | | |
