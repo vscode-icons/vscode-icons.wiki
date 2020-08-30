@@ -396,7 +396,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[meson](#meson)</sub> | <sub>`meson`</sub> | ![meson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meson.svg) | | |
 | <sub>[meteor](#meteor)</sub> | <sub></sub> | ![meteor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meteor.svg) | | |
 | <sub>[mjml](#mjml)</sub> | <sub>`mjml`</sub> | ![mjml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mjml.svg) | | |
-| <sub>[mlang](#mlang)</sub> | <sub>`mlang`, `powerquerymlanguage`</sub> | ![mlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mlang.svg) | ![mlang_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mlang.svg) |
+| <sub>[mlang](#mlang)</sub> | <sub>`powerquery`</sub> | ![mlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mlang.svg) | ![mlang_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mlang.svg) |
 | <sub>[mocha](#mocha)</sub> | <sub>**mocha.opts**, **.mocharc.js**, **.mocharc.json**, **.mocharc.jsonc**, **.mocharc.yaml**, **.mocharc.yml**</sub> | ![mocha_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mocha.svg) | | |
 | <sub>[modernizr](#modernizr)</sub> | <sub>**modernizr**, **modernizr.js**, **modernizrrc.js**, **.modernizr.js**, **.modernizrrc.js**</sub> | ![modernizr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_modernizr.svg) | | |
 | <sub>[mojolicious](#mojolicious)</sub> | <sub>`mojolicious`</sub> | ![mojolicious_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mojolicious.svg) | | |
@@ -703,5 +703,5 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[yeoman](#yeoman)</sub> | <sub>**.yo-rc.json**</sub> | ![yeoman_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yeoman.svg) | | |
 | <sub>[zeit](#zeit)</sub> | <sub>**now.json**, **.nowignore**, **vercel.json**, **.vercelignore**</sub> | ![zeit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zeit.svg) | ![zeit_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_zeit.svg) |
 | <sub>[zig](#zig)</sub> | <sub>`zig`</sub> | ![zig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zig.svg) | | |
-| <sub>[zip](#zip)</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2, zipx</sub> | ![zip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip.svg) | | |
-| <sub>[zip2](#zip2)</sub> | <sub>zip, rar, 7z, tar, gz, bzip2, xz, bz2, zipx</sub> | ![zip2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip2.svg) | | |
+| <sub>[zip](#zip)</sub> | <sub>zip, rar, 7z, tar, tgz, bz, gz, bzip2, xz, bz2, zipx</sub> | ![zip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip.svg) | | |
+| <sub>[zip2](#zip2)</sub> | <sub>zip, rar, 7z, tar, tgz, bz, gz, bzip2, xz, bz2, zipx</sub> | ![zip2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip2.svg) | | |
