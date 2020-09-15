@@ -95,6 +95,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[aurelia](#aurelia)</sub> | <sub>**aurelia.json**</sub> | ![aurelia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aurelia.svg) | | |
 | <sub>[autohotkey](#autohotkey)</sub> | <sub>`ahk`</sub> | ![autohotkey_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autohotkey.svg) | | |
 | <sub>[autoit](#autoit)</sub> | <sub>`autoit`</sub> | ![autoit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autoit.svg) | | |
+| <sub>[avif](#avif)</sub> | <sub>avif</sub> | ![avif_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_avif.svg) | | |
 | <sub>[avro](#avro)</sub> | <sub>`avro`</sub> | ![avro_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_avro.svg) | | |
 | <sub>[awk](#awk)</sub> | <sub>awk</sub> | ![awk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_awk.svg) | | |
 | <sub>[aws](#aws)</sub> | <sub></sub> | ![aws_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aws.svg) | | |
