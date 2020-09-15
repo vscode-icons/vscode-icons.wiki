@@ -113,6 +113,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[bithound](#bithound)</sub> | <sub>**.bithoundrc**</sub> | ![bithound_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bithound.svg) | | |
 | <sub>[bitbucketpipeline](#bitbucketpipeline)</sub> | <sub>**bitbucket-pipelines.yml**</sub> | ![bitbucketpipeline_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bitbucketpipeline.svg) | | |
 | <sub>[blade](#blade)</sub> | <sub>`blade`, `laravel-blade`</sub> | ![blade_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_blade.svg) | | |
+| <sub>[blitzbasic](#blitzbasic)</sub> | <sub>bb, `blitzbasic`</sub> | ![blitzbasic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_blitzbasic.svg) | | |
 | <sub>[bolt](#bolt)</sub> | <sub>`bolt`</sub> | ![bolt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bolt.svg) | | |
 | <sub>[bosque](#bosque)</sub> | <sub>`bosque`</sub> | ![bosque_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bosque.svg) | | |
 | <sub>[bower](#bower)</sub> | <sub>**.bowerrc**, **bower.json**</sub> | ![bower_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bower.svg) | | |
@@ -544,6 +545,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[reason](#reason)</sub> | <sub>`reason`</sub> | ![reason_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reason.svg) | | |
 | <sub>[red](#red)</sub> | <sub>`red`</sub> | ![red_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_red.svg) | | |
 | <sub>[registry](#registry)</sub> | <sub>reg</sub> | ![registry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_registry.svg) | | |
+| <sub>[rego](#rego)</sub> | <sub>rego</sub> | ![rego_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rego.svg) | | |
 | <sub>[rehype](#rehype)</sub> | <sub>**.rehyperc**, **.rehypeignore**, **.rehyperc.js**, **.rehyperc.json**, **.rehyperc.yml**, **.rehyperc.yaml**</sub> | ![rehype_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rehype.svg) | ![rehype_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_rehype.svg) |
 | <sub>[remark](#remark)</sub> | <sub>**.remarkrc**, **.remarkignore**, **.remarkrc.js**, **.remarkrc.json**, **.remarkrc.yml**, **.remarkrc.yaml**</sub> | ![remark_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_remark.svg) | ![remark_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_remark.svg) |
 | <sub>[renovate](#renovate)</sub> | <sub>**.renovaterc**, **renovate.json**, **.renovaterc.json**</sub> | ![renovate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_renovate.svg) | | |
