@@ -106,7 +106,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[bat](#bat)</sub> | <sub>`bat`</sub> | ![bat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bat.svg) | | |
 | <sub>[bats](#bats)</sub> | <sub>`bats`</sub> | ![bats_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bats.svg) | | |
 | <sub>[bazaar](#bazaar)</sub> | <sub>**.bzrignore**</sub> | ![bazaar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazaar.svg) | | |
-| <sub>[bazel](#bazel)</sub> | <sub>**.bazelrc**, **bazel.rc**, **bazel.bazelrc**, `bazel`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
+| <sub>[bazel](#bazel)</sub> | <sub>**BUILD.bazel**, **.bazelrc**, **bazel.rc**, **bazel.bazelrc**, `bazel`, `starlark`</sub> | ![bazel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bazel.svg) | | |
 | <sub>[befunge](#befunge)</sub> | <sub>`befunge`, `befunge98`</sub> | ![befunge_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_befunge.svg) | | |
 | <sub>[biml](#biml)</sub> | <sub>`biml`</sub> | ![biml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_biml.svg) | | |
 | <sub>[binary](#binary)</sub> | <sub>a, app, bin, cmo, cmx, cma, cmxa, cmi, dll, exe, hl, ilk, lib, n, ndll, o, obj, pyc, pyd, pyo, pdb, scpt, scptd, so</sub> | ![binary_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_binary.svg) | | |
