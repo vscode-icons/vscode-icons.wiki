@@ -169,7 +169,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[cpp](#cpp)</sub> | <sub>`cpp`</sub> | ![cpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp.svg) | | |
 | <sub>[cpp2](#cpp2)</sub> | <sub>`cpp`</sub> | ![cpp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp2.svg) | | |
 | <sub>[cpp3](#cpp3)</sub> | <sub>`cpp`</sub> | ![cpp3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp3.svg) | | |
-| <sub>[cppheader](#cppheader)</sub> | <sub>hpp</sub> | ![cppheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cppheader.svg) | | |
+| <sub>[cppheader](#cppheader)</sub> | <sub>hpp, hh, hxx, h++</sub> | ![cppheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cppheader.svg) | | |
 | <sub>[crowdin](#crowdin)</sub> | <sub>**crowdin.yml**</sub> | ![crowdin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crowdin.svg) | | |
 | <sub>[crystal](#crystal)</sub> | <sub>`crystal`</sub> | ![crystal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crystal.svg) | ![crystal_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_crystal.svg) |
 | <sub>[csharp](#csharp)</sub> | <sub>csx, `csharp`</sub> | ![csharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csharp.svg) | | |
@@ -233,6 +233,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[excel2](#excel2)</sub> | <sub>xls, xlsx, xlsm, ods, fods</sub> | ![excel2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_excel2.svg) | | |
 | <sub>[expo](#expo)</sub> | <sub>**app.json**, **app.config.js**, **app.config.json**, **app.config.json5**</sub> | ![expo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_expo.svg) | ![expo_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_expo.svg) |
 | <sub>[falcon](#falcon)</sub> | <sub>`falcon`</sub> | ![falcon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_falcon.svg) | | |
+| <sub>[fauna](#fauna)</sub> | <sub>**.faunarc**, `fql`</sub> | ![fauna_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fauna.svg) | | |
 | <sub>[favicon](#favicon)</sub> | <sub>**favicon.ico**</sub> | ![favicon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_favicon.svg) | | |
 | <sub>[fbx](#fbx)</sub> | <sub>fbx</sub> | ![fbx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fbx.svg) | | |
 | <sub>[firebase](#firebase)</sub> | <sub>**.firebaserc**</sub> | ![firebase_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firebase.svg) | | |
@@ -454,6 +455,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[objectivec](#objectivec)</sub> | <sub>`objective-c`</sub> | ![objectivec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivec.svg) | | |
 | <sub>[objectivecpp](#objectivecpp)</sub> | <sub>`objective-cpp`</sub> | ![objectivecpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivecpp.svg) | | |
 | <sub>[ocaml](#ocaml)</sub> | <sub>**.merlin**, `ocaml`, `ocamllex`, `menhir`</sub> | ![ocaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ocaml.svg) | | |
+| <sub>[ogone](#ogone)</sub> | <sub>`ogone`</sub> | ![ogone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ogone.svg) | | |
 | <sub>[onenote](#onenote)</sub> | <sub>one, onepkg, onetoc, onetoc2, sig</sub> | ![onenote_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_onenote.svg) | | |
 | <sub>[opencl](#opencl)</sub> | <sub>cl, opencl</sub> | ![opencl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opencl.svg) | | |
 | <sub>[openHAB](#openHAB)</sub> | <sub>`openhab`</sub> | ![openHAB_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openHAB.svg) | ![openHAB_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_openHAB.svg) |
