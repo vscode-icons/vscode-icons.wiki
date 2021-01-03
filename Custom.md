@@ -44,11 +44,14 @@ For example if you have declared a new icon like:
 then for file icons the filename of the icon must be
 
 - `file_type_my-awesome-icon.svg`
+- `default_my-awesome-icon.svg` (if you're planning to override the default icon for files)
 
 and for folder icons
 
 - `folder_type_my-awesome-icon.svg`
 - `folder_type_my-awesome-icon_opened.svg`
+- `default_my-awesome-icon.svg` (if you're planning to override the default icon for files)
+- `default_my-awesome-icon_opened.svg` (if you're planning to override the default icon for files)
 
 **Note that folders must have two icons!!**
 
