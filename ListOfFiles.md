@@ -463,6 +463,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[ocaml](#ocaml)</sub> | <sub>**.merlin**, `ocaml`, `ocamllex`, `menhir`</sub> | ![ocaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ocaml.svg) | | |
 | <sub>[ogone](#ogone)</sub> | <sub>`ogone`</sub> | ![ogone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ogone.svg) | | |
 | <sub>[onenote](#onenote)</sub> | <sub>one, onepkg, onetoc, onetoc2, sig</sub> | ![onenote_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_onenote.svg) | | |
+| <sub>[openscad](#openscad)</sub> | <sub>`scad`</sub> | ![openscad_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openscad.svg) | | |
 | <sub>[opencl](#opencl)</sub> | <sub>cl, opencl</sub> | ![opencl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opencl.svg) | | |
 | <sub>[openHAB](#openHAB)</sub> | <sub>`openhab`</sub> | ![openHAB_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openHAB.svg) | ![openHAB_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_openHAB.svg) |
 | <sub>[org](#org)</sub> | <sub>org</sub> | ![org_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_org.svg) | | |
