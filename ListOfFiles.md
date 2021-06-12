@@ -636,6 +636,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[systemverilog](#systemverilog)</sub> | <sub>`systemverilog`</sub> | ![systemverilog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_systemverilog.svg) | ![systemverilog_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_systemverilog.svg) |
 | <sub>[t4tt](#t4tt)</sub> | <sub>`t4`</sub> | ![t4tt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_t4tt.svg) | | |
 | <sub>[tailwind](#tailwind)</sub> | <sub>**tailwind.js**, **tailwind.cjs**, **tailwind.coffee**, **tailwind.ts**, **tailwind.json**, **tailwind.config.js**, **tailwind.config.cjs**, **tailwind.config.coffee**, **tailwind.config.ts**, **tailwind.config.json**</sub> | ![tailwind_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tailwind.svg) | | |
+| <sub>[teal](#teal)</sub> | <sub>`teal`</sub> | ![teal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_teal.svg) | | |
 | <sub>[tt](#tt)</sub> | <sub>tt2, `tt`</sub> | ![tt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tt.svg) | | |
 | <sub>[tcl](#tcl)</sub> | <sub>tcl, exp</sub> | ![tcl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tcl.svg) | | |
 | <sub>[tera](#tera)</sub> | <sub>`tera`</sub> | ![tera_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tera.svg) | | |
