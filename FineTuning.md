@@ -54,6 +54,13 @@ Along with the previous arrays, you will have 6 more settings available that wil
   { "icon": "js", "extensions": ["myExt1", "myExt2.custom.js"], "format": "svg" }
 ]
 
+// Providing an alternate light-mode icon.
+// If you want to render a different icon in dark-mode vs. light-mode, set `light` to `true`
+// to instruct vscode-icons to check for a file matching `file_type_light_<icon>`.
+"vsicons.associations.folders": [
+  { "icon": "src", "extensions": ["src"], "format": "svg", "light": true }
+]
+
 // Adding new filename extensions to an already supported icon.
 // note: the format must match the existing one. If not, it will use the extension you provide.
 "vsicons.associations.files": [
