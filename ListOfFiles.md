@@ -84,6 +84,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[api_extractor](#api_extractor)</sub> | <sub>**api-extractor.json**, **api-extractor-base.json**</sub> | ![api_extractor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_api_extractor.svg) | | |
 | <sub>[apl](#apl)</sub> | <sub>`apl`</sub> | ![apl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apl.svg) | ![apl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_apl.svg) |
 | <sub>[applescript](#applescript)</sub> | <sub>`applescript`</sub> | ![applescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_applescript.svg) | | |
+| <sub>[appsemble](#appsemble)</sub> | <sub>**.appsemblerc.yaml**, **app-definition.yaml**</sub> | ![appsemble_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_appsemble.svg) | | |
 | <sub>[appveyor](#appveyor)</sub> | <sub>**appveyor.yml**, **.appveyor.yml**</sub> | ![appveyor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_appveyor.svg) | | |
 | <sub>[arduino](#arduino)</sub> | <sub>ino, pde</sub> | ![arduino_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_arduino.svg) | | |
 | <sub>[asciidoc](#asciidoc)</sub> | <sub>`asciidoc`</sub> | ![asciidoc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_asciidoc.svg) | | |
@@ -304,6 +305,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[hjson](#hjson)</sub> | <sub>`hjson`</sub> | ![hjson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hjson.svg) | ![hjson_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_hjson.svg) |
 | <sub>[hlsl](#hlsl)</sub> | <sub>`hlsl`</sub> | ![hlsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hlsl.svg) | | |
 | <sub>[homeassistant](#homeassistant)</sub> | <sub>`home-assistant`</sub> | ![homeassistant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_homeassistant.svg) | | |
+| <sub>[horusec](#horusec)</sub> | <sub>**horusec-config.json**</sub> | ![horusec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_horusec.svg) | | |
 | <sub>[host](#host)</sub> | <sub>`hosts`</sub> | ![host_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_host.svg) | | |
 | <sub>[html](#html)</sub> | <sub>`html`</sub> | ![html_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_html.svg) | | |
 | <sub>[htmlhint](#htmlhint)</sub> | <sub>**.htmlhintrc**</sub> | ![htmlhint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_htmlhint.svg) | | |
