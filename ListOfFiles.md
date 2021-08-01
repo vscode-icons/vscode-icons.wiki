@@ -230,7 +230,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[ember](#ember)</sub> | <sub>**.ember-cli**</sub> | ![ember_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ember.svg) | | |
 | <sub>[ensime](#ensime)</sub> | <sub>ensime</sub> | ![ensime_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ensime.svg) | | |
 | <sub>[eps](#eps)</sub> | <sub>eps</sub> | ![eps_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eps.svg) | | |
-| <sub>[erb](#erb)</sub> | <sub>`erb`</sub> | ![erb_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erb.svg) | | |
+| <sub>[erb](#erb)</sub> | <sub>`erb`, `html.erb`</sub> | ![erb_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erb.svg) | | |
 | <sub>[erlang](#erlang)</sub> | <sub>**emakefile**, **.emakerfile**, `erlang`</sub> | ![erlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erlang.svg) | | |
 | <sub>[erlang2](#erlang2)</sub> | <sub>**emakefile**, **.emakerfile**, `erlang`</sub> | ![erlang2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_erlang2.svg) | | |
 | <sub>[eslint](#eslint)</sub> | <sub>**.eslintrc**, **.eslintignore**, **.eslintcache**, **.eslintrc.js**, **.eslintrc.mjs**, **.eslintrc.cjs**, **.eslintrc.json**, **.eslintrc.yaml**, **.eslintrc.yml**</sub> | ![eslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eslint.svg) | | |
