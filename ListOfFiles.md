@@ -301,7 +301,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[haxecheckstyle](#haxecheckstyle)</sub> | <sub>**checkstyle.json**</sub> | ![haxecheckstyle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxecheckstyle.svg) | | |
 | <sub>[haxedevelop](#haxedevelop)</sub> | <sub>hxproj</sub> | ![haxedevelop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxedevelop.svg) | | |
 | <sub>[helix](#helix)</sub> | <sub>**.p4ignore**</sub> | ![helix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helix.svg) | | |
-| <sub>[helm](#helm)</sub> | <sub>`helm`</sub> | ![helm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helm.svg) | | |
+| <sub>[helm](#helm)</sub> | <sub>**chart.lock**, **chart.yaml**, `helm`</sub> | ![helm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helm.svg) | | |
 | <sub>[hjson](#hjson)</sub> | <sub>`hjson`</sub> | ![hjson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hjson.svg) | ![hjson_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_hjson.svg) |
 | <sub>[hlsl](#hlsl)</sub> | <sub>`hlsl`</sub> | ![hlsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hlsl.svg) | | |
 | <sub>[homeassistant](#homeassistant)</sub> | <sub>`home-assistant`</sub> | ![homeassistant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_homeassistant.svg) | | |
