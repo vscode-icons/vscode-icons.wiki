@@ -197,7 +197,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[dependabot](#dependabot)</sub> | <sub>**dependabot.yml**</sub> | ![dependabot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dependabot.svg) | | |
 | <sub>[dependencies](#dependencies)</sub> | <sub>**dependencies.yml**</sub> | ![dependencies_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dependencies.svg) | | |
 | <sub>[delphi](#delphi)</sub> | <sub>`pascal`, `objectpascal`</sub> | ![delphi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_delphi.svg) | | |
-| <sub>[devcontainer](#devcontainer)</sub> | <sub>**devcontainer.json**</sub> | ![devcontainer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_devcontainer.svg) | | |
+| <sub>[devcontainer](#devcontainer)</sub> | <sub>**devcontainer.json**, **.devcontainer.json**</sub> | ![devcontainer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_devcontainer.svg) | | |
 | <sub>[django](#django)</sub> | <sub>djt, `django-html`, `django-txt`</sub> | ![django_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_django.svg) | | |
 | <sub>[dlang](#dlang)</sub> | <sub>`d`, `dscript`, `dml`, `diet`</sub> | ![dlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dlang.svg) | | |
 | <sub>[diff](#diff)</sub> | <sub>`diff`</sub> | ![diff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_diff.svg) | | |
