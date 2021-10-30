@@ -445,7 +445,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[nest_service_js](#nest_service_js)</sub> | <sub>service.js</sub> | ![nest_service_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_service_js.svg) | | |
 | <sub>[nest_service_ts](#nest_service_ts)</sub> | <sub>service.ts</sub> | ![nest_service_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_service_ts.svg) | | |
 | <sub>[netlify](#netlify)</sub> | <sub>**netlify.toml**</sub> | ![netlify_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_netlify.svg) | | |
-| <sub>[next](#next)</sub> | <sub>**next.config.js**</sub> | ![next_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_next.svg) | ![next_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_next.svg) |
+| <sub>[next](#next)</sub> | <sub>**next.config.js**, **next.config.mjs**</sub> | ![next_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_next.svg) | ![next_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_next.svg) |
 | <sub>[nginx](#nginx)</sub> | <sub>**nginx.conf**</sub> | ![nginx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nginx.svg) | | |
 | <sub>[nim](#nim)</sub> | <sub>`nim`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
 | <sub>[nimble](#nimble)</sub> | <sub>`nimble`</sub> | ![nimble_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nimble.svg) | | |
