@@ -253,7 +253,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[flutter](#flutter)</sub> | <sub>**.flutter-plugins**, **.metadata**</sub> | ![flutter_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flutter.svg) | | |
 | <sub>[flutter_package](#flutter_package)</sub> | <sub>**pubspec.lock**, **pubspec.yaml**, **.packages**</sub> | ![flutter_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flutter_package.svg) | | |
 | <sub>[font](#font)</sub> | <sub>woff, woff2, ttf, otf, eot, pfa, pfb, sfd</sub> | ![font_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_font.svg) | ![font_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_font.svg) |
-| <sub>[fortran](#fortran)</sub> | <sub>`fortran`, `fortran-modern`, `FortranFreeForm`, `fortran_fixed-form`</sub> | ![fortran_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fortran.svg) | | |
+| <sub>[fortran](#fortran)</sub> | <sub>`fortran`, `fortran-modern`, `FortranFreeForm`, `FortranFixedForm`, `fortran_fixed-form`</sub> | ![fortran_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fortran.svg) | | |
 | <sub>[fossa](#fossa)</sub> | <sub>**.fossaignore**</sub> | ![fossa_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossa.svg) | | |
 | <sub>[fossil](#fossil)</sub> | <sub>**ignore-glob**</sub> | ![fossil_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossil.svg) | | |
 | <sub>[fsharp](#fsharp)</sub> | <sub>`fsharp`</sub> | ![fsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsharp.svg) | | |
