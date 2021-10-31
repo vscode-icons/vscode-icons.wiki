@@ -22,6 +22,10 @@ Note here that entering the exact number (42) in the `H` field in `Illustrator` 
 ## Recommended Settings for Adobe Illustrator.
 In case you're using Adobe Illustrator use `Export for Screens` with the following configuration:
 
-![](http://downloads.codecoding.com/wiki_vscode_illustrator_settings.PNG)
+- styling: inline style
+- images: preserve
+- object IDs: layer names
+- decimal: 2
+- minify & responsive
 
 **This feature is available in Adobe Illustrator CC 2015 or higher**
