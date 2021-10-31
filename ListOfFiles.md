@@ -677,6 +677,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[unlicense](#unlicense)</sub> | <sub>**unlicense**, **unlicence**, **unlicense.md**, **unlicense.txt**, **unlicence.md**, **unlicence.txt**</sub> | ![unlicense_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_unlicense.svg) | | |
 | <sub>[vagrant](#vagrant)</sub> | <sub>**vagrantfile**</sub> | ![vagrant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vagrant.svg) | | |
 | <sub>[vala](#vala)</sub> | <sub>vala</sub> | ![vala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vala.svg) | | |
+| <sub>[vanilla_extract](#vanilla_extract)</sub> | <sub>css.ts</sub> | ![vanilla_extract_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vanilla_extract.svg) | | |
 | <sub>[vapi](#vapi)</sub> | <sub>vapi</sub> | ![vapi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vapi.svg) | | |
 | <sub>[vash](#vash)</sub> | <sub>vash</sub> | ![vash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vash.svg) | ![vash_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vash.svg) |
 | <sub>[vapor](#vapor)</sub> | <sub>**vapor.yml**</sub> | ![vapor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vapor.svg) | | |
