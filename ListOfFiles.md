@@ -660,6 +660,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[tiltfile](#tiltfile)</sub> | <sub>`tiltfile`</sub> | ![tiltfile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tiltfile.svg) | | |
 | <sub>[tfs](#tfs)</sub> | <sub>**.tfignore**</sub> | ![tfs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tfs.svg) | | |
 | <sub>[todo](#todo)</sub> | <sub>todo</sub> | ![todo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_todo.svg) | ![todo_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_todo.svg) |
+| <sub>[toit](#toit)</sub> | <sub>`toit`</sub> | ![toit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toit.svg) | ![toit_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_toit.svg) |
 | <sub>[toml](#toml)</sub> | <sub>`toml`</sub> | ![toml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toml.svg) | ![toml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_toml.svg) |
 | <sub>[tox](#tox)</sub> | <sub>**tox.ini**</sub> | ![tox_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tox.svg) | | |
 | <sub>[travis](#travis)</sub> | <sub>**.travis.yml**</sub> | ![travis_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_travis.svg) | | |
