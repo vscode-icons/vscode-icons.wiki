@@ -197,6 +197,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[darcs](#darcs)</sub> | <sub>**.boringignore**</sub> | ![darcs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_darcs.svg) | | |
 | <sub>[dartlang](#dartlang)</sub> | <sub>`dart`</sub> | ![dartlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dartlang.svg) | | |
 | <sub>[dartlang_generated](#dartlang_generated)</sub> | <sub>g.dart</sub> | ![dartlang_generated_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dartlang_generated.svg) | | |
+| <sub>[dartlang_ignore](#dartlang_ignore)</sub> | <sub>**.pubignore**</sub> | ![dartlang_ignore_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dartlang_ignore.svg) | | |
 | <sub>[db](#db)</sub> | <sub>db</sub> | ![db_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_db.svg) | ![db_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_db.svg) |
 | <sub>[dependabot](#dependabot)</sub> | <sub>**dependabot.yml**</sub> | ![dependabot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dependabot.svg) | | |
 | <sub>[dependencies](#dependencies)</sub> | <sub>**dependencies.yml**</sub> | ![dependencies_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dependencies.svg) | | |
