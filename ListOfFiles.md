@@ -281,6 +281,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[gnuplot](#gnuplot)</sub> | <sub>`gnuplot`</sub> | ![gnuplot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gnuplot.svg) | | |
 | <sub>[go](#go)</sub> | <sub>`go`</sub> | ![go_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go.svg) | | |
 | <sub>[go_package](#go_package)</sub> | <sub>**go.sum**, **go.mod**</sub> | ![go_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go_package.svg) | | |
+| <sub>[goctl](#goctl)</sub> | <sub>`goctl`</sub> | ![goctl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_goctl.svg) | | |
 | <sub>[godot](#godot)</sub> | <sub>`gdscript`</sub> | ![godot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_godot.svg) | | |
 | <sub>[gradle](#gradle)</sub> | <sub>gradle</sub> | ![gradle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle.svg) | ![gradle_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_gradle.svg) |
 | <sub>[gradle2](#gradle2)</sub> | <sub>gradle</sub> | ![gradle2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle2.svg) | | |
