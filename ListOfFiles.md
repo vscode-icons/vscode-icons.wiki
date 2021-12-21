@@ -189,7 +189,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[csslint](#csslint)</sub> | <sub>**.csslintrc**</sub> | ![csslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csslint.svg) | | |
 | <sub>[cssmap](#cssmap)</sub> | <sub>css.map</sub> | ![cssmap_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cssmap.svg) | | |
 | <sub>[cucumber](#cucumber)</sub> | <sub>`feature`</sub> | ![cucumber_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cucumber.svg) | | |
-| <sub>[cuda](#cuda)</sub> | <sub>`cuda`</sub> | ![cuda_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cuda.svg) | | |
+| <sub>[cuda](#cuda)</sub> | <sub>`cuda`, `cuda-cpp`</sub> | ![cuda_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cuda.svg) | | |
 | <sub>[cython](#cython)</sub> | <sub>`cython`</sub> | ![cython_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cython.svg) | | |
 | <sub>[cypress](#cypress)</sub> | <sub>**cypress.json**, **cypress.env.json**</sub> | ![cypress_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cypress.svg) | | |
 | <sub>[cvs](#cvs)</sub> | <sub>**.cvsignore**</sub> | ![cvs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cvs.svg) | | |
