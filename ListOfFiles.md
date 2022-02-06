@@ -428,6 +428,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[monotone](#monotone)</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
 | <sub>[mson](#mson)</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
 | <sub>[mustache](#mustache)</sub> | <sub>mustache, mst</sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | ![mustache_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mustache.svg) |
+| <sub>[ndst](#ndst)</sub> | <sub>ndst.yaml, ndst.yml, ndst.json</sub> | ![ndst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ndst.svg) | | |
 | <sub>[nearly](#nearly)</sub> | <sub>`nearley`</sub> | ![nearly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nearly.svg) | | |
 | <sub>[nestjs](#nestjs)</sub> | <sub>**.nest-cli.json**, **nest-cli.json**, **nestconfig.json**, **.nestconfig.json**</sub> | ![nestjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nestjs.svg) | | |
 | <sub>[nest_adapter_js](#nest_adapter_js)</sub> | <sub>adapter.js</sub> | ![nest_adapter_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_adapter_js.svg) | | |
