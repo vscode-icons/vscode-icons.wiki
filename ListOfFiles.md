@@ -224,6 +224,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[dvc](#dvc)</sub> | <sub>**.dvc**</sub> | ![dvc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dvc.svg) | | |
 | <sub>[dylan](#dylan)</sub> | <sub>`dylan`, `dylan-lid`</sub> | ![dylan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dylan.svg) | | |
 | <sub>[editorconfig](#editorconfig)</sub> | <sub>**.editorconfig**</sub> | ![editorconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_editorconfig.svg) | | |
+| <sub>[earthly](#earthly)</sub> | <sub>**.earthlyignore**, **Earthfile**, `earthfile`</sub> | ![earthly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_earthly.svg) | | |
 | <sub>[edge](#edge)</sub> | <sub>`edge`</sub> | ![edge_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge.svg) | | |
 | <sub>[edge2](#edge2)</sub> | <sub>`edge`</sub> | ![edge2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge2.svg) | | |
 | <sub>[eex](#eex)</sub> | <sub>`eex`, `html-eex`</sub> | ![eex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eex.svg) | | |
