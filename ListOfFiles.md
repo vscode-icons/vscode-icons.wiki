@@ -615,6 +615,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[shell](#shell)</sub> | <sub>fish, `shellscript`</sub> | ![shell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shell.svg) | | |
 | <sub>[sketch](#sketch)</sub> | <sub>sketch</sub> | ![sketch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sketch.svg) | | |
 | <sub>[slang](#slang)</sub> | <sub>`slang`</sub> | ![slang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slang.svg) | | |
+| <sub>[slashup](#slashup)</sub> | <sub>**slash-up.config.js**</sub> | ![slashup_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slashup.svg) | | |
 | <sub>[slice](#slice)</sub> | <sub>`slice`</sub> | ![slice_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slice.svg) | | |
 | <sub>[slim](#slim)</sub> | <sub>`slim`</sub> | ![slim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slim.svg) | | |
 | <sub>[sln](#sln)</sub> | <sub>sln</sub> | ![sln_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sln.svg) | | |
