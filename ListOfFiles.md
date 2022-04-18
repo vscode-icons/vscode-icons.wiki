@@ -24,6 +24,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[affinitydesigner](#affinitydesigner)</sub> | <sub>afdesign, affinitydesigner</sub> | ![affinitydesigner_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinitydesigner.svg) | | |
 | <sub>[affinityphoto](#affinityphoto)</sub> | <sub>afphoto, affinityphoto</sub> | ![affinityphoto_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinityphoto.svg) | | |
 | <sub>[affinitypublisher](#affinitypublisher)</sub> | <sub>afpub, affinitypublisher</sub> | ![affinitypublisher_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinitypublisher.svg) | | |
+| <sub>[appscript](#appscript)</sub> | <sub>gs</sub> | ![appscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_appscript.svg) | | |
 | <sub>[fitbit](#fitbit)</sub> | <sub>fba</sub> | ![fitbit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fitbit.svg) | | |
 | <sub>[angular](#angular)</sub> | <sub>**.angular-cli.json**, **angular-cli.json**, **angular.json**, **.angular.json**</sub> | ![angular_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_angular.svg) | | |
 | <sub>[ng_component_dart](#ng_component_dart)</sub> | <sub>component.dart</sub> | ![ng_component_dart_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_dart.svg) | | |
