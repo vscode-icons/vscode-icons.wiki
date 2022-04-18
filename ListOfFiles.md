@@ -467,6 +467,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[nim](#nim)</sub> | <sub>`nim`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
 | <sub>[nimble](#nimble)</sub> | <sub>`nimble`</sub> | ![nimble_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nimble.svg) | | |
 | <sub>[ninja](#ninja)</sub> | <sub>**build.ninja**</sub> | ![ninja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ninja.svg) | | |
+| <sub>[noc](#noc)</sub> | <sub>noc</sub> | ![noc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_noc.svg) | | |
 | <sub>[nix](#nix)</sub> | <sub>`nix`</sub> | ![nix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nix.svg) | | |
 | <sub>[njsproj](#njsproj)</sub> | <sub>njsproj</sub> | ![njsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_njsproj.svg) | | |
 | <sub>[node](#node)</sub> | <sub>**.node-version**, **.nvmrc**</sub> | ![node_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_node.svg) | | |
@@ -617,6 +618,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[sequelize](#sequelize)</sub> | <sub>**.sequelizerc**, **.sequelizerc.js**, **.sequelizerc.json**</sub> | ![sequelize_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sequelize.svg) | | |
 | <sub>[shaderlab](#shaderlab)</sub> | <sub>unity, `shaderlab`</sub> | ![shaderlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shaderlab.svg) | ![shaderlab_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_shaderlab.svg) |
 | <sub>[shell](#shell)</sub> | <sub>fish, `shellscript`</sub> | ![shell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shell.svg) | | |
+| <sub>[siyuan](#siyuan)</sub> | <sub>sy</sub> | ![siyuan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_siyuan.svg) | | |
 | <sub>[sketch](#sketch)</sub> | <sub>sketch</sub> | ![sketch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sketch.svg) | | |
 | <sub>[slang](#slang)</sub> | <sub>`slang`</sub> | ![slang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slang.svg) | | |
 | <sub>[slashup](#slashup)</sub> | <sub>**slash-up.config.js**</sub> | ![slashup_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_slashup.svg) | | |
