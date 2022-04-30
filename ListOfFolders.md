@@ -1,6 +1,6 @@
 # List of supported folder icons
 
-If you feel that there's some folder icon missing, please let us know by adding a comment in issue [#650](https://github.com/vscode-icons/vscode-icons/issues/650).
+If you feel that there's some folder icon missing, please let us know by creating a new issue.
 
 **Please use the provided issue template.**
 
