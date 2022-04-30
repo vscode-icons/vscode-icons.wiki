@@ -1,6 +1,6 @@
 # How to submit an Issue
 
-**IMPORTANT:** For folder icon requests please first see issue [#650](https://github.com/vscode-icons/vscode-icons/issues/650).
+**IMPORTANT:** For folder icon requests please first see [our supported folder list](https://github.com/vscode-icons/vscode-icons/wiki/ListOfFolders).
 
 - Do a [search](https://github.com/vscode-icons/vscode-icons/issues?q=is%3Aopen+is%3Aissue) before opening a new issue. If it exists, add a comment to it instead of opening a new one.
 
