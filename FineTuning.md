@@ -39,7 +39,8 @@ Along with the previous arrays, you will have 6 more settings available that wil
 ```js
 // this is a very simple interface.
 // your configuration will simply replace the default icon. See Custom Icons sections.
-"vsicons.associations.fileDefault.file": { "icon": "myfile", "format": "svg" },
+// set useBundleIcons to true if you want to reuse one of the bundled icons for the default file or folder.
+"vsicons.associations.fileDefault.file": { "icon": "myfile", "format": "svg", "useBundledIcons": true },
 
 // if you want to disable default icons for folders that will do the trick
 "vsicons.associations.folderDefault.folder": { "icon": "myfile", "format": "svg", "disabled": true }
