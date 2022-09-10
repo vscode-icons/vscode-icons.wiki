@@ -4,12 +4,12 @@ If you're a designer and you're willing to collaborate by showing your icons to 
 
 Please follow these few conventions:
 
-1. We're using SVG or PNG-24 but we prefer SVG if possible.
+1. We're using SVG.
 1. 32x32
 1. Add a 2 pixel margin around it.
 1. Center the icon.
 1. It must be transparent.
-1. Avoid using white color `(#ffffff)` in icons. Use a light gray instead `(#d2d2d2)`.
+1. Avoid using white color `(#ffffff)` in icons if possible. Particularly, if you don't have a border. Use a light gray instead `(#d2d2d2)`.
 
 For the folder icon color, follow these steps: 
 1. Choose a color from the overlaying icon that will have the greatest contrast with the overlaying icon when applied in the background.
@@ -19,7 +19,29 @@ The `default_folder` icon has a starting value of 35 and the `default_folder_ope
 
 Note here that entering the exact number (42) in the `H` field in `Illustrator` does not take that number. In many cases, you have to enter 2 or 3 numbers higher in order for `Illustrator` to take the correct number, due to some adjusting calculations it does.
 
-## Recommended Settings for Adobe Illustrator.
+## Recommended settings for Inkscape
+
+We recommend using [Inkscape](https://inkscape.org/) as it is open source, but if you have a licensed Adobe Illustrator software that's also ok.
+
+To save the svg we recommned `saving it as optimized`:
+
+![image](https://user-images.githubusercontent.com/696981/189476749-08b47756-5b2c-459b-a786-13d06877b77a.png)
+
+![image](https://user-images.githubusercontent.com/696981/189476857-2276b8f0-783b-4f8a-9ce1-b4e781c446f4.png)
+
+Then click Save, and then be sure that you have these options enabled:
+
+![image](https://user-images.githubusercontent.com/696981/189476900-86ace973-76ca-47ff-9c08-0371f3f16456.png)
+
+![image](https://user-images.githubusercontent.com/696981/189476921-5029fc9f-9fd4-4ec9-91f1-ac8aa7c915a9.png)
+
+![image](https://user-images.githubusercontent.com/696981/189476931-e6e367ff-c820-4c7d-9012-3e25d20cde36.png)
+
+Click `Ok` and you're done!
+
+
+## Recommended settings for Adobe Illustrator
+
 In case you're using Adobe Illustrator use `Export for Screens` with the following configuration:
 
 - styling: inline style
