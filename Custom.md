@@ -53,6 +53,8 @@ and for folder icons
 - `default_my-awesome-icon.svg` (if you're planning to override the default icon for files)
 - `default_my-awesome-icon_opened.svg` (if you're planning to override the default icon for files)
 
+Finally, press `F1` and execute the following command: `Apply Icons Customization`.
+
 **Note that folders must have two icons!!**
 
 See [here the supported file extensions for an icon](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/fileFormat.ts).
