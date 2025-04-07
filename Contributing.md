@@ -10,6 +10,7 @@ Please follow these few conventions:
 1. Center the icon.
 1. It must be transparent.
 1. Avoid using white color `(#ffffff)` in icons if possible. Particularly, if you don't have a border. Use a light gray instead `(#d2d2d2)`.
+1. Try to keep the icon below 2KB if possible.
 
 For the folder icon color, follow these steps: 
 1. Choose a color from the overlaying icon that will have the greatest contrast with the overlaying icon when applied in the background.
