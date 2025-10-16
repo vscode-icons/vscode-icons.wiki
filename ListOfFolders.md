@@ -7,8 +7,7 @@ If you feel that there's some folder icon missing, please let us know by creatin
 <!-- markdownlint-disable MD033 -->
 | Name | Folder Name | Preview Closed Dark Theme | Preview Opened Dark Theme | Preview Closed Light Theme | Preview Opened Light Theme |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [folder](#folder) | | ![folder_dark_closed](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_folder.svg) | ![folder_dark_opened](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_folder_opened.svg) | | |
-| [root_folder](#root_folder) | | ![root_folder_dark_closed](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_root_folder.svg) | ![root_folder_dark_opened](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_root_folder_opened.svg) | | |
+
 | [android](#android) | android | ![android_dark_closed](https://github.com/vscode-icons/vscode-icons/blob/master/icons/folder_type_android.svg) | ![android_dark_opened](https://github.com/vscode-icons/vscode-icons/blob/master/icons/folder_type_android_opened.svg) | | |
 | [angular](#angular) | .angular | ![angular_dark_closed](https://github.com/vscode-icons/vscode-icons/blob/master/icons/folder_type_angular.svg) | ![angular_dark_opened](https://github.com/vscode-icons/vscode-icons/blob/master/icons/folder_type_angular_opened.svg) | | |
 | [api](#api) | api, .api, apis, .apis | ![api_dark_closed](https://github.com/vscode-icons/vscode-icons/blob/master/icons/folder_type_api.svg) | ![api_dark_opened](https://github.com/vscode-icons/vscode-icons/blob/master/icons/folder_type_api_opened.svg) | | |
