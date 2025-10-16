@@ -366,7 +366,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[graphql_config](#graphql_config)</sub> | <sub>**.graphqlconfig**, **.graphqlconfig.yml**, **.graphqlconfig.yaml**</sub> | ![graphql_config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphql_config.svg) | | |
 | <sub>[graphviz](#graphviz)</sub> | <sub>`dot`</sub> | ![graphviz_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphviz.svg) | | |
 | <sub>[greenkeeper](#greenkeeper)</sub> | <sub>**greenkeeper.json**</sub> | ![greenkeeper_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_greenkeeper.svg) | | |
-| <sub>[gridsome](#gridsome)</sub> | <sub>**gridsome.config.js**, **gridsome.config.ts**, **gridsome.server.js**, **gridsome.server.ts**, **gridsome.client.js**, **gridsome.client.ts**</sub> | ![gridsome_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gridsome.svg) | | |
+
 | <sub>[grit](#grit)</sub> | <sub>`grit`</sub> | ![grit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_grit.svg) | | |
 | <sub>[groovy](#groovy)</sub> | <sub>`groovy`</sub> | ![groovy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy.svg) | | |
 | <sub>[groovy2](#groovy2)</sub> | <sub>`groovy`</sub> | ![groovy2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_groovy2.svg) | | |
