@@ -11,7 +11,6 @@ If you feel that there's some icon missing, please let us know by opening an [is
 <!-- markdownlint-disable MD033 -->
 | Name | Extensions / Filenames / Language IDs | Preview Dark Theme | Preview Light Theme |
 | :---: | :---: | :---: | :---: |
-| <sub>[file](#file)</sub> | <sub></sub> | ![file_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_file.svg) | |
 | <sub>[access](#access)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access.svg) | | |
 | <sub>[access2](#access2)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access2.svg) | | |
 | <sub>[actionscript](#actionscript)</sub> | <sub>`actionscript`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | | |
