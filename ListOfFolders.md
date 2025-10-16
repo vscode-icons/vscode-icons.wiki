@@ -1,4 +1,4 @@
-# List of supported folder icons
+# List of supported folder icon.   
 
 If you feel that there's some folder icon missing, please let us know by creating a new issue.
 
