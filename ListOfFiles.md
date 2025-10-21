@@ -340,6 +340,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[gcode](#gcode)</sub> | <sub>`gcode`</sub> | ![gcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gcode.svg) | | |
 | <sub>[gdscript](#gdscript)</sub> | <sub>`gdscript`</sub> | ![gdscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gdscript.svg) | | |
 | <sub>[gcloud](#gcloud)</sub> | <sub>**.gcloudignore**</sub> | ![gcloud_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gcloud.svg) | | |
+| <sub>[gemini](#gemini)</sub> | <sub>**gemini.md**, **GEMINI.md**</sub> | ![gemini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gemini.svg) | | |
 | <sub>[genstat](#genstat)</sub> | <sub>`genstat`</sub> | ![genstat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_genstat.svg) | | |
 | <sub>[geojson](#geojson)</sub> | <sub>geojson</sub> | ![geojson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_geojson.svg) | | |
 | <sub>[gitlab](#gitlab)</sub> | <sub>**.gitlab-ci.yml**</sub> | ![gitlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gitlab.svg) | | |
