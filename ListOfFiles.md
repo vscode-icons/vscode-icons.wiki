@@ -944,7 +944,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[wurst](#wurst)</sub> | <sub>`wurstlang`, `wurst`</sub> | ![wurst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wurst.svg) | | |
 | <sub>[wxml](#wxml)</sub> | <sub>wxml</sub> | ![wxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxml.svg) | | |
 | <sub>[wxss](#wxss)</sub> | <sub>wxss</sub> | ![wxss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxss.svg) | | |
-| <sub>[wxt](#wxt)</sub> | <sub>**wxt.config.ts**</sub> | ![wxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxt.svg) | | |
+| <sub>[wxt](#wxt)</sub> | <sub>**wxt.config.js**, **wxt.config.cjs**, **wxt.config.mjs**, **wxt.config.ts**, **wxt.config.cts**, **wxt.config.mts**</sub> | ![wxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxt.svg) | | |
 | <sub>[xcode](#xcode)</sub> | <sub>xcodeproj</sub> | ![xcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xcode.svg) | | |
 | <sub>[xfl](#xfl)</sub> | <sub>xfl</sub> | ![xfl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xfl.svg) | ![xfl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_xfl.svg) |
 | <sub>[xib](#xib)</sub> | <sub>xib</sub> | ![xib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xib.svg) | | |
