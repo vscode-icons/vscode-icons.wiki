@@ -693,7 +693,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[biome](#biome)</sub> | <sub>**biome.json**, **biome.jsonc**, `biome_syntax_tree`</sub> | ![biome_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_biome.svg) | | |
 | <sub>[pyenv](#pyenv)</sub> | <sub>**.python-version**</sub> | ![pyenv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyenv.svg) | | |
 | <sub>[pyscript](#pyscript)</sub> | <sub>`pyscript`</sub> | ![pyscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyscript.svg) | | |
-| <sub>[pytest](#pytest)</sub> | <sub>**pytest.ini**, **.pytest.ini**</sub> | ![pytest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pytest.svg) | | |
+| <sub>[pytest](#pytest)</sub> | <sub>**pytest.ini**, **.pytest.ini**, **pytest.toml**, **.pytest.toml**</sub> | ![pytest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pytest.svg) | | |
 | <sub>[python](#python)</sub> | <sub>`python`</sub> | ![python_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_python.svg) | | |
 | <sub>[pythowo](#pythowo)</sub> | <sub>pyowo, `pythowo`</sub> | ![pythowo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pythowo.svg) | | |
 | <sub>[pytyped](#pytyped)</sub> | <sub>**py.typed**</sub> | ![pytyped_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pytyped.svg) | | |
