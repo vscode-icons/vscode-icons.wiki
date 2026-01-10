@@ -246,6 +246,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[dependencies](#dependencies)</sub> | <sub>**dependencies.yml**</sub> | ![dependencies_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dependencies.svg) | | |
 | <sub>[delphi](#delphi)</sub> | <sub>`pascal`, `objectpascal`</sub> | ![delphi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_delphi.svg) | | |
 | <sub>[devcontainer](#devcontainer)</sub> | <sub>**devcontainer.json**, **.devcontainer.json**</sub> | ![devcontainer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_devcontainer.svg) | | |
+| <sub>[design_tokens](#design_tokens)</sub> | <sub>resolver.json, resolver.json5, resolver.jsonc, tokens.json, tokens.json5, tokens.jsonc</sub> | ![design_tokens_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_design_tokens.svg) | | |
 | <sub>[dhall](#dhall)</sub> | <sub>`dhall`</sub> | ![dhall_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dhall.svg) | ![dhall_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_dhall.svg) |
 | <sub>[django](#django)</sub> | <sub>djt, `django-html`, `django-txt`</sub> | ![django_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_django.svg) | | |
 | <sub>[dlang](#dlang)</sub> | <sub>`d`, `dscript`, `dml`, `diet`</sub> | ![dlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dlang.svg) | | |
