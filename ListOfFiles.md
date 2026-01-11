@@ -18,12 +18,13 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[actionscript2](#actionscript2)</sub> | <sub>`actionscript`</sub> | ![actionscript2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript2.svg) | ![actionscript2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_actionscript2.svg) |
 | <sub>[ada](#ada)</sub> | <sub>`ada`</sub> | ![ada_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ada.svg) | ![ada_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ada.svg) |
 | <sub>[advpl](#advpl)</sub> | <sub>`advpl`</sub> | ![advpl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_advpl.svg) | | |
+| <sub>[affinity](#affinity)</sub> | <sub>af, aftemplate</sub> | ![affinity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinity.svg) | | |
 | <sub>[ai](#ai)</sub> | <sub>ai</sub> | ![ai_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai.svg) | | |
 | <sub>[ai2](#ai2)</sub> | <sub>ai</sub> | ![ai2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai2.svg) | | |
 | <sub>[al](#al)</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
 | <sub>[al_dal](#al_dal)</sub> | <sub>dal</sub> | ![al_dal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al_dal.svg) | | |
 | <sub>[allcontributors](#allcontributors)</sub> | <sub>**.all-contributorsrc**</sub> | ![allcontributors_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_allcontributors.svg) | | |
-| <sub>[affinity](#affinity)</sub> | <sub>af, aftemplate</sub> | ![affinity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinity.svg) | | |
+| <sub>[allure](#allure)</sub> | <sub>**allurerc.js**, **allurerc.mjs**, **allurerc.cjs**, **allurerc.json**, **allurerc.yaml**, **allurerc.yml**</sub> | ![allure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_allure.svg) | | |
 | <sub>[affinitydesigner](#affinitydesigner)</sub> | <sub>afdesign, affinitydesigner</sub> | ![affinitydesigner_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinitydesigner.svg) | | |
 | <sub>[affinityphoto](#affinityphoto)</sub> | <sub>afphoto, affinityphoto</sub> | ![affinityphoto_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinityphoto.svg) | | |
 | <sub>[affinitypublisher](#affinitypublisher)</sub> | <sub>afpub, affinitypublisher</sub> | ![affinitypublisher_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinitypublisher.svg) | | |
