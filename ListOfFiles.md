@@ -345,6 +345,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[gatsby](#gatsby)</sub> | <sub>**gatsby-config.js**, **gatsby-config.ts**, **gatsby-config.mjs**, **gatsby-node.js**, **gatsby-node.ts**, **gatsby-node.mjs**</sub> | ![gatsby_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gatsby.svg) | | |
 | <sub>[gcode](#gcode)</sub> | <sub>`gcode`</sub> | ![gcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gcode.svg) | | |
 | <sub>[gdscript](#gdscript)</sub> | <sub>`gdscript`</sub> | ![gdscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gdscript.svg) | | |
+| <sub>[gduid](#gduid)</sub> | <sub>gd.uid</sub> | ![gduid_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gduid.svg) | | |
 | <sub>[gcloud](#gcloud)</sub> | <sub>**.gcloudignore**</sub> | ![gcloud_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gcloud.svg) | | |
 | <sub>[gemini](#gemini)</sub> | <sub>**gemini.md**, **GEMINI.md**</sub> | ![gemini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gemini.svg) | | |
 | <sub>[genstat](#genstat)</sub> | <sub>`genstat`</sub> | ![genstat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_genstat.svg) | | |
