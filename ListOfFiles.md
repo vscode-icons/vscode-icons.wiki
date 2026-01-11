@@ -23,6 +23,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[al](#al)</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
 | <sub>[al_dal](#al_dal)</sub> | <sub>dal</sub> | ![al_dal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al_dal.svg) | | |
 | <sub>[allcontributors](#allcontributors)</sub> | <sub>**.all-contributorsrc**</sub> | ![allcontributors_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_allcontributors.svg) | | |
+| <sub>[affinity](#affinity)</sub> | <sub>af, aftemplate</sub> | ![affinity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinity.svg) | | |
 | <sub>[affinitydesigner](#affinitydesigner)</sub> | <sub>afdesign, affinitydesigner</sub> | ![affinitydesigner_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinitydesigner.svg) | | |
 | <sub>[affinityphoto](#affinityphoto)</sub> | <sub>afphoto, affinityphoto</sub> | ![affinityphoto_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinityphoto.svg) | | |
 | <sub>[affinitypublisher](#affinitypublisher)</sub> | <sub>afpub, affinitypublisher</sub> | ![affinitypublisher_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinitypublisher.svg) | | |
