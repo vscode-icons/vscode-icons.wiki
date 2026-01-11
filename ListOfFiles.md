@@ -790,6 +790,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[sln](#sln)</sub> | <sub>sln, slnx, slnf, `sln`</sub> | ![sln_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sln.svg) | | |
 | <sub>[sln2](#sln2)</sub> | <sub>sln, slnx, slnf</sub> | ![sln2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sln2.svg) | | |
 | <sub>[silverstripe](#silverstripe)</sub> | <sub>`silverstripe`</sub> | ![silverstripe_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_silverstripe.svg) | | |
+| <sub>[sitemap](#sitemap)</sub> | <sub>**sitemap.xml**, **sitemap.rss**, **sitemap.txt**, **sitemap.atom**</sub> | ![sitemap_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sitemap.svg) | | |
 | <sub>[skipper](#skipper)</sub> | <sub>eskip, `eskip`</sub> | ![skipper_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_skipper.svg) | | |
 | <sub>[smarty](#smarty)</sub> | <sub>`smarty`</sub> | ![smarty_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smarty.svg) | | |
 | <sub>[smithery](#smithery)</sub> | <sub>**smithery.yaml**</sub> | ![smithery_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smithery.svg) | | |
