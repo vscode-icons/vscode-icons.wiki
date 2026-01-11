@@ -662,6 +662,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[pnpm](#pnpm)</sub> | <sub>**.pnpmfile.cjs**, **pnpmfile.js**, **pnpm-lock.yaml**, **pnpm-workspace.yaml**</sub> | ![pnpm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pnpm.svg) | ![pnpm_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_pnpm.svg) |
 | <sub>[poedit](#poedit)</sub> | <sub>po, mo, `po`</sub> | ![poedit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_poedit.svg) | | |
 | <sub>[poetry](#poetry)</sub> | <sub>**poetry.lock**</sub> | ![poetry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_poetry.svg) | | |
+| <sub>[polyglot](#polyglot)</sub> | <sub>`polyglot-notebook`</sub> | ![polyglot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_polyglot.svg) | | |
 | <sub>[polymer](#polymer)</sub> | <sub>`polymer`</sub> | ![polymer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_polymer.svg) | | |
 | <sub>[pony](#pony)</sub> | <sub>`pony`</sub> | ![pony_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pony.svg) | | |
 | <sub>[postcss](#postcss)</sub> | <sub>`postcss`</sub> | ![postcss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcss.svg) | | |
