@@ -956,6 +956,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[xliff](#xliff)</sub> | <sub>xliff, xlf</sub> | ![xliff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xliff.svg) | | |
 | <sub>[xmake](#xmake)</sub> | <sub>`xmake`</sub> | ![xmake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xmake.svg) | | |
 | <sub>[xml](#xml)</sub> | <sub>pex, tmlanguage, `xml`</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
+| <sub>[xaml](#xaml)</sub> | <sub>xaml, axaml</sub> | ![xaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xaml.svg) | | |
 | <sub>[xo](#xo)</sub> | <sub>**.xo-config**</sub> | ![xo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xo.svg) | | |
 | <sub>[xo](#xo)</sub> | <sub>**xo.config.js**, **xo.config.cjs**, **xo.config.mjs**, **xo.config.ts**, **xo.config.cts**, **xo.config.mts**</sub> | ![xo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xo.svg) | | |
 | <sub>[xo](#xo)</sub> | <sub>**.xo-config.js**, **.xo-config.json**, **.xo-config.cjs**</sub> | ![xo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xo.svg) | | |
