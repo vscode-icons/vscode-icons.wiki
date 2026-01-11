@@ -347,6 +347,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[gemini](#gemini)</sub> | <sub>**gemini.md**, **GEMINI.md**</sub> | ![gemini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gemini.svg) | | |
 | <sub>[genstat](#genstat)</sub> | <sub>`genstat`</sub> | ![genstat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_genstat.svg) | | |
 | <sub>[geojson](#geojson)</sub> | <sub>geojson</sub> | ![geojson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_geojson.svg) | | |
+| <sub>[gimp](#gimp)</sub> | <sub>xcf</sub> | ![gimp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gimp.svg) | | |
 | <sub>[gitlab](#gitlab)</sub> | <sub>**.gitlab-ci.yml**</sub> | ![gitlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gitlab.svg) | | |
 | <sub>[gitpod](#gitpod)</sub> | <sub>**.gitpod.yaml**, **.gitpod.yml**, **gitpod.yaml**, **gitpod.yml**</sub> | ![gitpod_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gitpod.svg) | | |
 | <sub>[gleam](#gleam)</sub> | <sub>gleam, `gleam`</sub> | ![gleam_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gleam.svg) | | |
