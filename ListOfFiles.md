@@ -536,6 +536,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[mermaid](#mermaid)</sub> | <sub>`mermaid`</sub> | ![mermaid_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mermaid.svg) | | |
 | <sub>[meson](#meson)</sub> | <sub>`meson`</sub> | ![meson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meson.svg) | | |
 | <sub>[metal](#metal)</sub> | <sub>`metal`</sub> | ![metal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_metal.svg) | | |
+| <sub>[mise](#mise)</sub> | <sub>**mise.toml**, **.mise.toml**, **mise.local.toml**, **.mise.local.toml**</sub> | ![mise_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mise.svg) | | |
 | <sub>[meteor](#meteor)</sub> | <sub></sub> | ![meteor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_meteor.svg) | | |
 | <sub>[mjml](#mjml)</sub> | <sub>`mjml`</sub> | ![mjml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mjml.svg) | | |
 | <sub>[mlang](#mlang)</sub> | <sub>`powerquery`</sub> | ![mlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mlang.svg) | ![mlang_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mlang.svg) |
