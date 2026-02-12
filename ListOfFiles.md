@@ -725,6 +725,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[r](#r)</sub> | <sub>`r`</sub> | ![r_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_r.svg) | | |
 | <sub>[racket](#racket)</sub> | <sub>`racket`</sub> | ![racket_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_racket.svg) | | |
 | <sub>[rails](#rails)</sub> | <sub></sub> | ![rails_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rails.svg) | | |
+| <sub>[railway](#railway)</sub> | <sub>**railway.toml**, **railway.json**</sub> | ![railway_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_railway.svg) | ![railway_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_railway.svg) |
 | <sub>[rake](#rake)</sub> | <sub>rake</sub> | ![rake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rake.svg) | | |
 | <sub>[rake](#rake)</sub> | <sub>**Rakefile**</sub> | ![rake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rake.svg) | | |
 | <sub>[raku](#raku)</sub> | <sub>`raku`</sub> | ![raku_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_raku.svg) | ![raku_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_raku.svg) |
