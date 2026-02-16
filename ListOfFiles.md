@@ -557,6 +557,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[mvtcss](#mvtcss)</sub> | <sub>`mvtcss`</sub> | ![mvtcss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mvtcss.svg) | | |
 | <sub>[mvtjs](#mvtjs)</sub> | <sub>`mvtjs`</sub> | ![mvtjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mvtjs.svg) | | |
 | <sub>[mypy](#mypy)</sub> | <sub>**mypy.ini**, **.mypy.ini**</sub> | ![mypy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mypy.svg) | ![mypy_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mypy.svg) |
+| <sub>[n64](#n64)</sub> | <sub>n64, z64, nrm</sub> | ![n64_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_n64.svg) | | |
 | <sub>[ndst](#ndst)</sub> | <sub>ndst.yaml, ndst.yml, ndst.json</sub> | ![ndst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ndst.svg) | | |
 | <sub>[nearly](#nearly)</sub> | <sub>`nearley`</sub> | ![nearly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nearly.svg) | | |
 | <sub>[neo4j](#neo4j)</sub> | <sub>`cypher`</sub> | ![neo4j_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_neo4j.svg) | ![neo4j_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_neo4j.svg) |
