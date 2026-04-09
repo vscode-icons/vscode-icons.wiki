@@ -708,7 +708,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[purescript](#purescript)</sub> | <sub>`purescript`</sub> | ![purescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_purescript.svg) | ![purescript_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_purescript.svg) |
 | <sub>[purgecss](#purgecss)</sub> | <sub>**purgecss.config.js**</sub> | ![purgecss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_purgecss.svg) | | |
 | <sub>[pyret](#pyret)</sub> | <sub>`pyret`</sub> | ![pyret_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyret.svg) | | |
-| <sub>[biome](#biome)</sub> | <sub>**biome.json**, **biome.jsonc**, `biome_syntax_tree`</sub> | ![biome_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_biome.svg) | | |
+| <sub>[biome](#biome)</sub> | <sub>**biome.json**, **biome.jsonc**, **.biome.json**, **.biome.jsonc**, `biome_syntax_tree`</sub> | ![biome_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_biome.svg) | | |
 | <sub>[pyenv](#pyenv)</sub> | <sub>**.python-version**</sub> | ![pyenv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyenv.svg) | | |
 | <sub>[pypi](#pypi)</sub> | <sub>**pyproject.toml**</sub> | ![pypi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pypi.svg) | | |
 | <sub>[pyscript](#pyscript)</sub> | <sub>`pyscript`</sub> | ![pyscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyscript.svg) | | |
