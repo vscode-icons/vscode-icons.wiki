@@ -142,6 +142,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[bolt](#bolt)</sub> | <sub>`bolt`</sub> | ![bolt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bolt.svg) | | |
 | <sub>[bosque](#bosque)</sub> | <sub>`bosque`</sub> | ![bosque_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bosque.svg) | | |
 | <sub>[bower](#bower)</sub> | <sub>**.bowerrc**, **bower.json**</sub> | ![bower_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bower.svg) | | |
+| <sub>[brew](#brew)</sub> | <sub>**.Brewfile**, **Brewfile**</sub> | ![brew_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_brew.svg) | | |
 | <sub>[browserslist](#browserslist)</sub> | <sub>**.browserslistrc**, **browserslist**, `browserslist`</sub> | ![browserslist_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_browserslist.svg) | | |
 | <sub>[bruno](#bruno)</sub> | <sub>`bruno`</sub> | ![bruno_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bruno.svg) | | |
 | <sub>[buckbuild](#buckbuild)</sub> | <sub>**.buckconfig**</sub> | ![buckbuild_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_buckbuild.svg) | | |
