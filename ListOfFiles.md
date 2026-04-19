@@ -660,6 +660,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[pine](#pine)</sub> | <sub>`pine`, `pinescript`</sub> | ![pine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pine.svg) | | |
 | <sub>[pip](#pip)</sub> | <sub>**pipfile**, **pipfile.lock**, `pip-requirements`</sub> | ![pip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pip.svg) | | |
 | <sub>[pipeline](#pipeline)</sub> | <sub>pipeline</sub> | ![pipeline_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pipeline.svg) | | |
+| <sub>[pixi](#pixi)</sub> | <sub>**pixi.lock**, **pixi.toml**</sub> | ![pixi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pixi.svg) | | |
 | <sub>[platformio](#platformio)</sub> | <sub>**platformio.ini**, `platformio-debug.disassembly`, `platformio-debug.memoryview`, `platformio-debug.asm`</sub> | ![platformio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_platformio.svg) | | |
 | <sub>[plantuml](#plantuml)</sub> | <sub>pu, plantuml, iuml, puml</sub> | ![plantuml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plantuml.svg) | | |
 | <sub>[playwright](#playwright)</sub> | <sub>**playwright.config.js**, **playwright.config.ts**, **playwright.config.mts**, **playwright.config.mjs**, **playwright.config.cts**, **playwright.config.cjs**</sub> | ![playwright_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_playwright.svg) | | |
