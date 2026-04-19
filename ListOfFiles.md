@@ -609,7 +609,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[nunjucks](#nunjucks)</sub> | <sub>nunj, njs, `nunjucks`</sub> | ![nunjucks_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nunjucks.svg) | | |
 | <sub>[nushell](#nushell)</sub> | <sub>`nushell`</sub> | ![nushell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nushell.svg) | | |
 | <sub>[nuxt](#nuxt)</sub> | <sub>**.nuxtignore**, **.nuxtrc**, **nuxt.config.js**, **nuxt.config.ts**, **nuxt.config.mjs**, **nuxt.js**, **nuxt.ts**, **nuxt.mjs**</sub> | ![nuxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nuxt.svg) | | |
-| <sub>[nx](#nx)</sub> | <sub>**nx.json**</sub> | ![nx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nx.svg) | ![nx_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_nx.svg) |
+| <sub>[nx](#nx)</sub> | <sub>**.nxignore**, **nx.json**</sub> | ![nx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nx.svg) | ![nx_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_nx.svg) |
 | <sub>[nyc](#nyc)</sub> | <sub>**.nycrc**, **.nycrc.json**</sub> | ![nyc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nyc.svg) | | |
 | <sub>[objectivec](#objectivec)</sub> | <sub>`objective-c`</sub> | ![objectivec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivec.svg) | | |
 | <sub>[objectivecpp](#objectivecpp)</sub> | <sub>`objective-cpp`</sub> | ![objectivecpp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objectivecpp.svg) | | |
