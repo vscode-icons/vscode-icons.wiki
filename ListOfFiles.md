@@ -179,6 +179,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[chef](#chef)</sub> | <sub>**chefignore**, **berksfile**, **berksfile.lock**, **policyfile.rb**, **policyfile.lock.json**</sub> | ![chef_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_chef.svg) | | |
 | <sub>[circleci](#circleci)</sub> | <sub>**circle.yml**</sub> | ![circleci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_circleci.svg) | ![circleci_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_circleci.svg) |
 | <sub>[circom](#circom)</sub> | <sub>`circom`</sub> | ![circom_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_circom.svg) | | |
+| <sub>[clangd](#clangd)</sub> | <sub>**.clangd**</sub> | ![clangd_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clangd.svg) | | |
 | <sub>[class](#class)</sub> | <sub>class</sub> | ![class_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_class.svg) | | |
 | <sub>[claude](#claude)</sub> | <sub>**claude.md**</sub> | ![claude_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_claude.svg) | | |
 | <sub>[clojure](#clojure)</sub> | <sub>cjm, cljc, `clojure`</sub> | ![clojure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clojure.svg) | | |
