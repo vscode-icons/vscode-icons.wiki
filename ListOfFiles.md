@@ -160,6 +160,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[caddy](#caddy)</sub> | <sub>`caddyfile`</sub> | ![caddy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_caddy.svg) | | |
 | <sub>[cake](#cake)</sub> | <sub>cake</sub> | ![cake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cake.svg) | | |
 | <sub>[cakephp](#cakephp)</sub> | <sub></sub> | ![cakephp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cakephp.svg) | | |
+| <sub>[cangjie](#cangjie)</sub> | <sub>`Cangjie`</sub> | ![cangjie_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cangjie.svg) | | |
 | <sub>[capacitor](#capacitor)</sub> | <sub>**capacitor.config.json**, **capacitor.config.ts**</sub> | ![capacitor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_capacitor.svg) | | |
 | <sub>[capnp](#capnp)</sub> | <sub>`capnp`, `capnproto`</sub> | ![capnp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_capnp.svg) | | |
 | <sub>[cargo](#cargo)</sub> | <sub>**Cargo.toml**, **Cargo.lock**</sub> | ![cargo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cargo.svg) | | |
