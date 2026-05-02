@@ -707,7 +707,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[progress](#progress)</sub> | <sub>`abl`</sub> | ![progress_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_progress.svg) | | |
 | <sub>[prolog](#prolog)</sub> | <sub>pro, `prolog`</sub> | ![prolog_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prolog.svg) | | |
 | <sub>[prometheus](#prometheus)</sub> | <sub>`prometheus`</sub> | ![prometheus_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prometheus.svg) | | |
-| <sub>[protobuf](#protobuf)</sub> | <sub>`proto3`, `proto`, `prototext`</sub> | ![protobuf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_protobuf.svg) | | |
+| <sub>[protobuf](#protobuf)</sub> | <sub>`proto3`, `proto`, `prototext`, `textproto`</sub> | ![protobuf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_protobuf.svg) | | |
 | <sub>[protractor](#protractor)</sub> | <sub>**protractor.conf.js**, **protractor.conf.coffee**, **protractor.conf.ts**</sub> | ![protractor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_protractor.svg) | | |
 | <sub>[publiccode](#publiccode)</sub> | <sub>**publiccode.yml**</sub> | ![publiccode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_publiccode.svg) | | |
 | <sub>[publisher](#publisher)</sub> | <sub>pub, puz</sub> | ![publisher_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_publisher.svg) | | |
