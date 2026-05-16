@@ -458,7 +458,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[json5](#json5)</sub> | <sub>json5, `json5`</sub> | ![json5_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_json5.svg) | ![json5_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_json5.svg) |
 | <sub>[jsonld](#jsonld)</sub> | <sub>jsonld, json-ld</sub> | ![jsonld_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsonld.svg) | ![jsonld_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_jsonld.svg) |
 | <sub>[jsp](#jsp)</sub> | <sub>jsp</sub> | ![jsp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsp.svg) | | |
-| <sub>[jsr](#jsr)</sub> | <sub>**jsr.json**</sub> | ![jsr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsr.svg) | | |
+| <sub>[jsr](#jsr)</sub> | <sub>**jsr.json**, **jsr.jsonc**</sub> | ![jsr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsr.svg) | | |
 | <sub>[jss](#jss)</sub> | <sub>jss</sub> | ![jss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jss.svg) | | |
 | <sub>[juice](#juice)</sub> | <sub>juice</sub> | ![juice_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_juice.svg) | | |
 | <sub>[julia](#julia)</sub> | <sub>`julia`, `juliamarkdown`</sub> | ![julia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia.svg) | | |
