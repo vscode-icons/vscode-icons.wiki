@@ -411,6 +411,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[htmlhint](#htmlhint)</sub> | <sub>**.htmlhintrc**</sub> | ![htmlhint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_htmlhint.svg) | | |
 | <sub>[htmlvalidate](#htmlvalidate)</sub> | <sub>**.htmlvalidateignore**, **.htmlvalidate.js**, **.htmlvalidate.cjs**, **.htmlvalidate.json**</sub> | ![htmlvalidate_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_htmlvalidate.svg) | | |
 | <sub>[http](#http)</sub> | <sub>`http`</sub> | ![http_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_http.svg) | | |
+| <sub>[huff](#huff)</sub> | <sub>`huff`</sub> | ![huff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_huff.svg) | ![huff_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_huff.svg) |
 | <sub>[hunspell](#hunspell)</sub> | <sub>`hunspell.aff`, `hunspell.dic`</sub> | ![hunspell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hunspell.svg) | | |
 | <sub>[hugo](#hugo)</sub> | <sub>**hugo.json**, **hugo.toml**, **hugo.yaml**, **.hugo_build.lock**</sub> | ![hugo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hugo.svg) | | |
 | <sub>[humanstxt](#humanstxt)</sub> | <sub>**humans.txt**</sub> | ![humanstxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_humanstxt.svg) | | |
