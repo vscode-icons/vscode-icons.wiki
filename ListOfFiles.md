@@ -338,6 +338,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[fsharp](#fsharp)</sub> | <sub>`fsharp`</sub> | ![fsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsharp.svg) | | |
 | <sub>[fsproj](#fsproj)</sub> | <sub>fsproj</sub> | ![fsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsproj.svg) | | |
 | <sub>[freemarker](#freemarker)</sub> | <sub>`ftl`</sub> | ![freemarker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_freemarker.svg) | | |
+| <sub>[fritzing](#fritzing)</sub> | <sub>fzz, fz, fzpz, fzp, fzbz, fzb</sub> | ![fritzing_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fritzing.svg) | | |
 | <sub>[frontcommerce](#frontcommerce)</sub> | <sub>**.front-commerce.js**, **front-commerce.config.ts**</sub> | ![frontcommerce_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_frontcommerce.svg) | | |
 | <sub>[fthtml](#fthtml)</sub> | <sub>`fthtml`</sub> | ![fthtml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fthtml.svg) | | |
 | <sub>[funding](#funding)</sub> | <sub>**funding.yml**</sub> | ![funding_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_funding.svg) | | |
