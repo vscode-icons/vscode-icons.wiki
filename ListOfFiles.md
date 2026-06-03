@@ -419,6 +419,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[hunspell](#hunspell)</sub> | <sub>`hunspell.aff`, `hunspell.dic`</sub> | ![hunspell_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hunspell.svg) | | |
 | <sub>[hugo](#hugo)</sub> | <sub>**hugo.json**, **hugo.toml**, **hugo.yaml**, **.hugo_build.lock**</sub> | ![hugo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hugo.svg) | | |
 | <sub>[humanstxt](#humanstxt)</sub> | <sub>**humans.txt**</sub> | ![humanstxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_humanstxt.svg) | | |
+| <sub>[hurl](#hurl)</sub> | <sub>`hurl`</sub> | ![hurl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hurl.svg) | | |
 | <sub>[husky](#husky)</sub> | <sub>**.huskyrc**, **husky.config.js**, **.huskyrc.js**, **.huskyrc.json**, **.huskyrc.yaml**, **.huskyrc.yml**</sub> | ![husky_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_husky.svg) | | |
 | <sub>[hy](#hy)</sub> | <sub>`hy`</sub> | ![hy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hy.svg) | | |
 | <sub>[hygen](#hygen)</sub> | <sub>ejs.t</sub> | ![hygen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hygen.svg) | | |
