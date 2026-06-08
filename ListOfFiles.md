@@ -511,7 +511,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[lime](#lime)</sub> | <sub>hxp</sub> | ![lime_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lime.svg) | | |
 | <sub>[lime](#lime)</sub> | <sub>**include.xml**</sub> | ![lime_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lime.svg) | | |
 | <sub>[lintstagedrc](#lintstagedrc)</sub> | <sub>**.lintstagedrc**, **.lintstagedrc.json**, **.lintstagedrc.yaml**, **.lintstagedrc.yml**, **.lintstagedrc.mjs**, **.lintstagedrc.mts**, **.lintstagedrc.js**, **.lintstagedrc.ts**, **.lintstagedrc.cjs**, **.lintstagedrc.cts**, **lint-staged.config.mjs**, **lint-staged.config.mts**, **lint-staged.config.js**, **lint-staged.config.ts**, **lint-staged.config.cjs**, **lint-staged.config.cts**</sub> | ![lintstagedrc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lintstagedrc.svg) | | |
-| <sub>[liquid](#liquid)</sub> | <sub>liquid</sub> | ![liquid_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_liquid.svg) | | |
+| <sub>[liquid](#liquid)</sub> | <sub>`liquid`</sub> | ![liquid_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_liquid.svg) | | |
 | <sub>[livescript](#livescript)</sub> | <sub>ls</sub> | ![livescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_livescript.svg) | | |
 | <sub>[lnk](#lnk)</sub> | <sub>lnk</sub> | ![lnk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lnk.svg) | | |
 | <sub>[locale](#locale)</sub> | <sub></sub> | ![locale_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_locale.svg) | | |
