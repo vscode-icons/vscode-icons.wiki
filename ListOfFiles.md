@@ -326,6 +326,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[flareact](#flareact)</sub> | <sub>**flareact.config.js**</sub> | ![flareact_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flareact.svg) | | |
 | <sub>[flash](#flash)</sub> | <sub>swf, swc</sub> | ![flash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flash.svg) | | |
 | <sub>[flatbuffers](#flatbuffers)</sub> | <sub>`flatbuffers`</sub> | ![flatbuffers_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flatbuffers.svg) | | |
+| <sub>[fleet](#fleet)</sub> | <sub>**fleet.yaml**</sub> | ![fleet_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fleet.svg) | | |
 | <sub>[floobits](#floobits)</sub> | <sub>**.flooignore**</sub> | ![floobits_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_floobits.svg) | | |
 | <sub>[flow](#flow)</sub> | <sub>js.flow</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
 | <sub>[flow](#flow)</sub> | <sub>**.flowconfig**</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
