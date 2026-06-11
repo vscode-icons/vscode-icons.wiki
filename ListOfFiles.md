@@ -663,7 +663,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[perl](#perl)</sub> | <sub>`perl`</sub> | ![perl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl.svg) | | |
 | <sub>[perl2](#perl2)</sub> | <sub>`perl`</sub> | ![perl2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl2.svg) | | |
 | <sub>[perl6](#perl6)</sub> | <sub>`perl6`</sub> | ![perl6_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl6.svg) | | |
-| <sub>[pgsql](#pgsql)</sub> | <sub>`pgsql`</sub> | ![pgsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pgsql.svg) | | |
+| <sub>[pgsql](#pgsql)</sub> | <sub>`pgsql`, `postgres`</sub> | ![pgsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pgsql.svg) | | |
 | <sub>[photoshop](#photoshop)</sub> | <sub>psd</sub> | ![photoshop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_photoshop.svg) | | |
 | <sub>[photoshop2](#photoshop2)</sub> | <sub>psd</sub> | ![photoshop2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_photoshop2.svg) | | |
 | <sub>[php](#php)</sub> | <sub>php1, php2, php3, php4, php5, php6, phps, phpsa, phpt, phtml, phar, `php`</sub> | ![php_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_php.svg) | | |
@@ -694,7 +694,6 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[pony](#pony)</sub> | <sub>`pony`</sub> | ![pony_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pony.svg) | | |
 | <sub>[postcss](#postcss)</sub> | <sub>`postcss`</sub> | ![postcss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcss.svg) | | |
 | <sub>[postcssconfig](#postcssconfig)</sub> | <sub>**.postcssrc**, **.postcssrc.json**, **.postcssrc.yaml**, **.postcssrc.yml**, **.postcssrc.ts**, **.postcssrc.cts**, **.postcssrc.mts**, **.postcssrc.js**, **.postcssrc.cjs**, **.postcssrc.mjs**, **postcss.config.ts**, **postcss.config.cts**, **postcss.config.mts**, **postcss.config.js**, **postcss.config.cjs**, **postcss.config.mjs**</sub> | ![postcssconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postcssconfig.svg) | | |
-| <sub>[postgres](#postgres)</sub> | <sub>`postgres`</sub> | ![postgres_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postgres.svg) | | |
 | <sub>[postman](#postman)</sub> | <sub>postman\_collection.json, postman\_environment.json, postman\_globals.json</sub> | ![postman_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postman.svg) | | |
 | <sub>[postscript](#postscript)</sub> | <sub>`postscript`</sub> | ![postscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_postscript.svg) | | |
 | <sub>[powerpoint](#powerpoint)</sub> | <sub>pot, potx, potm, pps, ppsx, ppsm, ppt, pptx, pptm, pa, ppa, ppam, sldm, sldx</sub> | ![powerpoint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powerpoint.svg) | | |
