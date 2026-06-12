@@ -210,6 +210,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[composer](#composer)</sub> | <sub>**composer.json**, **composer.lock**</sub> | ![composer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_composer.svg) | | |
 | <sub>[chef_cookbook](#chef_cookbook)</sub> | <sub>`cookbook`</sub> | ![chef_cookbook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_chef_cookbook.svg) | | |
 | <sub>[confluence](#confluence)</sub> | <sub>`confluence`</sub> | ![confluence_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_confluence.svg) | | |
+| <sub>[context7](#context7)</sub> | <sub>**context7.json**</sub> | ![context7_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_context7.svg) | | |
 | <sub>[copilot](#copilot)</sub> | <sub>**copilot-instructions.md**, **github-copilot.xml**, `instructions`, `prompt`</sub> | ![copilot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_copilot.svg) | ![copilot_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_copilot.svg) |
 | <sub>[coverage](#coverage)</sub> | <sub>**.coverage**, **lcov.info**</sub> | ![coverage_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coverage.svg) | | |
 | <sub>[coverage](#coverage)</sub> | <sub>lcov</sub> | ![coverage_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coverage.svg) | | |
