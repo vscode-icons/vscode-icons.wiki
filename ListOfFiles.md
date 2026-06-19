@@ -637,6 +637,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[onenote](#onenote)</sub> | <sub>one, onepkg, onetoc, onetoc2, sig</sub> | ![onenote_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_onenote.svg) | | |
 | <sub>[openscad](#openscad)</sub> | <sub>`scad`</sub> | ![openscad_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openscad.svg) | | |
 | <sub>[opencl](#opencl)</sub> | <sub>cl, opencl</sub> | ![opencl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opencl.svg) | | |
+| <sub>[opencode](#opencode)</sub> | <sub>**opencode.json**, **opencode.jsonc**</sub> | ![opencode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opencode.svg) | ![opencode_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_opencode.svg) |
 | <sub>[openHAB](#openHAB)</sub> | <sub>`openhab`</sub> | ![openHAB_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openHAB.svg) | ![openHAB_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_openHAB.svg) |
 | <sub>[opentofu](#opentofu)</sub> | <sub>tofu, tofu.json, tofutest.hcl, tofutest.json</sub> | ![opentofu_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opentofu.svg) | | |
 | <sub>[opentofu](#opentofu)</sub> | <sub>**.opentofu-version**</sub> | ![opentofu_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opentofu.svg) | | |
