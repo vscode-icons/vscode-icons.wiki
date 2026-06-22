@@ -184,7 +184,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[claude](#claude)</sub> | <sub>**claude.md**, **claude.local.md**</sub> | ![claude_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_claude.svg) | | |
 | <sub>[clojure](#clojure)</sub> | <sub>cjm, cljc, `clojure`</sub> | ![clojure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clojure.svg) | | |
 | <sub>[clojurescript](#clojurescript)</sub> | <sub>cljs, `clojurescript`</sub> | ![clojurescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clojurescript.svg) | | |
-| <sub>[cloudflare](#cloudflare)</sub> | <sub>**wrangler.toml**</sub> | ![cloudflare_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cloudflare.svg) | | |
+| <sub>[cloudflare](#cloudflare)</sub> | <sub>**wrangler.json**, **wrangler.jsonc**, **wrangler.toml**</sub> | ![cloudflare_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cloudflare.svg) | | |
 | <sub>[cloudfoundry](#cloudfoundry)</sub> | <sub>**.cfignore**, `manifest-yaml`</sub> | ![cloudfoundry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cloudfoundry.svg) | ![cloudfoundry_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_cloudfoundry.svg) |
 | <sub>[cmake](#cmake)</sub> | <sub>`cmake`, `cmake-cache`</sub> | ![cmake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cmake.svg) | | |
 | <sub>[cobol](#cobol)</sub> | <sub>`cobol`</sub> | ![cobol_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cobol.svg) | | |
