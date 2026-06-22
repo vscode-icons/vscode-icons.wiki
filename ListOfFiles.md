@@ -916,6 +916,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[travis](#travis)</sub> | <sub>**.travis.yml**</sub> | ![travis_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_travis.svg) | | |
 | <sub>[tree](#tree)</sub> | <sub>tree</sub> | ![tree_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tree.svg) | ![tree_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_tree.svg) |
 | <sub>[tres](#tres)</sub> | <sub>tres</sub> | ![tres_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tres.svg) | | |
+| <sub>[trivy](#trivy)</sub> | <sub>**.trivyignore**, **trivy.yaml**</sub> | ![trivy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_trivy.svg) | ![trivy_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_trivy.svg) |
 | <sub>[truffle](#truffle)</sub> | <sub>**truffle-config.js**, **truffle-config.ts**</sub> | ![truffle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_truffle.svg) | | |
 | <sub>[trunk](#trunk)</sub> | <sub>**trunk.yaml**</sub> | ![trunk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_trunk.svg) | | |
 | <sub>[tsbuildinfo](#tsbuildinfo)</sub> | <sub>tsbuildinfo</sub> | ![tsbuildinfo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tsbuildinfo.svg) | | |
