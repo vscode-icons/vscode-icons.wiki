@@ -484,6 +484,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[kite](#kite)</sub> | <sub>**.kiteignore**</sub> | ![kite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kite.svg) | ![kite_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_kite.svg) |
 | <sub>[kitchenci](#kitchenci)</sub> | <sub>**.kitchen.yml**, **kitchen.yml**</sub> | ![kitchenci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kitchenci.svg) | | |
 | <sub>[kivy](#kivy)</sub> | <sub>`kivy`</sub> | ![kivy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kivy.svg) | | |
+| <sub>[knex](#knex)</sub> | <sub>**knexfile.js**, **knexfile.ts**, **knexfile.coffee**, **knexfile.ls**, **knexfile.eg**</sub> | ![knex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_knex.svg) | | |
 | <sub>[kos](#kos)</sub> | <sub>`kos`</sub> | ![kos_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kos.svg) | | |
 | <sub>[kotlin](#kotlin)</sub> | <sub>ktm, `kotlin`, `kotlinscript`</sub> | ![kotlin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kotlin.svg) | | |
 | <sub>[kusto](#kusto)</sub> | <sub>`kusto`</sub> | ![kusto_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kusto.svg) | | |
