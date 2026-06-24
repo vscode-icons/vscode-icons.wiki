@@ -744,6 +744,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[pyscript](#pyscript)</sub> | <sub>`pyscript`</sub> | ![pyscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyscript.svg) | | |
 | <sub>[pytest](#pytest)</sub> | <sub>**pytest.ini**, **.pytest.ini**, **pytest.toml**, **.pytest.toml**</sub> | ![pytest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pytest.svg) | | |
 | <sub>[python](#python)</sub> | <sub>`python`</sub> | ![python_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_python.svg) | | |
+| <sub>[pythonconfig](#pythonconfig)</sub> | <sub>**.pdbrc**, **.pdbrc.py**, **.python_history**, **conf.py**, **config.py**, **setup.py**, **settings.py**</sub> | ![pythonconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pythonconfig.svg) | | |
 | <sub>[pythowo](#pythowo)</sub> | <sub>pyowo, `pythowo`</sub> | ![pythowo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pythowo.svg) | | |
 | <sub>[pytyped](#pytyped)</sub> | <sub>**py.typed**</sub> | ![pytyped_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pytyped.svg) | | |
 | <sub>[pyup](#pyup)</sub> | <sub>**.pyup**, **.pyup.yml**</sub> | ![pyup_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyup.svg) | | |
