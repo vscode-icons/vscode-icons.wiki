@@ -949,6 +949,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[uv](#uv)</sub> | <sub>**uv.lock**, **uv.toml**</sub> | ![uv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_uv.svg) | | |
 | <sub>[vagrant](#vagrant)</sub> | <sub>**vagrantfile**</sub> | ![vagrant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vagrant.svg) | | |
 | <sub>[vala](#vala)</sub> | <sub>vala</sub> | ![vala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vala.svg) | | |
+| <sub>[vale](#vale)</sub> | <sub>**.vale.ini**</sub> | ![vale_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vale.svg) | | |
 | <sub>[vanilla_extract](#vanilla_extract)</sub> | <sub>css.ts</sub> | ![vanilla_extract_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vanilla_extract.svg) | | |
 | <sub>[vapi](#vapi)</sub> | <sub>vapi</sub> | ![vapi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vapi.svg) | | |
 | <sub>[vash](#vash)</sub> | <sub>vash</sub> | ![vash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vash.svg) | ![vash_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vash.svg) |
