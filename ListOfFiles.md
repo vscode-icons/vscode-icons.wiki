@@ -945,7 +945,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[unison](#unison)</sub> | <sub>u, `unison`</sub> | ![unison_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_unison.svg) | | |
 | <sub>[unlicense](#unlicense)</sub> | <sub>**unlicense**, **unlicence**, **UNLICENSE**, **UNLICENCE**, **unlicense.md**, **unlicense.txt**, **unlicence.md**, **unlicence.txt**, **UNLICENSE.md**, **UNLICENSE.txt**, **UNLICENCE.md**, **UNLICENCE.txt**</sub> | ![unlicense_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_unlicense.svg) | | |
 | <sub>[unocss](#unocss)</sub> | <sub>**uno.config.js**, **uno.config.mjs**, **uno.config.ts**, **uno.config.mts**, **unocss.config.js**, **unocss.config.mjs**, **unocss.config.ts**, **unocss.config.mts**</sub> | ![unocss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_unocss.svg) | | |
-| <sub>[uv](#uv)</sub> | <sub>**uv.lock**</sub> | ![uv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_uv.svg) | | |
+| <sub>[uv](#uv)</sub> | <sub>**uv.lock**, **uv.toml**</sub> | ![uv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_uv.svg) | | |
 | <sub>[vagrant](#vagrant)</sub> | <sub>**vagrantfile**</sub> | ![vagrant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vagrant.svg) | | |
 | <sub>[vala](#vala)</sub> | <sub>vala</sub> | ![vala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vala.svg) | | |
 | <sub>[vanilla_extract](#vanilla_extract)</sub> | <sub>css.ts</sub> | ![vanilla_extract_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vanilla_extract.svg) | | |
