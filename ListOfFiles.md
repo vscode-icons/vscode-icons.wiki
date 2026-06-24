@@ -274,6 +274,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[docz](#docz)</sub> | <sub>**.doczrc**, **docz.js**, **docz.json**, **.docz.js**, **.docz.json**, **doczrc.js**, **doczrc.json**, **docz.config.js**, **docz.config.json**</sub> | ![docz_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_docz.svg) | | |
 | <sub>[dojo](#dojo)</sub> | <sub>**.dojorc**</sub> | ![dojo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dojo.svg) | | |
 | <sub>[dotenv](#dotenv)</sub> | <sub>`dotenv`, `env`</sub> | ![dotenv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dotenv.svg) | | |
+| <sub>[doxyfile](#doxyfile)</sub> | <sub>**Doxyfile**, `doxyfile`</sub> | ![doxyfile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_doxyfile.svg) | | |
 | <sub>[doxygen](#doxygen)</sub> | <sub>`doxygen`</sub> | ![doxygen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_doxygen.svg) | | |
 | <sub>[drawio](#drawio)</sub> | <sub>drawio, dio .drawio.png, .drawio.svg, .dio.png, .dio.svg, `drawio`</sub> | ![drawio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_drawio.svg) | | |
 | <sub>[drone](#drone)</sub> | <sub>**.drone.yml**, **.drone.yml.sig**</sub> | ![drone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_drone.svg) | ![drone_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_drone.svg) |
