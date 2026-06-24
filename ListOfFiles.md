@@ -572,6 +572,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[monotone](#monotone)</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
 | <sub>[motif](#motif)</sub> | <sub>**motif.json**</sub> | ![motif_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_motif.svg) | | |
 | <sub>[mson](#mson)</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
+| <sub>[msw](#msw)</sub> | <sub>**mockServiceWorker.js**</sub> | ![msw_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_msw.svg) | | |
 | <sub>[mustache](#mustache)</sub> | <sub>mustache, mst</sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | ![mustache_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mustache.svg) |
 | <sub>[minecraft](#minecraft)</sub> | <sub>mca, mcmeta, `bc-mcfunction`, `bc-minecraft-language`, `bc-minecraft-molang`, `bc-minecraft-project`, `mcdoc`, `mcfunction`, `mcmeta`, `mcscript`, `minecraft-lang`, `options-txt`, `snbt`</sub> | ![minecraft_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_minecraft.svg) | | |
 | <sub>[mivascript](#mivascript)</sub> | <sub>`mv`</sub> | ![mivascript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mivascript.svg) | | |
