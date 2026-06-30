@@ -530,7 +530,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[log](#log)</sub> | <sub>log, tlg, `log`</sub> | ![log_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_log.svg) | | |
 | <sub>[lolcode](#lolcode)</sub> | <sub>`lolcode`</sub> | ![lolcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lolcode.svg) | | |
 | <sub>[lsl](#lsl)</sub> | <sub>`lsl`</sub> | ![lsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lsl.svg) | | |
-| <sub>[lua](#lua)</sub> | <sub>`lua`</sub> | ![lua_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lua.svg) | | |
+| <sub>[lua](#lua)</sub> | <sub>`lua`, `glua`</sub> | ![lua_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lua.svg) | | |
 | <sub>[luau](#luau)</sub> | <sub>luau</sub> | ![luau_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_luau.svg) | | |
 | <sub>[lychee](#lychee)</sub> | <sub>**lychee.toml**</sub> | ![lychee_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lychee.svg) | | |
 | <sub>[lync](#lync)</sub> | <sub>crec, ocrec</sub> | ![lync_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lync.svg) | | |
