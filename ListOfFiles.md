@@ -84,7 +84,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[ng_service_js2](#ng_service_js2)</sub> | <sub>service.js</sub> | ![ng_service_js2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_service_js2.svg) | | |
 | <sub>[ng_tailwind](#ng_tailwind)</sub> | <sub>**ng-tailwind.js**</sub> | ![ng_tailwind_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_tailwind.svg) | | |
 | <sub>[affectscript](#affectscript)</sub> | <sub>`affectscript`</sub> | ![affectscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affectscript.svg) | | |
-| <sub>[alchemy](#alchemy)</sub> | <sub>**alchemy.run.ts**</sub> | ![alchemy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_alchemy.svg) | | |
+| <sub>[alchemy](#alchemy)</sub> | <sub>**alchemy.run.js**, **alchemy.run.mjs**, **alchemy.run.ts**, **alchemy.run.mts**</sub> | ![alchemy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_alchemy.svg) | | |
 | <sub>[alloy](#alloy)</sub> | <sub>`alloy`</sub> | ![alloy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_alloy.svg) | | |
 | <sub>[ansible](#ansible)</sub> | <sub>`ansible`</sub> | ![ansible_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ansible.svg) | | |
 | <sub>[antlers_html](#antlers_html)</sub> | <sub>**antlers.html**</sub> | ![antlers_html_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_antlers_html.svg) | | |
