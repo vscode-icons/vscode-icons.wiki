@@ -1003,7 +1003,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[wenyan](#wenyan)</sub> | <sub>`wenyan`</sub> | ![wenyan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wenyan.svg) | | |
 | <sub>[wercker](#wercker)</sub> | <sub>**wercker.yml**</sub> | ![wercker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wercker.svg) | | |
 | <sub>[wesl](#wesl)</sub> | <sub>`wesl`</sub> | ![wesl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wesl.svg) | ![wesl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_wesl.svg) |
-| <sub>[wgsl](#wgsl)</sub> | <sub>`wgsl`</sub> | ![wgsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wgsl.svg) | | |
+| <sub>[wgsl](#wgsl)</sub> | <sub>`wgsl`, `WGSL`</sub> | ![wgsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wgsl.svg) | | |
 | <sub>[wikitext](#wikitext)</sub> | <sub>wikitext, `wikitext`</sub> | ![wikitext_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wikitext.svg) | | |
 | <sub>[windi](#windi)</sub> | <sub>**windi.config.ts**, **windi.config.js**</sub> | ![windi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_windi.svg) | | |
 | <sub>[wit](#wit)</sub> | <sub>wit, `wai`</sub> | ![wit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wit.svg) | | |
