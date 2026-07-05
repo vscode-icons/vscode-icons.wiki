@@ -295,7 +295,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[edge](#edge)</sub> | <sub>`edge`</sub> | ![edge_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge.svg) | | |
 | <sub>[edge2](#edge2)</sub> | <sub>`edge`</sub> | ![edge2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_edge2.svg) | | |
 | <sub>[eex](#eex)</sub> | <sub>eex, heex, phoenix-heex, html-heex, `eex`, `html-eex`</sub> | ![eex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_eex.svg) | | |
-| <sub>[ejs](#ejs)</sub> | <sub>ejs</sub> | ![ejs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ejs.svg) | | |
+| <sub>[ejs](#ejs)</sub> | <sub>ejs, `ejs`</sub> | ![ejs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ejs.svg) | | |
 | <sub>[elastic](#elastic)</sub> | <sub>`es`</sub> | ![elastic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elastic.svg) | | |
 | <sub>[elasticbeanstalk](#elasticbeanstalk)</sub> | <sub></sub> | ![elasticbeanstalk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_elasticbeanstalk.svg) | | |
 | <sub>[electron](#electron)</sub> | <sub>**forge.config.js**, **forge.config.ts**</sub> | ![electron_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_electron.svg) | | |
