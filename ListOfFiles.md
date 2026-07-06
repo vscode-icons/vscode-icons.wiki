@@ -646,6 +646,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[objidconfig](#objidconfig)</sub> | <sub>**.objidconfig**</sub> | ![objidconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_objidconfig.svg) | ![objidconfig_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_objidconfig.svg) |
 | <sub>[ocaml](#ocaml)</sub> | <sub>**.merlin**, `ocaml`, `ocamllex`, `menhir`</sub> | ![ocaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ocaml.svg) | | |
 | <sub>[ocaml_intf](#ocaml_intf)</sub> | <sub>mli</sub> | ![ocaml_intf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ocaml_intf.svg) | | |
+| <sub>[ocx](#ocx)</sub> | <sub>**ocx.toml**, **ocx.lock**</sub> | ![ocx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ocx.svg) | | |
 | <sub>[dune](#dune)</sub> | <sub>**dune**, **dune-project**, **dune-workspace**</sub> | ![dune_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dune.svg) | | |
 | <sub>[opam](#opam)</sub> | <sub>opam</sub> | ![opam_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opam.svg) | | |
 | <sub>[ogone](#ogone)</sub> | <sub>`ogone`</sub> | ![ogone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ogone.svg) | | |
