@@ -538,7 +538,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[lsl](#lsl)</sub> | <sub>`lsl`</sub> | ![lsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lsl.svg) | | |
 | <sub>[lua](#lua)</sub> | <sub>`lua`, `glua`</sub> | ![lua_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lua.svg) | | |
 | <sub>[luau](#luau)</sub> | <sub>luau</sub> | ![luau_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_luau.svg) | | |
-| <sub>[lychee](#lychee)</sub> | <sub>**lychee.toml**</sub> | ![lychee_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lychee.svg) | | |
+| <sub>[lychee](#lychee)</sub> | <sub>**.lycheeignore**, **lychee.toml**</sub> | ![lychee_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lychee.svg) | | |
 | <sub>[lync](#lync)</sub> | <sub>crec, ocrec</sub> | ![lync_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lync.svg) | | |
 | <sub>[madge](#madge)</sub> | <sub>**.madgerc**</sub> | ![madge_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_madge.svg) | | |
 | <sub>[mailing](#mailing)</sub> | <sub>**mailing.config.json**</sub> | ![mailing_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mailing.svg) | ![mailing_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mailing.svg) |
