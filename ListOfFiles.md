@@ -21,6 +21,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[affinity](#affinity)</sub> | <sub>af, aftemplate</sub> | ![affinity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinity.svg) | | |
 | <sub>[ai](#ai)</sub> | <sub>ai</sub> | ![ai_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai.svg) | | |
 | <sub>[ai2](#ai2)</sub> | <sub>ai</sub> | ![ai2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ai2.svg) | | |
+| <sub>[aikido](#aikido)</sub> | <sub>**.aikido**</sub> | ![aikido_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aikido.svg) | | |
 | <sub>[al](#al)</sub> | <sub>`al`</sub> | ![al_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al.svg) | | |
 | <sub>[al_dal](#al_dal)</sub> | <sub>dal</sub> | ![al_dal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_al_dal.svg) | | |
 | <sub>[allcontributors](#allcontributors)</sub> | <sub>**.all-contributorsrc**</sub> | ![allcontributors_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_allcontributors.svg) | | |
