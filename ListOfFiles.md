@@ -446,6 +446,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[idrispkg](#idrispkg)</sub> | <sub>ipkg</sub> | ![idrispkg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_idrispkg.svg) | | |
 | <sub>[image](#image)</sub> | <sub>jpeg, jpg, gif, png, bmp, tiff, heic, ico, icns, webp</sub> | ![image_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_image.svg) | | |
 | <sub>[imba](#imba)</sub> | <sub>imba, imba2, `imba`</sub> | ![imba_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_imba.svg) | | |
+| <sub>[imgbot](#imgbot)</sub> | <sub>**.imgbotconfig**</sub> | ![imgbot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_imgbot.svg) | | |
 | <sub>[inc](#inc)</sub> | <sub>inc, include</sub> | ![inc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_inc.svg) | | |
 | <sub>[infopath](#infopath)</sub> | <sub>infopathxml, xsn, xsf, xtp2</sub> | ![infopath_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_infopath.svg) | | |
 | <sub>[informix](#informix)</sub> | <sub>`4GL`</sub> | ![informix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_informix.svg) | | |
