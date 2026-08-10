@@ -956,6 +956,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[ttcn](#ttcn)</sub> | <sub>`ttcn`</sub> | ![ttcn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ttcn.svg) | | |
 | <sub>[tuc](#tuc)</sub> | <sub>`tuc`</sub> | ![tuc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tuc.svg) | | |
 | <sub>[twig](#twig)</sub> | <sub>`twig`</sub> | ![twig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_twig.svg) | | |
+| <sub>[ty](#ty)</sub> | <sub>**ty.toml**</sub> | ![ty_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ty.svg) | | |
 | <sub>[typedoc](#typedoc)</sub> | <sub>**typedoc.cjs**, **typedoc.js**, **typedoc.json**, **typedoc.jsonc**, **typedoc.mjs**, **typedoc.config.cjs**, **typedoc.config.js**, **typedoc.config.json**, **typedoc.config.jsonc**, **typedoc.config.mjs**</sub> | ![typedoc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typedoc.svg) | | |
 | <sub>[typescript](#typescript)</sub> | <sub>`typescript`</sub> | ![typescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescript.svg) | | |
 | <sub>[typescript_official](#typescript_official)</sub> | <sub>`typescript`</sub> | ![typescript_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_typescript_official.svg) | | |
