@@ -503,6 +503,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[kodiak](#kodiak)</sub> | <sub>**.kodiak.toml**</sub> | ![kodiak_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kodiak.svg) | | |
 | <sub>[kos](#kos)</sub> | <sub>`kos`</sub> | ![kos_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kos.svg) | | |
 | <sub>[kotlin](#kotlin)</sub> | <sub>ktm, `kotlin`, `kotlinscript`</sub> | ![kotlin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kotlin.svg) | | |
+| <sub>[krita](#krita)</sub> | <sub>kra</sub> | ![krita_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_krita.svg) | | |
 | <sub>[kusto](#kusto)</sub> | <sub>`kusto`</sub> | ![kusto_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kusto.svg) | | |
 | <sub>[latino](#latino)</sub> | <sub>`latino`</sub> | ![latino_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_latino.svg) | | |
 | <sub>[language_configuration](#language_configuration)</sub> | <sub>**language-configuration.json**</sub> | ![language_configuration_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_language_configuration.svg) | | |
