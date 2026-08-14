@@ -295,7 +295,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[dtd](#dtd)</sub> | <sub>dtd, `dtd`</sub> | ![dtd_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dtd.svg) | | |
 | <sub>[duckdb](#duckdb)</sub> | <sub>duckdb</sub> | ![duckdb_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_duckdb.svg) | ![duckdb_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_duckdb.svg) |
 | <sub>[dustjs](#dustjs)</sub> | <sub>`dustjs`</sub> | ![dustjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dustjs.svg) | | |
-| <sub>[dvc](#dvc)</sub> | <sub>**.dvc**</sub> | ![dvc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dvc.svg) | | |
+| <sub>[dvc](#dvc)</sub> | <sub>**.dvc**, **.dvcignore**, **dvc.yaml**, **dvc.lock**</sub> | ![dvc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dvc.svg) | | |
 | <sub>[dylan](#dylan)</sub> | <sub>`dylan`, `dylan-lid`</sub> | ![dylan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dylan.svg) | | |
 | <sub>[editorconfig](#editorconfig)</sub> | <sub>**.editorconfig**, `editorconfig`</sub> | ![editorconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_editorconfig.svg) | | |
 | <sub>[earthly](#earthly)</sub> | <sub>**.earthlyignore**, **Earthfile**, `earthfile`</sub> | ![earthly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_earthly.svg) | | |
