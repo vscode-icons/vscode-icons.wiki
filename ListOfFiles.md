@@ -909,7 +909,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[svgo](#svgo)</sub> | <sub>**svgo.config.cjs**, **svgo.config.js**, **svgo.config.mjs**</sub> | ![svgo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svgo.svg) | | |
 | <sub>[swagger](#swagger)</sub> | <sub>`Swagger`, `swagger`</sub> | ![swagger_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swagger.svg) | | |
 | <sub>[swc](#swc)</sub> | <sub>**.swcrc**</sub> | ![swc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swc.svg) | | |
-| <sub>[swift](#swift)</sub> | <sub>**package.pins**, `swift`</sub> | ![swift_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swift.svg) | | |
+| <sub>[swift](#swift)</sub> | <sub>**package.pins**, **.swift-version**, `swift`</sub> | ![swift_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swift.svg) | | |
 | <sub>[swig](#swig)</sub> | <sub>`swig`</sub> | ![swig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swig.svg) | | |
 | <sub>[symfony](#symfony)</sub> | <sub>**symfony.lock**</sub> | ![symfony_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_symfony.svg) | ![symfony_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_symfony.svg) |
 | <sub>[syncpack](#syncpack)</sub> | <sub>**.syncpackrc**, **.syncpackrc.json**, **.syncpackrc.yaml**, **.syncpackrc.yml**, **.syncpackrc.js**, **.syncpackrc.ts**, **.syncpackrc.mjs**, **.syncpackrc.cjs**, **syncpack.config.js**, **syncpack.config.ts**, **syncpack.config.mjs**, **syncpack.config.cjs**</sub> | ![syncpack_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_syncpack.svg) | | |
@@ -1039,6 +1039,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[wxss](#wxss)</sub> | <sub>wxss</sub> | ![wxss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxss.svg) | | |
 | <sub>[wxt](#wxt)</sub> | <sub>**wxt.config.js**, **wxt.config.cjs**, **wxt.config.mjs**, **wxt.config.ts**, **wxt.config.cts**, **wxt.config.mts**</sub> | ![wxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxt.svg) | | |
 | <sub>[xcode](#xcode)</sub> | <sub>xcodeproj</sub> | ![xcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xcode.svg) | | |
+| <sub>[xcode](#xcode)</sub> | <sub>**.xcode-version**</sub> | ![xcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xcode.svg) | | |
 | <sub>[xfl](#xfl)</sub> | <sub>xfl</sub> | ![xfl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xfl.svg) | ![xfl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_xfl.svg) |
 | <sub>[xib](#xib)</sub> | <sub>xib</sub> | ![xib_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xib.svg) | | |
 | <sub>[xliff](#xliff)</sub> | <sub>xliff, xlf</sub> | ![xliff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xliff.svg) | | |
