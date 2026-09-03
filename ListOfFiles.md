@@ -631,6 +631,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[next](#next)</sub> | <sub>**next.config.js**, **next.config.cjs**, **next.config.mjs**, **next.config.ts**, **next.config.mts**</sub> | ![next_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_next.svg) | ![next_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_next.svg) |
 | <sub>[nextflow](#nextflow)</sub> | <sub>**.nf**</sub> | ![nextflow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nextflow.svg) | | |
 | <sub>[nginx](#nginx)</sub> | <sub>**nginx.conf**, `nginx`</sub> | ![nginx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nginx.svg) | | |
+| <sub>[ng-packagr](#ng-packagr)</sub> | <sub>**ng-package.json**, **ng-package.js**</sub> | ![ng-packagr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng-packagr.svg) | | |
 | <sub>[nim](#nim)</sub> | <sub>`nim`</sub> | ![nim_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nim.svg) | | |
 | <sub>[nimble](#nimble)</sub> | <sub>`nimble`</sub> | ![nimble_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nimble.svg) | | |
 | <sub>[ninja](#ninja)</sub> | <sub>**build.ninja**</sub> | ![ninja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ninja.svg) | | |
