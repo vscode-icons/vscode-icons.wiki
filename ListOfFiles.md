@@ -426,6 +426,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[haxedevelop](#haxedevelop)</sub> | <sub>hxproj</sub> | ![haxedevelop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_haxedevelop.svg) | | |
 | <sub>[helix](#helix)</sub> | <sub>**.p4ignore**</sub> | ![helix_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helix.svg) | | |
 | <sub>[helm](#helm)</sub> | <sub>**chart.lock**, **chart.yaml**, `helm`</sub> | ![helm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_helm.svg) | | |
+| <sub>[hip](#hip)</sub> | <sub>hip, `hip`</sub> | ![hip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hip.svg) | ![hip_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_hip.svg) |
 | <sub>[histoire](#histoire)</sub> | <sub>**histoire.config.ts**, **histoire.config.js**, **.histoire.ts**, **.histoire.js**</sub> | ![histoire_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_histoire.svg) | | |
 | <sub>[hjson](#hjson)</sub> | <sub>`hjson`</sub> | ![hjson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hjson.svg) | ![hjson_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_hjson.svg) |
 | <sub>[hlsl](#hlsl)</sub> | <sub>`hlsl`</sub> | ![hlsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_hlsl.svg) | | |
