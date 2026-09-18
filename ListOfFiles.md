@@ -802,6 +802,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[reactts](#reactts)</sub> | <sub>`typescriptreact`</sub> | ![reactts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reactts.svg) | | |
 | <sub>[readthedocs](#readthedocs)</sub> | <sub>**.readthedocs.yaml**</sub> | ![readthedocs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_readthedocs.svg) | | |
 | <sub>[reason](#reason)</sub> | <sub>`reason`</sub> | ![reason_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reason.svg) | | |
+| <sub>[rector](#rector)</sub> | <sub>**rector.php**</sub> | ![rector_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rector.svg) | | |
 | <sub>[red](#red)</sub> | <sub>`red`</sub> | ![red_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_red.svg) | | |
 | <sub>[registry](#registry)</sub> | <sub>reg</sub> | ![registry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_registry.svg) | | |
 | <sub>[rego](#rego)</sub> | <sub>rego</sub> | ![rego_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rego.svg) | | |
@@ -949,6 +950,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[tmux](#tmux)</sub> | <sub>**.tmux.conf**</sub> | ![tmux_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tmux.svg) | ![tmux_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_tmux.svg) |
 | <sub>[todo](#todo)</sub> | <sub>todo</sub> | ![todo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_todo.svg) | ![todo_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_todo.svg) |
 | <sub>[toit](#toit)</sub> | <sub>`toit`</sub> | ![toit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toit.svg) | ![toit_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_toit.svg) |
+| <sub>[tombi](#tombi)</sub> | <sub>**tombi.toml**, **.tombi.toml**</sub> | ![tombi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tombi.svg) | | |
 | <sub>[toml](#toml)</sub> | <sub>`toml`</sub> | ![toml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toml.svg) | ![toml_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_toml.svg) |
 | <sub>[toon](#toon)</sub> | <sub>`toon`</sub> | ![toon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toon.svg) | ![toon_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_toon.svg) |
 | <sub>[tox](#tox)</sub> | <sub>**tox.ini**</sub> | ![tox_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tox.svg) | | |
@@ -981,6 +983,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[unlicense](#unlicense)</sub> | <sub>**unlicense**, **unlicence**, **UNLICENSE**, **UNLICENCE**, **unlicense.md**, **unlicense.txt**, **unlicence.md**, **unlicence.txt**, **UNLICENSE.md**, **UNLICENSE.txt**, **UNLICENCE.md**, **UNLICENCE.txt**</sub> | ![unlicense_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_unlicense.svg) | | |
 | <sub>[unocss](#unocss)</sub> | <sub>**uno.config.js**, **uno.config.mjs**, **uno.config.ts**, **uno.config.mts**, **unocss.config.js**, **unocss.config.mjs**, **unocss.config.ts**, **unocss.config.mts**</sub> | ![unocss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_unocss.svg) | | |
 | <sub>[uv](#uv)</sub> | <sub>**uv.lock**, **uv.toml**</sub> | ![uv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_uv.svg) | | |
+| <sub>[uvue](#uvue)</sub> | <sub>uvue</sub> | ![uvue_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_uvue.svg) | | |
 | <sub>[vagrant](#vagrant)</sub> | <sub>**vagrantfile**</sub> | ![vagrant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vagrant.svg) | | |
 | <sub>[vala](#vala)</sub> | <sub>vala</sub> | ![vala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vala.svg) | | |
 | <sub>[vale](#vale)</sub> | <sub>**.vale.ini**</sub> | ![vale_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vale.svg) | | |
