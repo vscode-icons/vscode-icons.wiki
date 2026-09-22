@@ -814,6 +814,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[rescript](#rescript)</sub> | <sub>`rescript`</sub> | ![rescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rescript.svg) | | |
 | <sub>[rest](#rest)</sub> | <sub>`restructuredtext`</sub> | ![rest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rest.svg) | | |
 | <sub>[retext](#retext)</sub> | <sub>**.retextrc**, **.retextignore**, **.retextrc.cjs**, **.retextrc.js**, **.retextrc.json**, **.retextrc.mjs**, **.retextrc.yml**, **.retextrc.yaml**</sub> | ![retext_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_retext.svg) | ![retext_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_retext.svg) |
+| <sub>[reuse](#reuse)</sub> | <sub>**REUSE.toml**</sub> | ![reuse_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reuse.svg) | | |
 | <sub>[rexx](#rexx)</sub> | <sub>`rexx`</sub> | ![rexx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rexx.svg) | | |
 | <sub>[riot](#riot)</sub> | <sub>`riot`</sub> | ![riot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_riot.svg) | | |
 | <sub>[ripple](#ripple)</sub> | <sub>ripple, `ripple`</sub> | ![ripple_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ripple.svg) | | |
