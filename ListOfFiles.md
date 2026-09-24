@@ -180,6 +180,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[cfm](#cfm)</sub> | <sub>`cfmhtml`</sub> | ![cfm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfm.svg) | | |
 | <sub>[cfm2](#cfm2)</sub> | <sub>`cfmhtml`</sub> | ![cfm2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfm2.svg) | | |
 | <sub>[cheader](#cheader)</sub> | <sub>h</sub> | ![cheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cheader.svg) | | |
+| <sub>[checkov](#checkov)</sub> | <sub>**.checkov.yaml**, **.checkov.yml**</sub> | ![checkov_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_checkov.svg) | ![checkov_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_checkov.svg) |
 | <sub>[changie](#changie)</sub> | <sub>**.changie.yaml**, **.changie.yml**</sub> | ![changie_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_changie.svg) | | |
 | <sub>[chef](#chef)</sub> | <sub>**chefignore**, **berksfile**, **berksfile.lock**, **policyfile.rb**, **policyfile.lock.json**</sub> | ![chef_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_chef.svg) | | |
 | <sub>[circleci](#circleci)</sub> | <sub>**circle.yml**</sub> | ![circleci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_circleci.svg) | ![circleci_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_circleci.svg) |
