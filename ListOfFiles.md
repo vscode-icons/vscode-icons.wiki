@@ -785,6 +785,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[qrc](#qrc)</sub> | <sub>**qrc**</sub> | ![qrc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qrc.svg) | | |
 | <sub>[qsharp](#qsharp)</sub> | <sub>`qsharp`</sub> | ![qsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_qsharp.svg) | | |
 | <sub>[quarkdown](#quarkdown)</sub> | <sub>`quarkdown`</sub> | ![quarkdown_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_quarkdown.svg) | ![quarkdown_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_quarkdown.svg) |
+| <sub>[quarto](#quarto)</sub> | <sub>`quarto`</sub> | ![quarto_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_quarto.svg) | | |
+| <sub>[quartoconfig](#quartoconfig)</sub> | <sub>**_quarto.yaml**, **_quarto.yml**</sub> | ![quartoconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_quartoconfig.svg) | | |
 | <sub>[quasar](#quasar)</sub> | <sub>**quasar.conf.js**, **quasar.config.js**, **quasar.config.mjs**, **quasar.config.cjs**, **quasar.config.ts**</sub> | ![quasar_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_quasar.svg) | ![quasar_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_quasar.svg) |
 | <sub>[quokka](#quokka)</sub> | <sub>**.quokka**</sub> | ![quokka_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_quokka.svg) | | |
 | <sub>[r](#r)</sub> | <sub>`r`</sub> | ![r_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_r.svg) | | |
