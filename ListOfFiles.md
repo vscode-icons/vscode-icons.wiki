@@ -898,6 +898,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[sqf](#sqf)</sub> | <sub>`sqf`</sub> | ![sqf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqf.svg) | | |
 | <sub>[sql](#sql)</sub> | <sub>`sql`</sub> | ![sql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sql.svg) | | |
 | <sub>[sqlite](#sqlite)</sub> | <sub>sqlite, sqlite3, db3</sub> | ![sqlite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqlite.svg) | | |
+| <sub>[sqlproj](#sqlproj)</sub> | <sub>sqlproj</sub> | ![sqlproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqlproj.svg) | | |
 | <sub>[squirrel](#squirrel)</sub> | <sub>`squirrel`</sub> | ![squirrel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_squirrel.svg) | | |
 | <sub>[sss](#sss)</sub> | <sub>sss</sub> | ![sss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sss.svg) | | |
 | <sub>[sst](#sst)</sub> | <sub>**sst-env.d.ts**, **sst-env.ts**, **sst-env.js**, **sst.config.d.ts**, **sst.config.ts**, **sst.config.js**</sub> | ![sst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sst.svg) | | |
