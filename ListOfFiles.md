@@ -1074,6 +1074,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[xo](#xo)</sub> | <sub>**xo.config.js**, **xo.config.cjs**, **xo.config.mjs**, **xo.config.ts**, **xo.config.cts**, **xo.config.mts**</sub> | ![xo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xo.svg) | | |
 | <sub>[xo](#xo)</sub> | <sub>**.xo-config.js**, **.xo-config.json**, **.xo-config.cjs**</sub> | ![xo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xo.svg) | | |
 | <sub>[xorg](#xorg)</sub> | <sub>**.xcompose**, `xcompose`</sub> | ![xorg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xorg.svg) | ![xorg_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_xorg.svg) |
+| <sub>[xposed](#xposed)</sub> | <sub>**xposed_init**, **native_init**, **java_init.list**, **native_init.list**, **scope.list**, **xposed/module.prop**</sub> | ![xposed_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xposed.svg) | | |
 | <sub>[xquery](#xquery)</sub> | <sub>`xquery`</sub> | ![xquery_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xquery.svg) | | |
 | <sub>[xsl](#xsl)</sub> | <sub>`xsl`, `xslt`</sub> | ![xsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xsl.svg) | | |
 | <sub>[vvvvvv](#vvvvvv)</sub> | <sub>vvvvvv</sub> | ![vvvvvv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vvvvvv.svg) | | |
