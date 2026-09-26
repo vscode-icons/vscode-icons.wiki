@@ -401,6 +401,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[go_work](#go_work)</sub> | <sub>**go.work**, **go.work.sum**, `go.work`</sub> | ![go_work_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go_work.svg) | | |
 | <sub>[goctl](#goctl)</sub> | <sub>`goctl`</sub> | ![goctl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_goctl.svg) | | |
 | <sub>[godot](#godot)</sub> | <sub>godot</sub> | ![godot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_godot.svg) | | |
+| <sub>[golangci](#golangci)</sub> | <sub>**.golangci.yml**, **.golangci.yaml**, **.golangci.toml**, **.golangci.json**</sub> | ![golangci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_golangci.svg) | | |
 | <sub>[gpg](#gpg)</sub> | <sub>gpg, pgp</sub> | ![gpg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gpg.svg) | | |
 | <sub>[gradle](#gradle)</sub> | <sub>gradle, `gradle-kotlin-dsl`</sub> | ![gradle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle.svg) | ![gradle_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_gradle.svg) |
 | <sub>[gradle2](#gradle2)</sub> | <sub>gradle</sub> | ![gradle2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gradle2.svg) | | |
