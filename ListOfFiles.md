@@ -668,6 +668,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[dune](#dune)</sub> | <sub>**dune**, **dune-project**, **dune-workspace**</sub> | ![dune_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_dune.svg) | | |
 | <sub>[opam](#opam)</sub> | <sub>opam</sub> | ![opam_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opam.svg) | | |
 | <sub>[ogone](#ogone)</sub> | <sub>`ogone`</sub> | ![ogone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ogone.svg) | | |
+| <sub>[ohpm](#ohpm)</sub> | <sub>**.ohpmrc**, **oh-package.json5**, **oh-package-lock.json5**</sub> | ![ohpm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ohpm.svg) | | |
 | <sub>[onenote](#onenote)</sub> | <sub>one, onepkg, onetoc, onetoc2, sig</sub> | ![onenote_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_onenote.svg) | | |
 | <sub>[openscad](#openscad)</sub> | <sub>`scad`</sub> | ![openscad_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openscad.svg) | | |
 | <sub>[opencl](#opencl)</sub> | <sub>cl, opencl</sub> | ![opencl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opencl.svg) | | |
