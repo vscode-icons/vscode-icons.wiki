@@ -14,7 +14,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[file](#file)</sub> | <sub></sub> | ![file_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_file.svg) | |
 | <sub>[access](#access)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access.svg) | | |
 | <sub>[access2](#access2)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access2.svg) | | |
-| <sub>[actionscript](#actionscript)</sub> | <sub>`actionscript`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | | |
+| <sub>[actionscript](#actionscript)</sub> | <sub>part, `actionscript`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | | |
 | <sub>[actionscript2](#actionscript2)</sub> | <sub>`actionscript`</sub> | ![actionscript2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript2.svg) | ![actionscript2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_actionscript2.svg) |
 | <sub>[ada](#ada)</sub> | <sub>`ada`</sub> | ![ada_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ada.svg) | ![ada_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_ada.svg) |
 | <sub>[advpl](#advpl)</sub> | <sub>`advpl`</sub> | ![advpl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_advpl.svg) | | |
@@ -346,7 +346,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[firestore](#firestore)</sub> | <sub>**firestore.rules**, **firestore.indexes.json**</sub> | ![firestore_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_firestore.svg) | ![firestore_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_firestore.svg) |
 | <sub>[fla](#fla)</sub> | <sub>fla</sub> | ![fla_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fla.svg) | ![fla_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_fla.svg) |
 | <sub>[flareact](#flareact)</sub> | <sub>**flareact.config.js**</sub> | ![flareact_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flareact.svg) | | |
-| <sub>[flash](#flash)</sub> | <sub>swf, swc</sub> | ![flash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flash.svg) | | |
+| <sub>[flash](#flash)</sub> | <sub>swf, swc, swf.cache, swc.cache</sub> | ![flash_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flash.svg) | | |
 | <sub>[flatbuffers](#flatbuffers)</sub> | <sub>`flatbuffers`</sub> | ![flatbuffers_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flatbuffers.svg) | | |
 | <sub>[fleet](#fleet)</sub> | <sub>**fleet.yaml**</sub> | ![fleet_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fleet.svg) | | |
 | <sub>[floobits](#floobits)</sub> | <sub>**.flooignore**</sub> | ![floobits_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_floobits.svg) | | |
@@ -609,6 +609,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[mvt](#mvt)</sub> | <sub>`mvt`</sub> | ![mvt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mvt.svg) | | |
 | <sub>[mvtcss](#mvtcss)</sub> | <sub>`mvtcss`</sub> | ![mvtcss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mvtcss.svg) | | |
 | <sub>[mvtjs](#mvtjs)</sub> | <sub>`mvtjs`</sub> | ![mvtjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mvtjs.svg) | | |
+| <sub>[mxml](#mxml)</sub> | <sub>`mxml`</sub> | ![mxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mxml.svg) | | |
 | <sub>[mypy](#mypy)</sub> | <sub>**mypy.ini**, **.mypy.ini**</sub> | ![mypy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mypy.svg) | ![mypy_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mypy.svg) |
 | <sub>[n64](#n64)</sub> | <sub>n64, z64, nrm</sub> | ![n64_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_n64.svg) | | |
 | <sub>[ndst](#ndst)</sub> | <sub>ndst.yaml, ndst.yml, ndst.json</sub> | ![ndst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ndst.svg) | | |
@@ -1073,6 +1074,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[xliff](#xliff)</sub> | <sub>xliff, xlf</sub> | ![xliff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xliff.svg) | | |
 | <sub>[xmake](#xmake)</sub> | <sub>`xmake`</sub> | ![xmake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xmake.svg) | | |
 | <sub>[xml](#xml)</sub> | <sub>pex, tmlanguage, `xml`</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
+| <sub>[xml](#xml)</sub> | <sub>**.actionScriptProperties**, **.flexLibProperties**, **.project**, **.flexProperties**</sub> | ![xml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xml.svg) | | |
 | <sub>[xaml](#xaml)</sub> | <sub>xaml, axaml</sub> | ![xaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xaml.svg) | | |
 | <sub>[xo](#xo)</sub> | <sub>**.xo-config**</sub> | ![xo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xo.svg) | | |
 | <sub>[xo](#xo)</sub> | <sub>**xo.config.js**, **xo.config.cjs**, **xo.config.mjs**, **xo.config.ts**, **xo.config.cts**, **xo.config.mts**</sub> | ![xo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xo.svg) | | |
