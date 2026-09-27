@@ -1104,4 +1104,5 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[zip2](#zip2)</sub> | <sub>zip, rar, 7z, tar, tgz, bz, gz, bzip2, xz, bz2, whl, zipx, br</sub> | ![zip2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zip2.svg) | | |
 | <sub>[zizmor](#zizmor)</sub> | <sub>**zizmor.yaml**, **zizmor.yml**</sub> | ![zizmor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zizmor.svg) | | |
 | <sub>[knip](#knip)</sub> | <sub>**knip.json**, **knip.jsonc**, **.knip.json**, **.knip.jsonc**, **knip.ts**, **knip.js**, **knip.config.ts**, **knip.config.js**</sub> | ![knip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_knip.svg) | | |
+| <sub>[zsh](#zsh)</sub> | <sub>**.zlogin**, **.zprofile**, **.zshrc**, **zlogin**, **zprofile**, **zshrc**</sub> | ![zsh_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_zsh.svg) | | |
 | :---: | :---: | :---: | :---: |
