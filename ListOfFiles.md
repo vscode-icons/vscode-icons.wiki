@@ -601,6 +601,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[moleculer](#moleculer)</sub> | <sub>**moleculer.config.js**, **moleculer.config.json**, **moleculer.config.ts**</sub> | ![moleculer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_moleculer.svg) | | |
 | <sub>[mondoo](#mondoo)</sub> | <sub>mql.yaml, mql.yml</sub> | ![mondoo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mondoo.svg) | | |
 | <sub>[mongo](#mongo)</sub> | <sub>`mongo`</sub> | ![mongo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mongo.svg) | ![mongo_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mongo.svg) |
+| <sub>[moniq](#moniq)</sub> | <sub>**moniq.config.js**, **moniq.config.cjs**, **moniq.config.mjs**, **moniq.config.ts**, **moniq.config.cts**, **moniq.config.mts**</sub> | ![moniq_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_moniq.svg) | | |
 | <sub>[monotone](#monotone)</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | | |
 | <sub>[motif](#motif)</sub> | <sub>**motif.json**</sub> | ![motif_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_motif.svg) | | |
 | <sub>[mson](#mson)</sub> | <sub>`mson`</sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | | |
