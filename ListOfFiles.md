@@ -950,6 +950,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[taplo](#taplo)</sub> | <sub>**.taplo.toml**, **taplo.toml**</sub> | ![taplo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_taplo.svg) | | |
 | <sub>[taskfile](#taskfile)</sub> | <sub>**taskfile.yml**, **taskfile.yaml**, **taskfile.dist.yml**, **taskfile.dist.yaml**</sub> | ![taskfile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_taskfile.svg) | | |
 | <sub>[tauri](#tauri)</sub> | <sub>**tauri.conf.json**, **.taurignore**</sub> | ![tauri_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tauri.svg) | | |
+| <sub>[tablegen](#tablegen)</sub> | <sub>td, `tablegen`</sub> | ![tablegen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tablegen.svg) | | |
 | <sub>[teal](#teal)</sub> | <sub>`teal`</sub> | ![teal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_teal.svg) | | |
 | <sub>[templ](#templ)</sub> | <sub>templ, `templ`</sub> | ![templ_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_templ.svg) | | |
 | <sub>[tt](#tt)</sub> | <sub>tt2, `tt`</sub> | ![tt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tt.svg) | | |
