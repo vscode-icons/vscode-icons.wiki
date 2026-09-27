@@ -181,6 +181,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[cfc2](#cfc2)</sub> | <sub>`cfc`</sub> | ![cfc2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfc2.svg) | | |
 | <sub>[cfm](#cfm)</sub> | <sub>`cfmhtml`</sub> | ![cfm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfm.svg) | | |
 | <sub>[cfm2](#cfm2)</sub> | <sub>`cfmhtml`</sub> | ![cfm2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cfm2.svg) | | |
+| <sub>[changelogen](#changelogen)</sub> | <sub>**.changelogrc**, **.changelogenrc**, **changelog.config.ts**, **changelog.config.js**, **changelog.config.mjs**, **changelog.config.cjs**, **changelog.config.json**</sub> | ![changelogen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_changelogen.svg) | | |
 | <sub>[cheader](#cheader)</sub> | <sub>h</sub> | ![cheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cheader.svg) | | |
 | <sub>[checkov](#checkov)</sub> | <sub>**.checkov.yaml**, **.checkov.yml**</sub> | ![checkov_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_checkov.svg) | ![checkov_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_checkov.svg) |
 | <sub>[changie](#changie)</sub> | <sub>**.changie.yaml**, **.changie.yml**</sub> | ![changie_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_changie.svg) | | |
