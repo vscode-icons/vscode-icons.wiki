@@ -688,6 +688,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[org](#org)</sub> | <sub>org, `org`</sub> | ![org_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_org.svg) | | |
 | <sub>[orval](#orval)</sub> | <sub>**orval.config.js**, **orval.config.ts**, **orval.config.mjs**</sub> | ![orval_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_orval.svg) | | |
 | <sub>[outlook](#outlook)</sub> | <sub>pst, bcmx, otm, msg, oft</sub> | ![outlook_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_outlook.svg) | | |
+| <sub>[overmind](#overmind)</sub> | <sub>**.overmind.env**</sub> | ![overmind_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_overmind.svg) | | |
 | <sub>[ovpn](#ovpn)</sub> | <sub>ovpn</sub> | ![ovpn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ovpn.svg) | | |
 | <sub>[oxc](#oxc)</sub> | <sub>**.oxlintignore**, **.oxlintrc.json**, **.oxlintrc.jsonc**, **oxlint.config.ts**, **oxlint.config.mts**, **.oxfmtrc.json**, **.oxfmtrc.jsonc**, **oxfmt.config.ts**, **oxfmt.config.mts**</sub> | ![oxc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_oxc.svg) | ![oxc_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_oxc.svg) |
 | <sub>[package](#package)</sub> | <sub>pkg</sub> | ![package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_package.svg) | | |
