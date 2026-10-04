@@ -16,15 +16,17 @@ For the folder icon color, follow these steps:
 1. Choose a color from the overlaying icon that will have the greatest contrast with the overlaying icon when applied in the background.
 1. Once you picked the color, inspect it in `Illustrator's` color picker, observe the `H` value and apply the **same value** in the `H` field of the **background icon**.
 
-The `default_folder` icon has a starting value of 35 and the `default_folder_opened` has a starting value of 36. The final value of H for default_folder has to be the same as the `H` value of the color you picked from the **overlaying icon** and the final value of `H` for `default_folder_opened` has to be +1 of the `H` value of the color you picked from the overlaying icon.
+The `default_folder` icon has a starting value of 35 and the `default_folder_opened` has a starting value of 36. The final value of `H` for `default_folder` has to be the same as the `H` value of the color you picked from the **overlaying icon** and the final value of `H` for `default_folder_opened` has to be +1 of the `H` value of the color you picked from the overlaying icon.
 
 Note here that entering the exact number (42) in the `H` field in `Illustrator` does not take that number. In many cases, you have to enter 2 or 3 numbers higher in order for `Illustrator` to take the correct number, due to some adjusting calculations it does.
 
-## Recommended settings for Inkscape
+> Alternative: You can also use [SVGOMG](https://svgomg.net/) web service to produce an optimized version of an icon.
+
+## Recommended settings for `Inkscape`
 
 We recommend using [Inkscape](https://inkscape.org/) as it is open source, but if you have a licensed Adobe Illustrator software that's also ok.
 
-To save the svg we recommned `saving it as optimized`:
+To save the `svg` we recommend `saving it as optimized`:
 
 ![image](https://user-images.githubusercontent.com/696981/189476749-08b47756-5b2c-459b-a786-13d06877b77a.png)
 
@@ -32,14 +34,13 @@ To save the svg we recommned `saving it as optimized`:
 
 Then click Save, and then be sure that you have these options enabled:
 
-![image](https://user-images.githubusercontent.com/696981/189476900-86ace973-76ca-47ff-9c08-0371f3f16456.png)
+<img width="500" height="475" alt="image" src="https://github.com/user-attachments/assets/0f3fa4ae-06d0-4f99-a506-dc33fc91344e" />
 
-![image](https://user-images.githubusercontent.com/696981/189476921-5029fc9f-9fd4-4ec9-91f1-ac8aa7c915a9.png)
+<img width="500" height="475" alt="image" src="https://github.com/user-attachments/assets/92d0449a-ddc3-4a8d-869b-1c47e4f62980" />
 
-![image](https://user-images.githubusercontent.com/696981/189476931-e6e367ff-c820-4c7d-9012-3e25d20cde36.png)
+<img width="500" height="475" alt="image" src="https://github.com/user-attachments/assets/0af99c55-5483-4597-a46e-648e9e0e15c1" />
 
 Click `Ok` and you're done!
-
 
 ## Recommended settings for Adobe Illustrator
 
