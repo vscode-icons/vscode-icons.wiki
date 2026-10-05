@@ -357,6 +357,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[flow](#flow)</sub> | <sub>js.flow</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
 | <sub>[flow](#flow)</sub> | <sub>**.flowconfig**</sub> | ![flow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flow.svg) | | |
 | <sub>[flowgorithm](#flowgorithm)</sub> | <sub>fprg</sub> | ![flowgorithm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flowgorithm.svg) | | |
+| <sub>[flue](#flue)</sub> | <sub>**flue.config.js**, **flue.config.mjs**, **flue.config.cjs**, **flue.config.ts**, **flue.config.cts**, **flue.config.mts**</sub> | ![flue_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flue.svg) | | |
 | <sub>[flutter](#flutter)</sub> | <sub>**.flutter-plugins**, **.metadata**, **.flutter-plugins-dependencies**</sub> | ![flutter_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flutter.svg) | | |
 | <sub>[flutter_package](#flutter_package)</sub> | <sub>**pubspec.lock**, **pubspec.yaml**, **.packages**</sub> | ![flutter_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flutter_package.svg) | | |
 | <sub>[flyio](#flyio)</sub> | <sub>**fly.toml**</sub> | ![flyio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flyio.svg) | | |
