@@ -905,6 +905,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[skipper](#skipper)</sub> | <sub>eskip, `eskip`</sub> | ![skipper_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_skipper.svg) | | |
 | <sub>[smarty](#smarty)</sub> | <sub>`smarty`</sub> | ![smarty_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smarty.svg) | | |
 | <sub>[smithery](#smithery)</sub> | <sub>**smithery.yaml**</sub> | ![smithery_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smithery.svg) | | |
+| <sub>[smolmachine](#smolmachine)</sub> | <sub>smolfile</sub> | ![smolmachine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smolmachine.svg) | | |
+| <sub>[smolmachine](#smolmachine)</sub> | <sub>**.smolmachine**, **smolfile.toml**</sub> | ![smolmachine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_smolmachine.svg) | | |
 | <sub>[snakemake](#snakemake)</sub> | <sub>`snakemake`</sub> | ![snakemake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snakemake.svg) | | |
 | <sub>[snapcraft](#snapcraft)</sub> | <sub>**snapcraft.yaml**</sub> | ![snapcraft_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snapcraft.svg) | | |
 | <sub>[snaplet](#snaplet)</sub> | <sub>**snaplet.config.js**, **snaplet.config.ts**</sub> | ![snaplet_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snaplet.svg) | | |
