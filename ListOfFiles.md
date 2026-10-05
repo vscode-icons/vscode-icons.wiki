@@ -104,7 +104,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[aseprite](#aseprite)</sub> | <sub>ase, aseprite</sub> | ![aseprite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aseprite.svg) | | |
 | <sub>[assembly_script](#assembly_script)</sub> | <sub>**asconfig.json**</sub> | ![assembly_script_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_assembly_script.svg) | | |
 | <sub>[asp](#asp)</sub> | <sub>`asp`, `asp (html)`</sub> | ![asp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_asp.svg) | | |
-| <sub>[aspire](#aspire)</sub> | <sub>**apphost.ts**, **apphost.cs**</sub> | ![aspire_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aspire.svg) | | |
+| <sub>[aspire](#aspire)</sub> | <sub>**apphost.ts**, **apphost.mts**, **apphost.cs**, **AppHost.cs**</sub> | ![aspire_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aspire.svg) | | |
 | <sub>[aspx](#aspx)</sub> | <sub>aspx, ascx</sub> | ![aspx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aspx.svg) | | |
 | <sub>[assembly](#assembly)</sub> | <sub>asm, s, `arm`, `asm`, `asm-intel-x86-generic`, `platformio-debug.asm`, `asm-collection`</sub> | ![assembly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_assembly.svg) | | |
 | <sub>[astro](#astro)</sub> | <sub>astro, `astro`</sub> | ![astro_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_astro.svg) | ![astro_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_astro.svg) |
