@@ -113,6 +113,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[atom](#atom)</sub> | <sub>atom</sub> | ![atom_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_atom.svg) | | |
 | <sub>[ats](#ats)</sub> | <sub>`ats`</sub> | ![ats_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ats.svg) | | |
 | <sub>[attw](#attw)</sub> | <sub>**.attw.json**</sub> | ![attw_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_attw.svg) | | |
+| <sub>[aube](#aube)</sub> | <sub>**aube-lock.yaml**, **aube-workspace.yaml**</sub> | ![aube_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aube.svg) | | |
 | <sub>[audio](#audio)</sub> | <sub>aac, act, aiff, amr, ape, au, dct, dss, dvf, flac, gsm, iklax, ivs, m4a, m4b, m4p, mmf, mogg, mp3, mpc, msv, oga, ogg, opus, ra, raw, tta, vox, wav, wma</sub> | ![audio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_audio.svg) | | |
 | <sub>[aurelia](#aurelia)</sub> | <sub>**aurelia.json**</sub> | ![aurelia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aurelia.svg) | | |
 | <sub>[autohotkey](#autohotkey)</sub> | <sub>`ahk`, `ahk2`</sub> | ![autohotkey_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autohotkey.svg) | | |
