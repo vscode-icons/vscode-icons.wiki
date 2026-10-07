@@ -12,7 +12,9 @@ Please follow these few conventions:
 1. Avoid using white color `(#ffffff)` in icons if possible. Particularly, if you don't have a border. Use a light gray instead `(#d2d2d2)`.
 1. Try to keep the icon below 2KB if possible.
 
-For the folder icon color, follow these steps: 
+> Making a folder icon from an existing file icon? See [Making folder icons](FolderIcons): folder-icon-maker generates the folder icons and picks the color for you.
+
+To pick the folder icon color by hand, follow these steps: 
 1. Choose a color from the overlaying icon that will have the greatest contrast with the overlaying icon when applied in the background.
 1. Once you picked the color, inspect it in `Illustrator's` color picker, observe the `H` value and apply the **same value** in the `H` field of the **background icon**.
 

@@ -25,3 +25,7 @@ Reference the issue, if it exists. Use:
 - Remove those actions not used.
 
 Add a short comment after, if any.
+
+**Folder icons**
+
+For a folder icon pull request, use the folder icon template by adding `?template=folder_icon.md` to the compare URL. It adds a checklist for the closed and opened icons and asks whether you used [folder-icon-maker](FolderIcons).

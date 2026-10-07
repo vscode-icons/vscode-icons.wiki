@@ -13,6 +13,7 @@
     * [Custom Icons](Custom)
     * [Optional Angular icons](OptionalAngular)
 * [Contributing Icons](Contributing)
+  * [Making folder icons](FolderIcons)
 * [Preview of Icons](Preview)
 * [Translations](Translation)
 * [Building the extension](Build)
