@@ -1,6 +1,6 @@
 # Making folder icons
 
-[folder-icon-maker](https://vscode-icons-folder-maker.vercel.app/) ([source](https://github.com/vscode-icons/folder-icon-maker)) turns an existing file icon into a matching pair of folder icons. It uses the same badge size and position as the built-in folder icons, and picks a folder color from the icon's main color, so new folder icons look consistent with the rest of the set.
+[folder-icon-maker](https://vscode-icons.github.io/folder-icon-maker/) ([source](https://github.com/vscode-icons/folder-icon-maker)) turns an existing file icon into a matching pair of folder icons. It uses the same badge size and position as the built-in folder icons, and picks a folder color from the icon's main color, so new folder icons look consistent with the rest of the set.
 
 Everything runs in your browser. Your files are not uploaded anywhere.
 
