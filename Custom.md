@@ -29,33 +29,63 @@ On `Portable mode`, depending on your OS the path will be:
 
 More info on `Portable Mode` can be found [here](https://code.visualstudio.com/docs/editor/portable).
 
-Once you have created the folder you can put all your custom icons there. But, again, they have to follow `vscode-icons` naming conventions:
+Once you have created the folder, follow these steps:
+
+1. Declare the icon in your settings, using `vsicons.associations.files` for files or `vsicons.associations.folders` for folders (see [Fine tuning](FineTuning)).
+2. Put the icon files in the `vsicons-custom-icons` folder, following the naming conventions below.
+3. Press `F1` and execute the following command: `Apply Icons Customization`. The icons won't show up until you run this command.
+
+The icon files have to follow `vscode-icons` naming conventions:
 
 - Files: `file_type_<value_of_icon_property>.svg`
 - Folders: `folder_type_<value_of_icon_property>.svg` & `folder_type_<value_of_icon_property>_opened.svg`
 - Default Files & Folders: `default_<value_of_icon_property>.svg`
 
-For example if you have declared a new icon like:
+### File icons
+
+For example if you have declared a new file icon like:
 
 ```json
-{ "icon": "my-awesome-icon", "extensions": ["mai"], "format": "svg" }
+"vsicons.associations.files": [
+  { "icon": "my-awesome-icon", "extensions": ["mai"], "format": "svg" }
+]
 ```
 
-then for file icons the filename of the icon must be
+then the filename of the icon must be `file_type_my-awesome-icon.svg`.
 
-- `file_type_my-awesome-icon.svg`
-- `default_my-awesome-icon.svg` (if you're planning to override the default icon for files)
+### Folder icons
 
-and for folder icons
+For example if you have declared a new folder icon like:
 
-- `folder_type_my-awesome-icon.svg`
-- `folder_type_my-awesome-icon_opened.svg`
-- `default_my-awesome-icon.svg` (if you're planning to override the default icon for files)
-- `default_my-awesome-icon_opened.svg` (if you're planning to override the default icon for files)
+```json
+"vsicons.associations.folders": [
+  { "icon": "my-awesome-folder", "extensions": ["awesome", ".awesome"], "format": "svg" }
+]
+```
 
-Finally, press `F1` and execute the following command: `Apply Icons Customization`.
+then the filenames of the icons must be
 
-**Note that folders must have two icons!!**
+- `folder_type_my-awesome-folder.svg`
+- `folder_type_my-awesome-folder_opened.svg`
+
+For folders, `extensions` holds the folder names the icon should match.
+
+**Note that folders must have two icons!!** One for the closed folder and one for the opened folder (`_opened`).
+
+### Default icons
+
+To override the default file or folder icon, use `vsicons.associations.fileDefault.file` or `vsicons.associations.folderDefault.folder` instead (see [Fine tuning](FineTuning)). For example:
+
+```json
+"vsicons.associations.fileDefault.file": { "icon": "my-default-file", "format": "svg" },
+"vsicons.associations.folderDefault.folder": { "icon": "my-default-folder", "format": "svg" }
+```
+
+then the filenames of the icons must be
+
+- `default_my-default-file.svg`
+- `default_my-default-folder.svg`
+- `default_my-default-folder_opened.svg`
 
 See [here the supported file extensions for an icon](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/fileFormat.ts).
 
