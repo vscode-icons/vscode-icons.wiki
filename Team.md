@@ -7,6 +7,7 @@ Please, meet the team behind this extension:
 - [@jens1o](https://github.com/jens1o)
 - [@JimiC](https://github.com/JimiC)
 - [@KingDarBoja](https://github.com/KingDarBoja)
+- [@NaufalK25](https://github.com/NaufalK25)
 - [@remcohaszing](https://github.com/remcohaszing)
 - [@robertohuertasm](https://github.com/robertohuertasm)
 
