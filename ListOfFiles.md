@@ -116,7 +116,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[aube](#aube)</sub> | <sub>**aube-lock.yaml**, **aube-workspace.yaml**</sub> | ![aube_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aube.svg) | | |
 | <sub>[audio](#audio)</sub> | <sub>aac, act, aiff, amr, ape, au, dct, dss, dvf, flac, gsm, iklax, ivs, m4a, m4b, m4p, mmf, mogg, mp3, mpc, msv, oga, ogg, opus, ra, raw, tta, vox, wav, wma</sub> | ![audio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_audio.svg) | | |
 | <sub>[aurelia](#aurelia)</sub> | <sub>**aurelia.json**</sub> | ![aurelia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_aurelia.svg) | | |
-| <sub>[autohotkey](#autohotkey)</sub> | <sub>`ahk`, `ahk2`</sub> | ![autohotkey_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autohotkey.svg) | | |
+| <sub>[autohotkey](#autohotkey)</sub> | <sub>`ahk`</sub> | ![autohotkey_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autohotkey.svg) | | |
+| <sub>[autohotkey2](#autohotkey2)</sub> | <sub>`ahk2`</sub> | ![autohotkey2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autohotkey2.svg) | | |
 | <sub>[autoit](#autoit)</sub> | <sub>`autoit`</sub> | ![autoit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_autoit.svg) | | |
 | <sub>[avif](#avif)</sub> | <sub>avif</sub> | ![avif_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_avif.svg) | | |
 | <sub>[avro](#avro)</sub> | <sub>`avro`</sub> | ![avro_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_avro.svg) | | |
