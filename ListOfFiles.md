@@ -568,7 +568,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[lync](#lync)</sub> | <sub>crec, ocrec</sub> | ![lync_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lync.svg) | | |
 | <sub>[madge](#madge)</sub> | <sub>**.madgerc**</sub> | ![madge_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_madge.svg) | | |
 | <sub>[mailing](#mailing)</sub> | <sub>**mailing.config.json**</sub> | ![mailing_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mailing.svg) | ![mailing_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_mailing.svg) |
-| <sub>[manifest](#manifest)</sub> | <sub>**manifest**</sub> | ![manifest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest.svg) | | |
+| <sub>[manifest](#manifest)</sub> | <sub>**manifest**, **MANIFEST.in**</sub> | ![manifest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest.svg) | | |
 | <sub>[manifest_skip](#manifest_skip)</sub> | <sub>**manifest.skip**</sub> | ![manifest_skip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest_skip.svg) | | |
 | <sub>[manifest_bak](#manifest_bak)</sub> | <sub>**manifest.bak**</sub> | ![manifest_bak_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_manifest_bak.svg) | | |
 | <sub>[map](#map)</sub> | <sub>map</sub> | ![map_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_map.svg) | | |
