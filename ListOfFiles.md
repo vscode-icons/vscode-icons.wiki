@@ -706,7 +706,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[pandacss](#pandacss)</sub> | <sub>**panda.config.js**, **panda.config.mjs**, **panda.config.ts**</sub> | ![pandacss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pandacss.svg) | | |
 | <sub>[parcel](#parcel)</sub> | <sub>**.parcelrc**</sub> | ![parcel_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_parcel.svg) | | |
 | <sub>[patch](#patch)</sub> | <sub>patch</sub> | ![patch_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_patch.svg) | | |
-| <sub>[pawn](#pawn)</sub> | <sub>`pawn`</sub> | ![pawn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pawn.svg) | | |
+| <sub>[pawn](#pawn)</sub> | <sub>`pawn`, `amxxpawn`</sub> | ![pawn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pawn.svg) | | |
 | <sub>[pcl](#pcl)</sub> | <sub>pcd</sub> | ![pcl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pcl.svg) | ![pcl_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_pcl.svg) |
 | <sub>[pddl](#pddl)</sub> | <sub>`pddl`</sub> | ![pddl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pddl.svg) | | |
 | <sub>[pddl_plan](#pddl_plan)</sub> | <sub>`plan`</sub> | ![pddl_plan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pddl_plan.svg) | | |
