@@ -195,7 +195,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[circom](#circom)</sub> | <sub>`circom`</sub> | ![circom_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_circom.svg) | | |
 | <sub>[clangd](#clangd)</sub> | <sub>**.clangd**</sub> | ![clangd_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clangd.svg) | | |
 | <sub>[class](#class)</sub> | <sub>class</sub> | ![class_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_class.svg) | | |
-| <sub>[claude](#claude)</sub> | <sub>**claude.md**, **claude.local.md**</sub> | ![claude_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_claude.svg) | | |
+| <sub>[claude](#claude)</sub> | <sub>**.claude.json**, **claude.md**, **claude.local.md**</sub> | ![claude_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_claude.svg) | | |
 | <sub>[clojure](#clojure)</sub> | <sub>cjm, cljc, `clojure`</sub> | ![clojure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clojure.svg) | | |
 | <sub>[clojurescript](#clojurescript)</sub> | <sub>cljs, `clojurescript`</sub> | ![clojurescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_clojurescript.svg) | | |
 | <sub>[cloudflare](#cloudflare)</sub> | <sub>**wrangler.json**, **wrangler.jsonc**, **wrangler.toml**</sub> | ![cloudflare_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cloudflare.svg) | | |
