@@ -954,6 +954,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[svelte](#svelte)</sub> | <sub>`svelte`</sub> | ![svelte_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svelte.undefined) | | |
 | <sub>[svelteconfig](#svelteconfig)</sub> | <sub>**svelte.config.js**, **svelte.config.ts**</sub> | ![svelteconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svelteconfig.undefined) | | |
 | <sub>[svg](#svg)</sub> | <sub>svg, `svg`</sub> | ![svg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svg.undefined) | | |
+| <sub>[svglint](#svglint)</sub> | <sub>**.svglintrc.cjs**, **.svglintrc.js**, **.svglintrc.mjs**</sub> | ![svglint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svglint.undefined) | | |
 | <sub>[svgo](#svgo)</sub> | <sub>**svgo.config.cjs**, **svgo.config.js**, **svgo.config.mjs**</sub> | ![svgo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svgo.undefined) | | |
 | <sub>[swagger](#swagger)</sub> | <sub>`Swagger`, `swagger`</sub> | ![swagger_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swagger.undefined) | | |
 | <sub>[swc](#swc)</sub> | <sub>**.swcrc**</sub> | ![swc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swc.undefined) | | |
