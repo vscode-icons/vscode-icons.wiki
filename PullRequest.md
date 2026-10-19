@@ -1,3 +1,7 @@
+# Templates
+
+## Default
+
 **Use imperative for the title**
 
 Since this usually will be the same as the commit message, use imperative for it too.
@@ -23,6 +27,6 @@ Reference the issue, if it exists. Use:
 
 Add a short comment after, if any.
 
-**Folder icons**
+## Folder icons
 
 For a folder icon pull request, use the folder icon template by adding `?template=folder_icon.md` to the compare URL. It adds a checklist for the closed and opened icons and asks whether you used [folder-icon-maker](FolderIcons).
