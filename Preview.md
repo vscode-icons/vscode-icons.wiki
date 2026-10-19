@@ -1,3 +1,5 @@
+# Note: This feature is not supported anymore
+
 # Preview of icons
 
 In order to help you preview how the icon you are contributing will look in the editor, we are providing you with a tool that generates dummy folders or files of the provided icon.
