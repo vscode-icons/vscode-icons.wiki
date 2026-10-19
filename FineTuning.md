@@ -36,30 +36,30 @@ Along with the previous arrays, you will have 6 more settings available that wil
 - `vsicons.associations.folderDefault.root_folder`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
 - `vsicons.associations.folderDefault.root_folder_light`: [IDefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
 
-```js
+```json
 // this is a very simple interface.
 // your configuration will simply replace the default icon. See Custom Icons sections.
-// set useBundleIcons to true if you want to reuse one of the bundled icons for the default file or folder.
-"vsicons.associations.fileDefault.file": { "icon": "myfile", "format": "svg", "useBundledIcons": true },
+// set `useBundleIcon` to true if you want to reuse one of the bundled icons for the default file or folder.
+"vsicons.associations.fileDefault.file": { "icon": "myfile", "useBundledIcon": true },
 
 // if you want to disable default icons for folders that will do the trick
-"vsicons.associations.folderDefault.folder": { "icon": "myfile", "format": "svg", "disabled": true }
+"vsicons.associations.folderDefault.folder": { "icon": "myfile", "disabled": true }
 ```
 
 ## Some examples
 
-```js
+```json
 // Adding new extensions to an already supported icon.
 // note: the format must match the existing one. If not, it will use the extension you provide.
 "vsicons.associations.files": [
-  { "icon": "js", "extensions": ["myExt1", "myExt2.custom.js"], "format": "svg" }
+  { "icon": "js", "extensions": ["myExt1", "myExt2.custom.js"] }
 ]
 
 // Providing an alternate light-mode icon.
 // If you want to render a different icon in dark-mode vs. light-mode, set `light` to `true`
 // to instruct vscode-icons to check for a file matching `file_type_light_<icon>`.
 "vsicons.associations.folders": [
-  { "icon": "src", "extensions": ["src"], "format": "svg", "light": true }
+  { "icon": "src", "extensions": ["src"], "light": true }
 ]
 
 // Adding new filename extensions to an already supported icon.
@@ -74,18 +74,18 @@ Along with the previous arrays, you will have 6 more settings available that wil
 // So it's an all or nothing toggle. If you want to enable the icon for just a few
 // extensions instead of all the defined extensions take a look at the Overrides example below.
 "vsicons.associations.files": [
-  { "icon": "js", "extensions": [], "format": "svg", "disabled": true }
+  { "icon": "js", "extensions": [], "disabled": true }
 ]
 
 // Adding a new extension.
 // note: see instructions below on custom icons.
 "vsicons.associations.files": [
-  { "icon": "custom", "extensions": ["custom", "my.custom"], "format": "svg" }
+  { "icon": "custom", "extensions": ["custom", "my.custom"] }
 ]
 
 // Changing the icon to an already supported icon.
 "vsicons.associations.files": [
-  { "icon": "newIcon", "extensions": [""], "format": "svg", "extends": "js" }
+  { "icon": "newIcon", "extensions": [""], "extends": "js" }
 ]
 
 // Overriding an already supported icon.
@@ -93,7 +93,7 @@ Along with the previous arrays, you will have 6 more settings available that wil
 // remove the older icon functionality while extends will keep older settings by
 // putting yours on top.
 "vsicons.associations.files": [
-  { "icon": "myJs", "extensions": ["js", "custom.js"], "format": "svg", "overrides": "js" }
+  { "icon": "myJs", "extensions": ["js", "custom.js"], "overrides": "js" }
 ]
 
 // Partially disabling an icon
@@ -101,6 +101,10 @@ Along with the previous arrays, you will have 6 more settings available that wil
 // and the other defined icons. You may be tempted to use the `disabled` property but `overrides`
 // is your friend here. Just remember that `overrides` will remove the older entry and add yours.
 "vsicons.associations.folders": [
-  { "icon": "src", "extensions": ["src"], "format": "svg", "overrides": "src" }
+  { "icon": "src", "extensions": ["src"], "overrides": "src" }
 ]
 ```
+
+> **Important!**
+>
+> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intent to use a `png` icon then you need to specify the file format by adding `"format": "png"`.
