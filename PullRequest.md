@@ -1,7 +1,4 @@
-<!-- markdownlint-disable MD041-->
-<!-- markdownlint-disable MD004-->
-
-**Use imperative for the title.**
+**Use imperative for the title**
 
 Since this usually will be the same as the commit message, use imperative for it too.
 For more info, see this [guideline](
