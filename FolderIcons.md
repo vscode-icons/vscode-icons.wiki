@@ -41,7 +41,7 @@ The defaults match the built-in folder icons, so most icons need no changes.
 1. Put the downloaded SVG files in the `icons` folder.
 2. In `src/iconsManifest/supportedFolders.ts`, add your icon name and the folder names it should match, for example:
 
-   `{ icon: 'docs', extensions: ['docs', 'doc'], format: FileFormat.svg },`
+   `{ icon: 'docs', extensions: ['docs', 'doc'] },`
 
    Keep the list in alphabetical order. Add `light: true` if you also made light icons.
 3. Open the pull request. At the end of the page's address, add `&template=folder_icon.md` and press Enter to load the folder icon checklist.
