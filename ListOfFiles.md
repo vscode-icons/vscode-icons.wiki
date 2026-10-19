@@ -8,7 +8,6 @@ If you feel that there's some icon missing, please let us know by opening an [is
 
 **Denotation:** Extensions are in regular fonts, filenames in **bold** and language ids in `code block`.
 
-<!-- markdownlint-disable MD033 -->
 | Name | Extensions / Filenames / Language IDs | Preview Dark Theme | Preview Light Theme |
 | :---: | :---: | :---: | :---: |
 | <sub>[file](#file)</sub> | <sub></sub> | ![file_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_file.undefined) | |
