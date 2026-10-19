@@ -47,11 +47,15 @@ For example if you have declared a new file icon like:
 
 ```json
 "vsicons.associations.files": [
-  { "icon": "my-awesome-icon", "extensions": ["mai"], "format": "svg" }
+  { "icon": "my-awesome-icon", "extensions": ["mai"] }
 ]
 ```
 
 then the filename of the icon must be `file_type_my-awesome-icon.svg`.
+
+> **Important!**
+>
+> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intent to use a `png` icon then you need to specify the file format by adding `format: 'png'` or `format: FileFormat.png`, i.e. `{ "icon": "my-awesome-icon", "extensions": ["mai"], format: 'png' }`.
 
 ### Folder icons
 
@@ -59,7 +63,7 @@ For example if you have declared a new folder icon like:
 
 ```json
 "vsicons.associations.folders": [
-  { "icon": "my-awesome-folder", "extensions": ["awesome", ".awesome"], "format": "svg" }
+  { "icon": "my-awesome-folder", "extensions": ["awesome", ".awesome"] }
 ]
 ```
 
@@ -72,13 +76,17 @@ For folders, `extensions` holds the folder names the icon should match.
 
 **Note that folders must have two icons!!** One for the closed folder and one for the opened folder (`_opened`).
 
+> **Important!**
+>
+> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intent to use a `png` icon then you need to specify the file format by adding `format: 'png'` or `format: FileFormat.png`, i.e. ` { "icon": "my-awesome-folder", "extensions": ["awesome", ".awesome"], format: 'png' }`.
+
 ### Default icons
 
 To override the default file or folder icon, use `vsicons.associations.fileDefault.file` or `vsicons.associations.folderDefault.folder` instead (see [Fine tuning](FineTuning)). For example:
 
 ```json
-"vsicons.associations.fileDefault.file": { "icon": "my-default-file", "format": "svg" },
-"vsicons.associations.folderDefault.folder": { "icon": "my-default-folder", "format": "svg" }
+"vsicons.associations.fileDefault.file": { "icon": "my-default-file" },
+"vsicons.associations.folderDefault.folder": { "icon": "my-default-folder" }
 ```
 
 then the filenames of the icons must be
@@ -87,7 +95,9 @@ then the filenames of the icons must be
 - `default_my-default-folder.svg`
 - `default_my-default-folder_opened.svg`
 
-See [here the supported file extensions for an icon](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/fileFormat.ts).
+> **Important!**
+>
+> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intent to use a `png` icon then you need to specify the file format by adding `format: 'png'` or `format: FileFormat.png`, i.e. `{ "icon": "my-default-file", format: 'png' }`.
 
 With **7.11.0**, we shipped a new feature allowing you to provide your own specific `custom icons folder` path. This can be useful if you have a network share with your team or you want to deliver your own icons along your own repository.
 
