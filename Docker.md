@@ -1,3 +1,5 @@
+# **Important!** This feature is not supported anymore. Use `VSCode`'s [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
+
 # Building the extension via Docker
 
 Make sure that you have [Docker](https://www.docker.com/) installed.
