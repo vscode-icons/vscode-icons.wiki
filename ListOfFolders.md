@@ -4,7 +4,6 @@ If you feel that there's some folder icon missing, please let us know by creatin
 
 **Please use the provided issue template.**
 
-<!-- markdownlint-disable MD033 -->
 | Name | Folder Name | Preview Closed Dark Theme | Preview Opened Dark Theme | Preview Closed Light Theme | Preview Opened Light Theme |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [folder](#folder) | | ![folder_dark_closed](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_folder.undefined) | ![folder_dark_opened](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_folder_opened.undefined) | | |
