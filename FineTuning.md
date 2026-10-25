@@ -118,7 +118,7 @@ below.
 
 ```json
 "vsicons.associations.files": [
-  { "icon": "js", "extensions": [], "disabled": true }
+  { "icon": "js", "disabled": true }
 ]
 ```
 
