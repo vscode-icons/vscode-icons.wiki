@@ -119,7 +119,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[cadence](#cadence)</sub> | <sub></sub> | ![cadence_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cadence.svg) | |
 | <sub>[cairo](#cairo)</sub> | <sub></sub> | ![cairo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cairo.svg) | |
 | <sub>[cake](#cake)</sub> | <sub>cake</sub> | ![cake_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cake.svg) | |
-| <sub>[cakephp](#cakephp)</sub> | <sub></sub> | ![cakephp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cakephp.svg) | |
+| <sub>[cakephp](#cakephp)</sub> | <sub>ctp</sub> | ![cakephp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cakephp.svg) | |
 | <sub>[cangjie](#cangjie)</sub> | <sub></sub> | ![cangjie_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cangjie.svg) | |
 | <sub>[capacitor](#capacitor)</sub> | <sub></sub> | ![capacitor_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_capacitor.svg) | |
 | <sub>[capnp](#capnp)</sub> | <sub></sub> | ![capnp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_capnp.svg) | |
