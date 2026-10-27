@@ -136,7 +136,7 @@ Changing the icon to an already supported icon.
 
 ```json
 "vsicons.associations.files": [
-  { "icon": "newIcon", "extensions": [""], "extends": "js" }
+  { "icon": "newIcon", "extends": "js" }
 ]
 ```
 
