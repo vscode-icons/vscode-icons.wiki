@@ -463,6 +463,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[jsp](#jsp)</sub> | <sub>jsp</sub> | ![jsp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsp.svg) | |
 | <sub>[jsr](#jsr)</sub> | <sub>**jsr.json**, **jsr.jsonc**</sub> | ![jsr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsr.svg) | |
 | <sub>[jss](#jss)</sub> | <sub>jss</sub> | ![jss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jss.svg) | |
+| <sub>[jsx](#jsx)</sub> | <sub></sub> | ![jsx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_jsx.svg) | |
 | <sub>[juice](#juice)</sub> | <sub>juice</sub> | ![juice_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_juice.svg) | |
 | <sub>[julia](#julia)</sub> | <sub></sub> | ![julia_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia.svg) | |
 | <sub>[julia2](#julia2)</sub> | <sub></sub> | ![julia2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_julia2.svg) | |
@@ -1015,6 +1016,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[tsdoc](#tsdoc)</sub> | <sub>**tsdoc.json**</sub> | ![tsdoc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tsdoc.svg) | |
 | <sub>[tsdown](#tsdown)</sub> | <sub></sub> | ![tsdown_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tsdown.svg) | |
 | <sub>[tslint](#tslint)</sub> | <sub>**tslint.json**, **tslint.yaml**, **tslint.yml**</sub> | ![tslint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tslint.svg) | |
+| <sub>[tsx](#tsx)</sub> | <sub></sub> | ![tsx_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tsx.svg) | |
 | <sub>[tt](#tt)</sub> | <sub>tt2, `tt`</sub> | ![tt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tt.svg) | |
 | <sub>[ttcn](#ttcn)</sub> | <sub></sub> | ![ttcn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ttcn.svg) | |
 | <sub>[tuc](#tuc)</sub> | <sub></sub> | ![tuc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tuc.svg) | |
