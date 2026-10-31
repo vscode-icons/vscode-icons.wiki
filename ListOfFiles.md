@@ -610,7 +610,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[netlify](#netlify)</sub> | <sub>**netlify.toml**</sub> | ![netlify_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_netlify.svg) | ![netlify_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_netlify.svg) |
 | <sub>[next](#next)</sub> | <sub></sub> | ![next_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_next.svg) | |
 | <sub>[nextest](#nextest)</sub> | <sub>**nextest.toml**</sub> | ![nextest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nextest.svg) | |
-| <sub>[nextflow](#nextflow)</sub> | <sub>**.nf**</sub> | ![nextflow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nextflow.svg) | |
+| <sub>[nextflow](#nextflow)</sub> | <sub></sub> | ![nextflow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nextflow.svg) | |
 | <sub>[ng-packagr](#ng-packagr)</sub> | <sub>**ng-package.json**, **ng-package.js**</sub> | ![ng-packagr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng-packagr.svg) | |
 | <sub>[ng_component_dart](#ng_component_dart)</sub> | <sub>component.dart</sub> | ![ng_component_dart_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_dart.svg) | |
 | <sub>[ng_component_js](#ng_component_js)</sub> | <sub>component.js</sub> | ![ng_component_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ng_component_js.svg) | |
@@ -1037,7 +1037,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[unlicense](#unlicense)</sub> | <sub>**unlicense**, **unlicence**, **UNLICENSE**, **UNLICENCE**, **unlicense.md**, **unlicense.txt**, **unlicence.md**, **unlicence.txt**, **UNLICENSE.md**, **UNLICENSE.txt**, **UNLICENCE.md**, **UNLICENCE.txt**</sub> | ![unlicense_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_unlicense.svg) | |
 | <sub>[unocss](#unocss)</sub> | <sub></sub> | ![unocss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_unocss.svg) | |
 | <sub>[uv](#uv)</sub> | <sub>**uv.lock**, **uv.toml**</sub> | ![uv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_uv.svg) | |
-| <sub>[uvue](#uvue)</sub> | <sub>uvue</sub> | ![uvue_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_uvue.svg) | |
+| <sub>[uvue](#uvue)</sub> | <sub></sub> | ![uvue_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_uvue.svg) | |
 | <sub>[vagrant](#vagrant)</sub> | <sub>**vagrantfile**</sub> | ![vagrant_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vagrant.svg) | |
 | <sub>[vala](#vala)</sub> | <sub>vala</sub> | ![vala_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vala.svg) | |
 | <sub>[vale](#vale)</sub> | <sub>**.vale.ini**</sub> | ![vale_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vale.svg) | |
@@ -1104,7 +1104,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[word2](#word2)</sub> | <sub>doc, docx, docm, dot, dotx, dotm, wll</sub> | ![word2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_word2.svg) | |
 | <sub>[wpml](#wpml)</sub> | <sub>**wpml-config.xml**</sub> | ![wpml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wpml.svg) | |
 | <sub>[wurst](#wurst)</sub> | <sub></sub> | ![wurst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wurst.svg) | |
-| <sub>[wxml](#wxml)</sub> | <sub>wxml</sub> | ![wxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxml.svg) | |
+| <sub>[wxml](#wxml)</sub> | <sub></sub> | ![wxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxml.svg) | |
 | <sub>[wxss](#wxss)</sub> | <sub>wxss</sub> | ![wxss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxss.svg) | |
 | <sub>[wxt](#wxt)</sub> | <sub></sub> | ![wxt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxt.svg) | |
 | <sub>[xaml](#xaml)</sub> | <sub>xaml, axaml</sub> | ![xaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_xaml.svg) | |
