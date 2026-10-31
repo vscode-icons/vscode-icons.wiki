@@ -346,6 +346,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[gemini](#gemini)</sub> | <sub>**gemini.md**, **GEMINI.md**</sub> | ![gemini_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gemini.svg) | |
 | <sub>[genstat](#genstat)</sub> | <sub></sub> | ![genstat_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_genstat.svg) | |
 | <sub>[geojson](#geojson)</sub> | <sub>geojson</sub> | ![geojson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_geojson.svg) | |
+| <sub>[ghidra](#ghidra)</sub> | <sub>gar, gdt, gpr, gzf</sub> | ![ghidra_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ghidra.svg) | |
 | <sub>[gimp](#gimp)</sub> | <sub>xcf</sub> | ![gimp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gimp.svg) | |
 | <sub>[git](#git)</sub> | <sub>**.git**, **.gitattributes**, **.gitconfig**, **.gitignore**, **.gitmessage**, **.gitmodules**, **.gitkeep**, **.git-blame-ignore-revs**, **.mailmap**, **.issuetracker**, `git-commit`, `git-rebase`, `ignore`, `gitignore`</sub> | ![git_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_git.svg) | |
 | <sub>[gitlab](#gitlab)</sub> | <sub>**.gitlab-ci.yml**</sub> | ![gitlab_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gitlab.svg) | |
