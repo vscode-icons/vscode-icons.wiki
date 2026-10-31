@@ -35,7 +35,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[allure](#allure)</sub> | <sub>**allurerc.js**, **allurerc.mjs**, **allurerc.cjs**, **allurerc.json**, **allurerc.yaml**, **allurerc.yml**</sub> | ![allure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_allure.svg) | |
 | <sub>[angular](#angular)</sub> | <sub>**.angular-cli.json**, **angular-cli.json**, **angular.json**, **.angular.json**, **.angular-config.json**, **ngsw.json**, **ngsw-config.json**</sub> | ![angular_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_angular.svg) | |
 | <sub>[ansible](#ansible)</sub> | <sub></sub> | ![ansible_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ansible.svg) | |
-| <sub>[antlers_html](#antlers_html)</sub> | <sub>**antlers.html**</sub> | ![antlers_html_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_antlers_html.svg) | |
+| <sub>[antlers_html](#antlers_html)</sub> | <sub>antlers.html, antlers.php, antlers.xml</sub> | ![antlers_html_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_antlers_html.svg) | |
 | <sub>[antlr](#antlr)</sub> | <sub></sub> | ![antlr_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_antlr.svg) | |
 | <sub>[anyscript](#anyscript)</sub> | <sub></sub> | ![anyscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_anyscript.svg) | |
 | <sub>[apache](#apache)</sub> | <sub></sub> | ![apache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_apache.svg) | |
