@@ -48,6 +48,15 @@ The basic steps for customization are:
 3. Paste the content into your settings in one of the provided keys (i.e.
    _"vsicons.associations.files": \[your copied entry here]_).
 
+   Note: The entries are written in `TypeScript`, so you will have to convert
+   them to `JSON` before your settings accept them. Just remember to use double
+   quotes for the property names and values, and to replace the
+   `languages.<name>` references with an object holding the language ID (you
+   can find it in the
+   [languages file](https://github.com/vscode-icons/vscode-icons/blob/master/src/iconsManifest/languages.ts)).
+   i.e. `{ icon: 'js', languages: [languages.javascript], light: true }` becomes
+   `{ "icon": "js", "languages": [{ "ids": "javascript" }], "light": true }`.
+
 4. Modify the copied to suit your needs (see the `Some Examples` section below).
 
 Along with the previous arrays, you will have 6 more settings available that
