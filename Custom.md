@@ -41,6 +41,12 @@ The icon files have to follow `vscode-icons` naming conventions:
 - Folders: `folder_type_<value_of_icon_property>.svg` & `folder_type_<value_of_icon_property>_opened.svg`
 - Default Files & Folders: `default_<value_of_icon_property>.svg`
 
+**Note that an icon with the same name as a bundled icon will replace it, even
+if you didn't declare it in your settings**. i.e. Placing a `file_type_js.svg`
+in the `vsicons-custom-icons` folder will replace the bundled `js` icon after
+running `Apply Icons Customization`. On `Windows` and `Mac` the names are case
+insensitive, so `file_type_JS.svg` will replace it too.
+
 ### File icons
 
 For example if you have declared a new file icon like:
