@@ -108,6 +108,59 @@ Adding new filename extensions to an already supported icon.
 ]
 ```
 
+Adding filename and extension combinations to an icon.
+
+Note: Each entry of `filenamesGlob` will be combined with each entry of
+`extensionsGlob`, so the example below will match `webpack.config.test.js`,
+`webpack.config.test.ts`, `webpack.config.custom.js` and
+`webpack.config.custom.ts`. Take into account that these are not wildcards, so
+patterns like `*.service` won't work, as `VSCode` only supports exact filenames
+and extensions.
+
+```json
+"vsicons.associations.files": [
+  {
+    "icon": "webpack",
+    "filenamesGlob": ["webpack.config.test", "webpack.config.custom"],
+    "extensionsGlob": ["js", "ts"],
+    "filename": true
+  }
+]
+```
+
+Adding a language ID to an icon.
+
+Note: The icon will be applied to every file with that language, even if you
+changed it with `Change Language Mode`. Take into account that the language ID
+has to be known by `VSCode`, so you may need to install the extension that
+provides the language first. You can find the language ID in parentheses when
+running `Change Language Mode`. Just remember that each entry of `languages`
+has to be an object with an `ids` property, which can be a single language ID
+or an array of language IDs.
+
+```json
+"vsicons.associations.files": [
+  { "icon": "custom", "languages": [{ "ids": "custom" }] }
+]
+```
+
+```json
+"vsicons.associations.files": [
+  { "icon": "custom", "languages": [{ "ids": ["custom", "custom2"] }] }
+]
+```
+
+Using the light version of an already supported icon in dark-mode.
+
+Note: Light icons are named `file_type_light_<icon>`, so adding the `light_`
+prefix to the icon name will do the trick.
+
+```json
+"vsicons.associations.files": [
+  { "icon": "light_js", "extensions": ["js"] }
+]
+```
+
 Disabling an already supported icon.
 
 Note: This is, indeed, the functionality that presets are leveraging. Take into
