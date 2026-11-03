@@ -23,9 +23,9 @@ But before you can even use them you will have to go to your `settings` and make
 your magic. The settings will provide you 2 different `array items`:
 
 - `vsicons.associations.files`:
-  [FileExtension\[\]](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/fileExtension.ts)
+  [FileExtension\[\]](https://github.com/vscode-icons/vscode-icons/blob/master/src/types/vsicons.ts)
 - `vsicons.associations.folders`:
-  [FolderExtension\[\]](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/folderExtension.ts)
+  [FolderExtension\[\]](https://github.com/vscode-icons/vscode-icons/blob/master/src/types/vsicons.ts)
 
 Each item of the array represents a file or a folder icon. The functionality is
 the same for `files` and `folders`.
@@ -54,20 +54,20 @@ Along with the previous arrays, you will have 6 more settings available that
 will help you customize how the default icons for files and folders look like:
 
 - `vsicons.associations.fileDefault.file`:
-  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/types/vsicons.ts)
 - `vsicons.associations.fileDefault.file_light`:
-  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/types/vsicons.ts)
 - `vsicons.associations.folderDefault.folder`:
-  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/types/vsicons.ts)
 - `vsicons.associations.folderDefault.folder_light`:
-  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/types/vsicons.ts)
 - `vsicons.associations.folderDefault.root_folder`:
-  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/types/vsicons.ts)
 - `vsicons.associations.folderDefault.root_folder_light`:
-  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/models/extensions/defaultExtension.ts)
+  [DefaultExtension](https://github.com/vscode-icons/vscode-icons/blob/master/src/types/vsicons.ts)
 
 This is a very simple interface. Your configuration will simply replace the
-default icon. See Custom Icons sections. Set `useBundleIcon` to true if you want
+default icon. See Custom Icons sections. Set `useBundledIcon` to true if you want
 to reuse one of the bundled icons for the default file or folder.
 
 ```json

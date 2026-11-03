@@ -61,7 +61,7 @@ then the filename of the icon must be `file_type_my-awesome-icon.svg`.
 
 > **Important!**
 >
-> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intent to use a `png` icon then you need to specify the file format by adding `format: 'png'` or `format: FileFormat.png`, i.e. `{ "icon": "my-awesome-icon", "extensions": ["mai"], format: 'png' }`.
+> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intend to use a `png` icon then you need to specify the file format by adding `"format": "png"`, i.e. `{ "icon": "my-awesome-icon", "extensions": ["mai"], "format": "png" }`.
 
 ### Folder icons
 
@@ -84,7 +84,7 @@ For folders, `extensions` holds the folder names the icon should match.
 
 > **Important!**
 >
-> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intent to use a `png` icon then you need to specify the file format by adding `format: 'png'` or `format: FileFormat.png`, i.e. ` { "icon": "my-awesome-folder", "extensions": ["awesome", ".awesome"], format: 'png' }`.
+> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intend to use a `png` icon then you need to specify the file format by adding `"format": "png"`, i.e. `{ "icon": "my-awesome-folder", "extensions": ["awesome", ".awesome"], "format": "png" }`.
 
 ### Default icons
 
@@ -103,7 +103,7 @@ then the filenames of the icons must be
 
 > **Important!**
 >
-> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intent to use a `png` icon then you need to specify the file format by adding `format: 'png'` or `format: FileFormat.png`, i.e. `{ "icon": "my-default-file", format: 'png' }`.
+> The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intend to use a `png` icon then you need to specify the file format by adding `"format": "png"`, i.e. `{ "icon": "my-default-file", "format": "png" }`.
 
 With **7.11.0**, we shipped a new feature allowing you to provide your own specific `custom icons folder` path. This can be useful if you have a network share with your team or you want to deliver your own icons along your own repository.
 
