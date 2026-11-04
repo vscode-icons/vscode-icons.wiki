@@ -11,3 +11,10 @@ If you don't want to see the `Restart` message every time you manually change th
 ```json
 "vsicons.dontShowConfigManuallyChangedMessage": true
 ```
+
+The rest of the settings are explained in their own sections:
+
+- `vsicons.projectDetection.*`: see [Project Auto-Detection](Pad)
+- `vsicons.presets.*`: see [Presets](Presets)
+- `vsicons.associations.*`: see [Fine tuning](FineTuning)
+- `vsicons.customIconFolderPath`: see [Custom Icons](Custom)
