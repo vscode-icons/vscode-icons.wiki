@@ -8,52 +8,52 @@
 
 In order to submit a useful issue, we would highly appreciate if you fill the provided template according to the following instructions:
 
-- Use `[Icon Request] Support for ::place the name here::` as title if you want to submit an icon request, otherwise use a meaningful title.
+- Use the `Icon Request` form if you want to submit an icon request, and add the tool or language name after the `[Icon Request]: ` title. Otherwise use the `Other Issues` form with a meaningful title, so you won't have to fill in the icon request fields.
 
-- Keep the proposed markdown format, where it exists, for the filled in info (i.e. ``).
+- Keep the proposed markdown format, as shown in the `APPENDIX` section, for the filled in info (i.e. `txt`, `conf`).
 
-- Put an 'x' between the brackets. Make sure to remove any excess spaces.
-> i.e. - [x] I'm sure this issue is not a _duplicate_.
+- Tick the checkbox to confirm the issue is not a duplicate. It is required.
 
-- If you are not requesting an icon, remove all the lines following the "_not duplicate_" statement.
+> i.e. - [x] I'm sure this issue is _not_ a duplicate
 
 - If you are requesting an icon, make sure to fill in these **mandatory** info:
-  - `Type:` <- use one or more of the following: `extension`, `filename`, `languageId` (see `APPENDIX` section)
-  - `Icon Name:` <- suggest an icon name, usually this is the tool or language name
-  - `Sample original Icon:` <- provide a link to the icon, preferable a 32x32, svg, transparent icon if possible, by placing the url inside the parenthesis
-  - `More info:` <- provide a link to the site or any documentation, on where we could get more info about your request.
-
-- Fill in the following info according to the info you provided in `Type`, and remove the lines not used (see `APPENDIX` section).
-  - `Extensions:` <- REMOVE if `Type` does not include `extension` else provide comma separated list of file extensions.
-  - `Filenames:` <- REMOVE if `Type` does not include `filename` else provide comma separated list of filenames.
-  - `Language ids:` <- REMOVE if `Type` does not include `language id` else provide comma separated language ids.
-  - `Language Extensions:` <- if `Type` includes `languageId`, provide links to the `vscode` extensions, found in the [marketplace](https://marketplace.visualstudio.com/vscode), that support language highlighting, otherwise remove the entire line.
+  - `Icon Category:` <- tick `File Icon`, `Folder Icon` or both
+  - `Icon Type:` <- tick one or more of `Extension`, `Filename`, `Language ID` (see `APPENDIX` section)
+  - `Original Icon:` <- attach the original icon, in `.svg` format only, preferable a 32x32, transparent icon if possible
+  - `Icon Information:` <- fill in the following info according to what you ticked in `Icon Category` and `Icon Type` (see `APPENDIX` section).
+    - `Icon Name:` <- suggest an icon name, usually this is the tool or language name
+    - `Folder names:` <- if `Icon Category` includes `Folder Icon`, provide comma separated list of folder names.
+    - `Extensions:` <- if `Icon Type` includes `Extension`, provide comma separated list of file extensions.
+    - `Filenames:` <- if `Icon Type` includes `Filename`, provide comma separated list of filenames.
+    - `Language ids:` <- if `Icon Type` includes `Language ID`, provide comma separated language ids.
+    - `Language Extensions:` <- if `Icon Type` includes `Language ID`, provide links to the `vscode` extensions, found in the [marketplace](https://marketplace.visualstudio.com/vscode), that support language highlighting.
+  - `More Information:` <- optional, but appreciated: provide a link to the site or any documentation, on where we could get more info about your request.
 
 ## APPENDIX
 
-Possible values for `Type` are:
+Possible values for `Icon Type` are:
 
-- `extension`, when the request refers to file extension/s (i.e. `.txt`).
-- `filename`, when the request refers to filename/s (i.e. `filename.txt`).
-- `language id`, when the request refers to a, `vscode` or a 3rd party extension, `language id` (if you are not sure use any of the above).
+- `Extension`, when the request refers to file extension/s (i.e. `.txt`).
+- `Filename`, when the request refers to filename/s (i.e. `filename.txt`).
+- `Language ID`, when the request refers to a, `vscode` or a 3rd party extension, `language id` (if you are not sure use any of the above).
 
 There are cases where an icon can be supported via more than one way.
-For example an icon could show up using a 'language id' but the extension registering it doesn't support a certain file extension or filename.
+For example an icon could show up using a `Language ID` but the extension registering it doesn't support a certain file extension or filename.
 
-In that case `Type` can be set as:
+In that case `Icon Type` can be set as:
 
-> Type: `extension, language id`
+> Icon Type: `Extension, Language ID`
 
 or
 
-> Type: `filename, language id`
+> Icon Type: `Filename, Language ID`
 
 or even
 
-> Type: `extension, filename, language id`
+> Icon Type: `Extension, Filename, Language ID`
 
-and thus the explanatory section should be like:
+and thus the `Icon Information` section should be like:
 
-- Extensions: `txt`, `conf`, `ini` (if `Type` has `extension`)
-- Filenames: `somefilename.txt`, `somefilename.conf.js` (if `Type` has `filename`)
-- Language ids: `ruby`, `elixir`, `elm` (if `Type` has `language id`)
+- Extensions: `txt`, `conf`, `ini` (if `Icon Type` has `Extension`)
+- Filenames: `somefilename.txt`, `somefilename.conf.js` (if `Icon Type` has `Filename`)
+- Language ids: `ruby`, `elixir`, `elm` (if `Icon Type` has `Language ID`)

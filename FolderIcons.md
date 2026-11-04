@@ -44,7 +44,9 @@ The defaults match the built-in folder icons, so most icons need no changes.
    `{ icon: 'docs', extensions: ['docs', 'doc'] },`
 
    Keep the list in alphabetical order. Add `light: true` if you also made light icons.
-3. Open the pull request. At the end of the page's address, add `&template=folder_icon.md` and press Enter to load the folder icon checklist.
+3. Open the pull request. At the end of the page's address, add `&template=folder_icon.md` and press Enter to load the folder icon checklist. For example:
+
+   `https://github.com/vscode-icons/vscode-icons/compare/master...your-name:your-branch?expand=1&template=folder_icon.md`
 4. Fill in the checklist, including whether you changed any settings in the tool.
 
 See also [Contributing Icons](Contributing) and [Submit a Pull Request](PullRequest).

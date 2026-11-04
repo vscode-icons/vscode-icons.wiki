@@ -1,4 +1,4 @@
-# Templates
+# How to submit a Pull Request
 
 ## Default
 
@@ -29,4 +29,8 @@ Add a short comment after, if any.
 
 ## Folder icons
 
-For a folder icon pull request, use the folder icon template by adding `?template=folder_icon.md` to the compare URL. It adds a checklist for the closed and opened icons and asks whether you used [folder-icon-maker](FolderIcons).
+For a folder icon pull request, use the folder icon template by adding `&template=folder_icon.md` to the end of the page's address and pressing Enter. For example:
+
+`https://github.com/vscode-icons/vscode-icons/compare/master...your-name:your-branch?expand=1&template=folder_icon.md`
+
+It asks whether you used [folder-icon-maker](FolderIcons) and, if so, which settings you changed.
