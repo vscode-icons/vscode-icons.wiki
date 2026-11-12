@@ -908,6 +908,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[shellcheck](#shellcheck)</sub> | <sub>**.shellcheckrc**</sub> | ![shellcheck_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shellcheck.svg) | |
 | <sub>[shuttle](#shuttle)</sub> | <sub>**Shuttle.toml**</sub> | ![shuttle_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_shuttle.svg) | |
 | <sub>[silverstripe](#silverstripe)</sub> | <sub></sub> | ![silverstripe_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_silverstripe.svg) | |
+| <sub>[simple_icons](#simple_icons)</sub> | <sub></sub> | ![simple_icons_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_simple_icons.svg) | |
 | <sub>[sino](#sino)</sub> | <sub></sub> | ![sino_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sino.svg) | |
 | <sub>[sitemap](#sitemap)</sub> | <sub>**sitemap.xml**, **sitemap.rss**, **sitemap.txt**, **sitemap.atom**</sub> | ![sitemap_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sitemap.svg) | |
 | <sub>[siyuan](#siyuan)</sub> | <sub>sy</sub> | ![siyuan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_siyuan.svg) | |
@@ -962,7 +963,6 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[svelte](#svelte)</sub> | <sub></sub> | ![svelte_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svelte.svg) | |
 | <sub>[svelteconfig](#svelteconfig)</sub> | <sub>**svelte.config.js**, **svelte.config.ts**</sub> | ![svelteconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svelteconfig.svg) | |
 | <sub>[svg](#svg)</sub> | <sub>svg, `svg`</sub> | ![svg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svg.svg) | |
-| <sub>[svglint](#svglint)</sub> | <sub></sub> | ![svglint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svglint.svg) | |
 | <sub>[svgo](#svgo)</sub> | <sub></sub> | ![svgo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svgo.svg) | |
 | <sub>[swagger](#swagger)</sub> | <sub></sub> | ![swagger_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swagger.svg) | |
 | <sub>[swc](#swc)</sub> | <sub>**.swcrc**</sub> | ![swc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swc.svg) | |
