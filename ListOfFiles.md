@@ -1064,7 +1064,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[vitest](#vitest)</sub> | <sub></sub> | ![vitest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vitest.svg) | |
 | <sub>[vitest](#vitest)</sub> | <sub></sub> | ![vitest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vitest.svg) | |
 | <sub>[vlang](#vlang)</sub> | <sub></sub> | ![vlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vlang.svg) | |
-| <sub>[vlt](#vlt)</sub> | <sub>**vlt.json**, **vlt-lock.json**</sub> | ![vlt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vlt.svg) | |
+| <sub>[vlt](#vlt)</sub> | <sub>**vlt.json**, **vlt-lock.json**</sub> | ![vlt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vlt.svg) | ![vlt_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_vlt.svg) |
 | <sub>[volt](#volt)</sub> | <sub></sub> | ![volt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_volt.svg) | |
 | <sub>[vroom](#vroom)</sub> | <sub></sub> | ![vroom_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vroom.svg) | |
 | <sub>[vscode](#vscode)</sub> | <sub>**.vscodeignore**, **.vscode/launch.json**, **.vscode/tasks.json**, **vscodeignore.json**</sub> | ![vscode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vscode.svg) | |
