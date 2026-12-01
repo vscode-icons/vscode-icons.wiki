@@ -888,6 +888,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[ruff](#ruff)</sub> | <sub></sub> | ![ruff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ruff.svg) | |
 | <sub>[rust](#rust)</sub> | <sub></sub> | ![rust_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rust.svg) | |
 | <sub>[rust_toolchain](#rust_toolchain)</sub> | <sub>**rust-toolchain**, **rust-toolchain.toml**</sub> | ![rust_toolchain_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rust_toolchain.svg) | ![rust_toolchain_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_rust_toolchain.svg) |
+| <sub>[rustfmt](#rustfmt)</sub> | <sub></sub> | ![rustfmt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rustfmt.svg) | |
 | <sub>[s-lang](#s-lang)</sub> | <sub>**.slshrc**, **.isisrc**, **.jedrc**, `s-lang`</sub> | ![s-lang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_s-lang.svg) | |
 | <sub>[safetensors](#safetensors)</sub> | <sub>safetensors</sub> | ![safetensors_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_safetensors.svg) | ![safetensors_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_safetensors.svg) |
 | <sub>[sails](#sails)</sub> | <sub>**.sailsrc**</sub> | ![sails_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sails.svg) | |
