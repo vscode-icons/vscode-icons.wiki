@@ -947,6 +947,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[source](#source)</sub> | <sub></sub> | ![source_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_source.svg) | |
 | <sub>[spacengine](#spacengine)</sub> | <sub>spe</sub> | ![spacengine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_spacengine.svg) | |
 | <sub>[sparql](#sparql)</sub> | <sub></sub> | ![sparql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sparql.svg) | |
+| <sub>[spectral](#spectral)</sub> | <sub></sub> | ![spectral_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_spectral.svg) | |
 | <sub>[spin](#spin)</sub> | <sub>**spin.toml**</sub> | ![spin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_spin.svg) | ![spin_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_spin.svg) |
 | <sub>[sqf](#sqf)</sub> | <sub></sub> | ![sqf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sqf.svg) | |
 | <sub>[sql](#sql)</sub> | <sub></sub> | ![sql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sql.svg) | |
