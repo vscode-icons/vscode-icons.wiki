@@ -703,6 +703,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[onenote](#onenote)</sub> | <sub>one, onepkg, onetoc, onetoc2, sig</sub> | ![onenote_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_onenote.svg) | |
 | <sub>[opam](#opam)</sub> | <sub>opam</sub> | ![opam_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opam.svg) | |
 | <sub>[openHAB](#openHAB)</sub> | <sub></sub> | ![openHAB_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openHAB.svg) | |
+| <sub>[openapi](#openapi)</sub> | <sub></sub> | ![openapi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openapi.svg) | |
 | <sub>[opencl](#opencl)</sub> | <sub>cl, opencl</sub> | ![opencl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opencl.svg) | |
 | <sub>[opencode](#opencode)</sub> | <sub></sub> | ![opencode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_opencode.svg) | |
 | <sub>[openscad](#openscad)</sub> | <sub></sub> | ![openscad_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_openscad.svg) | |
