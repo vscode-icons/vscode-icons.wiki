@@ -382,6 +382,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[graphql_config](#graphql_config)</sub> | <sub>**.graphqlconfig**, **.graphqlconfig.yml**, **.graphqlconfig.yaml**</sub> | ![graphql_config_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphql_config.svg) | |
 | <sub>[graphviz](#graphviz)</sub> | <sub></sub> | ![graphviz_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_graphviz.svg) | |
 | <sub>[greenkeeper](#greenkeeper)</sub> | <sub>**greenkeeper.json**</sub> | ![greenkeeper_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_greenkeeper.svg) | |
+| <sub>[greptile](#greptile)</sub> | <sub>**greptile.json**</sub> | ![greptile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_greptile.svg) | |
 | <sub>[gridsome](#gridsome)</sub> | <sub></sub> | ![gridsome_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gridsome.svg) | |
 | <sub>[grit](#grit)</sub> | <sub></sub> | ![grit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_grit.svg) | |
 | <sub>[grok](#grok)</sub> | <sub></sub> | ![grok_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_grok.svg) | |
