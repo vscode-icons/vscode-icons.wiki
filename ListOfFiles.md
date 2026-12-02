@@ -326,7 +326,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[font](#font)</sub> | <sub>woff, woff2, ttf, otf, eot, pfa, pfb, sfd</sub> | ![font_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_font.svg) | ![font_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_font.svg) |
 | <sub>[formkit](#formkit)</sub> | <sub></sub> | ![formkit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_formkit.svg) | |
 | <sub>[fortran](#fortran)</sub> | <sub></sub> | ![fortran_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fortran.svg) | |
-| <sub>[fossa](#fossa)</sub> | <sub>**.fossaignore**</sub> | ![fossa_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossa.svg) | |
+| <sub>[fossa](#fossa)</sub> | <sub>**.fossaignore**, **fossa-deps.json**, **.fossa.yml**, **.fossa.yaml**, **fossa-deps.yml**, **fossa-deps.yaml**</sub> | ![fossa_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossa.svg) | ![fossa_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_fossa.svg) |
 | <sub>[fossil](#fossil)</sub> | <sub>**ignore-glob**</sub> | ![fossil_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossil.svg) | |
 | <sub>[freemarker](#freemarker)</sub> | <sub></sub> | ![freemarker_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_freemarker.svg) | |
 | <sub>[fresh](#fresh)</sub> | <sub></sub> | ![fresh_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fresh.svg) | |
