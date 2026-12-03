@@ -814,6 +814,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[purgecss](#purgecss)</sub> | <sub>**purgecss.config.js**</sub> | ![purgecss_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_purgecss.svg) | |
 | <sub>[pyenv](#pyenv)</sub> | <sub>**.python-version**</sub> | ![pyenv_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyenv.svg) | |
 | <sub>[pyinstaller](#pyinstaller)</sub> | <sub>**pyinstaller.spec**</sub> | ![pyinstaller_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyinstaller.svg) | |
+| <sub>[pylint](#pylint)</sub> | <sub>**.pylintrc**, **pylintrc**, **.pylintrc.toml**, **pylintrc.toml**</sub> | ![pylint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pylint.svg) | |
 | <sub>[pypi](#pypi)</sub> | <sub>**pyproject.toml**</sub> | ![pypi_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pypi.svg) | |
 | <sub>[pyrefly](#pyrefly)</sub> | <sub>**pyrefly.toml**</sub> | ![pyrefly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyrefly.svg) | ![pyrefly_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_pyrefly.svg) |
 | <sub>[pyret](#pyret)</sub> | <sub></sub> | ![pyret_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pyret.svg) | |
