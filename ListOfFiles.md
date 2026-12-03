@@ -1146,7 +1146,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[yacc](#yacc)</sub> | <sub></sub> | ![yacc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yacc.svg) | |
 | <sub>[yaml](#yaml)</sub> | <sub></sub> | ![yaml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yaml.svg) | |
 | <sub>[yaml_official](#yaml_official)</sub> | <sub></sub> | ![yaml_official_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yaml_official.svg) | |
-| <sub>[yamllint](#yamllint)</sub> | <sub>**.yamllint**</sub> | ![yamllint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yamllint.svg) | |
+| <sub>[yamllint](#yamllint)</sub> | <sub>**.yamllint**, **.yamllint.yml**, **.yamllint.yaml**</sub> | ![yamllint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yamllint.svg) | |
 | <sub>[yandex](#yandex)</sub> | <sub>**.yaspellerrc**, **.yaspeller.json**</sub> | ![yandex_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yandex.svg) | |
 | <sub>[yang](#yang)</sub> | <sub></sub> | ![yang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yang.svg) | |
 | <sub>[yarn](#yarn)</sub> | <sub>**yarn.lock**, **.yarnrc**, **.yarnrc.yml**, **.yarnclean**, **.yarn-integrity**, **.yarn-metadata.json**, **.yarn-state.yml**, **.yarnignore**, `yarnlock`</sub> | ![yarn_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_yarn.svg) | |
