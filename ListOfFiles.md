@@ -190,7 +190,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[cpp3](#cpp3)</sub> | <sub></sub> | ![cpp3_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cpp3.svg) | |
 | <sub>[cppheader](#cppheader)</sub> | <sub>hpp, hh, hxx, h++</sub> | ![cppheader_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_cppheader.svg) | |
 | <sub>[craco](#craco)</sub> | <sub>**craco.config.ts**, **craco.config.js**, **craco.config.cjs**, **.cracorc.ts**, **.cracorc.js**, **.cracorc**</sub> | ![craco_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_craco.svg) | |
-| <sub>[crowdin](#crowdin)</sub> | <sub>**crowdin.yml**</sub> | ![crowdin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crowdin.svg) | |
+| <sub>[crowdin](#crowdin)</sub> | <sub></sub> | ![crowdin_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crowdin.svg) | |
 | <sub>[crystal](#crystal)</sub> | <sub></sub> | ![crystal_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_crystal.svg) | |
 | <sub>[csharp](#csharp)</sub> | <sub>csx, `csharp`</sub> | ![csharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csharp.svg) | |
 | <sub>[csharp2](#csharp2)</sub> | <sub>csx, `csharp`</sub> | ![csharp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_csharp2.svg) | |
