@@ -105,6 +105,8 @@ then the filenames of the icons must be
 >
 > The default icon file extension is `svg`. The supported `VSCode` icon file extensions are `svg` and `png`. If you intend to use a `png` icon then you need to specify the file format by adding `"format": "png"`, i.e. `{ "icon": "my-default-file", "format": "png" }`.
 
+### Custom Icons Folder
+
 With **7.11.0**, we shipped a new feature allowing you to provide your own specific `custom icons folder` path. This can be useful if you have a network share with your team or you want to deliver your own icons along your own repository.
 
 If you want to take advantage of this feature, just go to your settings and set `vsicons.customIconFolderPath` with the path to the folder containing the `vsicons-custom-icons` folder.
