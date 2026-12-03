@@ -480,6 +480,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[just](#just)</sub> | <sub></sub> | ![just_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_just.svg) | |
 | <sub>[k](#k)</sub> | <sub></sub> | ![k_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_k.svg) | |
 | <sub>[karma](#karma)</sub> | <sub></sub> | ![karma_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_karma.svg) | |
+| <sub>[kdl](#kdl)</sub> | <sub></sub> | ![kdl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kdl.svg) | |
 | <sub>[key](#key)</sub> | <sub>key, pem</sub> | ![key_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_key.svg) | |
 | <sub>[kitchenci](#kitchenci)</sub> | <sub></sub> | ![kitchenci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kitchenci.svg) | |
 | <sub>[kite](#kite)</sub> | <sub>**.kiteignore**</sub> | ![kite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_kite.svg) | ![kite_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_kite.svg) |
