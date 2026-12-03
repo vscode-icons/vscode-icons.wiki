@@ -998,6 +998,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[tablegen](#tablegen)</sub> | <sub>td, `tablegen`</sub> | ![tablegen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tablegen.svg) | |
 | <sub>[tailwind](#tailwind)</sub> | <sub></sub> | ![tailwind_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tailwind.svg) | |
 | <sub>[tamagui](#tamagui)</sub> | <sub></sub> | ![tamagui_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tamagui.svg) | |
+| <sub>[tanstack_router](#tanstack_router)</sub> | <sub>**tsr.config.json**</sub> | ![tanstack_router_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tanstack_router.svg) | |
 | <sub>[taplo](#taplo)</sub> | <sub></sub> | ![taplo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_taplo.svg) | |
 | <sub>[taskfile](#taskfile)</sub> | <sub></sub> | ![taskfile_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_taskfile.svg) | |
 | <sub>[tasks_json](#tasks_json)</sub> | <sub>**tasks.json**</sub> | ![tasks_json_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tasks_json.svg) | |
