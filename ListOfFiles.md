@@ -13,6 +13,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[file](#file)</sub> | <sub></sub> | ![file_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/default_file.svg) | |
 | <sub>[access](#access)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access.svg) | |
 | <sub>[access2](#access2)</sub> | <sub>accdb, accdt, mdb, accda, accdc, accde, accdp, accdr, accdu, ade, adp, laccdb, ldb, mam, maq, mdw</sub> | ![access2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_access2.svg) | |
+| <sub>[accessibility](#accessibility)</sub> | <sub></sub> | ![accessibility_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_accessibility.svg) | |
 | <sub>[actionscript](#actionscript)</sub> | <sub>part, `actionscript`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | |
 | <sub>[actionscript2](#actionscript2)</sub> | <sub>part, `actionscript`</sub> | ![actionscript2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript2.svg) | ![actionscript2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_actionscript2.svg) |
 | <sub>[ada](#ada)</sub> | <sub></sub> | ![ada_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ada.svg) | |
