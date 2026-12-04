@@ -918,6 +918,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[scss2](#scss2)</sub> | <sub>scssm, `scss`</sub> | ![scss2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_scss2.svg) | |
 | <sub>[sdlang](#sdlang)</sub> | <sub></sub> | ![sdlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sdlang.svg) | |
 | <sub>[search_result](#search_result)</sub> | <sub></sub> | ![search_result_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_search_result.svg) | |
+| <sub>[security](#security)</sub> | <sub></sub> | ![security_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_security.svg) | |
 | <sub>[seedkit](#seedkit)</sub> | <sub></sub> | ![seedkit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_seedkit.svg) | |
 | <sub>[semanticrelease](#semanticrelease)</sub> | <sub>**.releaserc**, **.releaserc.js**, **.releaserc.cjs**, **.releaserc.ts**, **.releaserc.mjs**, **.releaserc.json**, **.releaserc.yaml**, **.releaserc.yml**</sub> | ![semanticrelease_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_semanticrelease.svg) | ![semanticrelease_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_semanticrelease.svg) |
 | <sub>[semanticrelease](#semanticrelease)</sub> | <sub></sub> | ![semanticrelease_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_semanticrelease.svg) | |
