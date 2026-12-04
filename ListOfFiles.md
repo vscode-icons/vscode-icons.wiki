@@ -163,6 +163,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[codekit](#codekit)</sub> | <sub>kit</sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | |
 | <sub>[codekit](#codekit)</sub> | <sub></sub> | ![codekit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codekit.svg) | |
 | <sub>[codemagic](#codemagic)</sub> | <sub>**codemagic.yaml**</sub> | ![codemagic_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codemagic.svg) | |
+| <sub>[codeofconduct](#codeofconduct)</sub> | <sub></sub> | ![codeofconduct_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeofconduct.svg) | |
 | <sub>[codeowners](#codeowners)</sub> | <sub>**codeowners**</sub> | ![codeowners_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeowners.svg) | ![codeowners_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_codeowners.svg) |
 | <sub>[codeql](#codeql)</sub> | <sub></sub> | ![codeql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeql.svg) | |
 | <sub>[coderabbit](#coderabbit)</sub> | <sub>**.coderabbit.yaml**</sub> | ![coderabbit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coderabbit.svg) | |
