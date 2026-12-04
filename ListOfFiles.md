@@ -304,6 +304,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[falcon](#falcon)</sub> | <sub></sub> | ![falcon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_falcon.svg) | |
 | <sub>[fallow](#fallow)</sub> | <sub>**.fallowrc.json**, **.fallowrc.jsonc**, **fallow.toml**, **.fallow.toml**</sub> | ![fallow_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fallow.svg) | |
 | <sub>[fantasticon](#fantasticon)</sub> | <sub>**.fantasticonrc**, **fantasticonrc**, **.fantasticonrc.json**, **fantasticonrc.json**, **.fantasticonrc.js**, **fantasticonrc.js**</sub> | ![fantasticon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fantasticon.svg) | |
+| <sub>[fastlane](#fastlane)</sub> | <sub>**Fastfile**, **Appfile**</sub> | ![fastlane_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fastlane.svg) | |
 | <sub>[fastly](#fastly)</sub> | <sub>**fastly.toml**</sub> | ![fastly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fastly.svg) | |
 | <sub>[fauna](#fauna)</sub> | <sub>**.faunarc**, `fql`</sub> | ![fauna_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fauna.svg) | |
 | <sub>[favicon](#favicon)</sub> | <sub>**favicon.ico**</sub> | ![favicon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_favicon.svg) | |
