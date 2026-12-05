@@ -375,8 +375,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[gnu](#gnu)</sub> | <sub>am, ld, m4, makefile, `automake`, `m4`, `makefile`, `makefile2`</sub> | ![gnu_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gnu.svg) | |
 | <sub>[gnuplot](#gnuplot)</sub> | <sub></sub> | ![gnuplot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_gnuplot.svg) | |
 | <sub>[go](#go)</sub> | <sub></sub> | ![go_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go.svg) | |
-| <sub>[go_package](#go_package)</sub> | <sub></sub> | ![go_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go_package.svg) | |
-| <sub>[go_work](#go_work)</sub> | <sub>**go.work**, **go.work.sum**, `go.work`</sub> | ![go_work_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go_work.svg) | |
+| <sub>[go_package](#go_package)</sub> | <sub>**go.work.sum**, `go.mod`, `go.sum`</sub> | ![go_package_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go_package.svg) | |
+| <sub>[go_work](#go_work)</sub> | <sub></sub> | ![go_work_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_go_work.svg) | |
 | <sub>[goctl](#goctl)</sub> | <sub></sub> | ![goctl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_goctl.svg) | |
 | <sub>[godot](#godot)</sub> | <sub>godot</sub> | ![godot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_godot.svg) | |
 | <sub>[golangci](#golangci)</sub> | <sub></sub> | ![golangci_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_golangci.svg) | |
