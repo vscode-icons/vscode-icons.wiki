@@ -747,7 +747,6 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[peeky](#peeky)</sub> | <sub></sub> | ![peeky_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_peeky.svg) | |
 | <sub>[perl](#perl)</sub> | <sub></sub> | ![perl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl.svg) | |
 | <sub>[perl2](#perl2)</sub> | <sub></sub> | ![perl2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl2.svg) | |
-| <sub>[perl6](#perl6)</sub> | <sub></sub> | ![perl6_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_perl6.svg) | |
 | <sub>[pgsql](#pgsql)</sub> | <sub></sub> | ![pgsql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pgsql.svg) | |
 | <sub>[photoshop](#photoshop)</sub> | <sub>psd</sub> | ![photoshop_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_photoshop.svg) | |
 | <sub>[photoshop2](#photoshop2)</sub> | <sub>psd</sub> | ![photoshop2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_photoshop2.svg) | |
