@@ -337,6 +337,8 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[fresh](#fresh)</sub> | <sub></sub> | ![fresh_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fresh.svg) | |
 | <sub>[fritzing](#fritzing)</sub> | <sub>fzz, fz, fzpz, fzp, fzbz, fzb</sub> | ![fritzing_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fritzing.svg) | |
 | <sub>[frontcommerce](#frontcommerce)</sub> | <sub>**.front-commerce.js**, **front-commerce.config.ts**</sub> | ![frontcommerce_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_frontcommerce.svg) | |
+| <sub>[frontlang](#frontlang)</sub> | <sub>ft, ftpkg, ftbc</sub> | ![frontlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_frontlang.svg) | |
+| <sub>[frontlangconfig](#frontlangconfig)</sub> | <sub></sub> | ![frontlangconfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_frontlangconfig.svg) | |
 | <sub>[fsharp](#fsharp)</sub> | <sub></sub> | ![fsharp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsharp.svg) | |
 | <sub>[fsharp2](#fsharp2)</sub> | <sub></sub> | ![fsharp2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsharp2.svg) | |
 | <sub>[fsproj](#fsproj)</sub> | <sub>fsproj</sub> | ![fsproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fsproj.svg) | |
