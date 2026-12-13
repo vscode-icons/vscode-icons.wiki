@@ -17,6 +17,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[actionscript](#actionscript)</sub> | <sub>part, `actionscript`</sub> | ![actionscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript.svg) | |
 | <sub>[actionscript2](#actionscript2)</sub> | <sub>part, `actionscript`</sub> | ![actionscript2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_actionscript2.svg) | ![actionscript2_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_actionscript2.svg) |
 | <sub>[ada](#ada)</sub> | <sub></sub> | ![ada_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ada.svg) | |
+| <sub>[adonisjs](#adonisjs)</sub> | <sub>**.adonisrc.json**, **ace**, **ace.js**, **ace-manifest.json**, **adonisrc.js**, **adonisrc.ts**</sub> | ![adonisjs_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_adonisjs.svg) | |
 | <sub>[advpl](#advpl)</sub> | <sub></sub> | ![advpl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_advpl.svg) | |
 | <sub>[affectscript](#affectscript)</sub> | <sub></sub> | ![affectscript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affectscript.svg) | |
 | <sub>[affinity](#affinity)</sub> | <sub>af, aftemplate</sub> | ![affinity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_affinity.svg) | |
