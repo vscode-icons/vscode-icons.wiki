@@ -800,7 +800,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[powershell_psm2](#powershell_psm2)</sub> | <sub>psm1</sub> | ![powershell_psm2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powershell_psm2.svg) | |
 | <sub>[powershell_types](#powershell_types)</sub> | <sub>types.ps1xml</sub> | ![powershell_types_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_powershell_types.svg) | |
 | <sub>[preact](#preact)</sub> | <sub></sub> | ![preact_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_preact.svg) | |
-| <sub>[precommit](#precommit)</sub> | <sub>**.pre-commit-config.yaml**</sub> | ![precommit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_precommit.svg) | |
+| <sub>[precommit](#precommit)</sub> | <sub></sub> | ![precommit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_precommit.svg) | |
 | <sub>[prefect](#prefect)</sub> | <sub>**prefect.toml**</sub> | ![prefect_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prefect.svg) | ![prefect_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_prefect.svg) |
 | <sub>[prettier](#prettier)</sub> | <sub>**.prettierrc**, **.prettierignore**</sub> | ![prettier_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prettier.svg) | ![prettier_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_prettier.svg) |
 | <sub>[prettier](#prettier)</sub> | <sub></sub> | ![prettier_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_prettier.svg) | |
