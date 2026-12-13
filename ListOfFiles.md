@@ -758,7 +758,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[phpcsfixer](#phpcsfixer)</sub> | <sub>**.php-cs-fixer.php**, **.php-cs-fixer.dist.php**, **.php_cs**, **.php_cs.dist**</sub> | ![phpcsfixer_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpcsfixer.svg) | |
 | <sub>[phpstan](#phpstan)</sub> | <sub></sub> | ![phpstan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpstan.svg) | |
 | <sub>[phpunit](#phpunit)</sub> | <sub>**phpunit**, **phpunit.xml**, **phpunit.xml.dist**</sub> | ![phpunit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phpunit.svg) | |
-| <sub>[phraseapp](#phraseapp)</sub> | <sub>**.phraseapp.yml**</sub> | ![phraseapp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phraseapp.svg) | |
+| <sub>[phraseapp](#phraseapp)</sub> | <sub>**.phraseapp.yml**</sub> | ![phraseapp_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_phraseapp.svg) | ![phraseapp_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_phraseapp.svg) |
 | <sub>[pine](#pine)</sub> | <sub></sub> | ![pine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pine.svg) | |
 | <sub>[pip](#pip)</sub> | <sub>**pipfile**, **pipfile.lock**, `pip-requirements`</sub> | ![pip_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pip.svg) | |
 | <sub>[pipeline](#pipeline)</sub> | <sub>pipeline</sub> | ![pipeline_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pipeline.svg) | |
