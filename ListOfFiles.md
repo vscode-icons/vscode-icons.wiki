@@ -905,6 +905,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[rubygems](#rubygems)</sub> | <sub>**.gemrc**, **gemrc**</sub> | ![rubygems_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rubygems.svg) | |
 | <sub>[rubygems](#rubygems)</sub> | <sub>gem, gemspec</sub> | ![rubygems_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rubygems.svg) | |
 | <sub>[ruff](#ruff)</sub> | <sub></sub> | ![ruff_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ruff.svg) | |
+| <sub>[rumdl](#rumdl)</sub> | <sub></sub> | ![rumdl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rumdl.svg) | |
 | <sub>[rust](#rust)</sub> | <sub></sub> | ![rust_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rust.svg) | |
 | <sub>[rust_toolchain](#rust_toolchain)</sub> | <sub>**rust-toolchain**, **rust-toolchain.toml**</sub> | ![rust_toolchain_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rust_toolchain.svg) | ![rust_toolchain_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_rust_toolchain.svg) |
 | <sub>[rustfmt](#rustfmt)</sub> | <sub></sub> | ![rustfmt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rustfmt.svg) | |
