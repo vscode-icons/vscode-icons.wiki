@@ -1094,7 +1094,6 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[vite](#vite)</sub> | <sub></sub> | ![vite_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vite.svg) | |
 | <sub>[viteplus](#viteplus)</sub> | <sub></sub> | ![viteplus_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_viteplus.svg) | |
 | <sub>[vitest](#vitest)</sub> | <sub></sub> | ![vitest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vitest.svg) | |
-| <sub>[vitest](#vitest)</sub> | <sub></sub> | ![vitest_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vitest.svg) | |
 | <sub>[vlang](#vlang)</sub> | <sub></sub> | ![vlang_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vlang.svg) | |
 | <sub>[vlt](#vlt)</sub> | <sub></sub> | ![vlt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vlt.svg) | |
 | <sub>[vlt2](#vlt2)</sub> | <sub></sub> | ![vlt2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vlt2.svg) | |
