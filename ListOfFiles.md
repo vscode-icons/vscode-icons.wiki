@@ -113,7 +113,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[buf](#buf)</sub> | <sub></sub> | ![buf_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_buf.svg) | |
 | <sub>[bun](#bun)</sub> | <sub>**.bun-version**, **bun.lockb**, **bun.lock**, `bun.lockb`</sub> | ![bun_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bun.svg) | |
 | <sub>[bundlemon](#bundlemon)</sub> | <sub>**.bundlemonrc**, **bundlemon.config.js**, **bundlemon.config.mjs**, **bundlemon.config.cjs**, **.bundlemonrc.js**, **.bundlemonrc.mjs**, **.bundlemonrc.cjs**, **.bundlemonrc.json**, **.bundlemonrc.yaml**, **.bundlemonrc.yml**</sub> | ![bundlemon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bundlemon.svg) | |
-| <sub>[bundler](#bundler)</sub> | <sub>**gemfile**, **gemfile.lock**</sub> | ![bundler_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bundler.svg) | |
+| <sub>[bundler](#bundler)</sub> | <sub>**gemfile**, **gemfile.lock**, **gemfile.next**, **gemfile.next.lock**, **gemfile_next.lock**, **gemfile.private**, **gemfile.private.lock**</sub> | ![bundler_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bundler.svg) | |
 | <sub>[bunfig](#bunfig)</sub> | <sub></sub> | ![bunfig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bunfig.svg) | |
 | <sub>[c](#c)</sub> | <sub></sub> | ![c_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c.svg) | |
 | <sub>[c2](#c2)</sub> | <sub></sub> | ![c2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_c2.svg) | |
