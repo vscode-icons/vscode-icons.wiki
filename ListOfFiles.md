@@ -1045,7 +1045,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[toml](#toml)</sub> | <sub></sub> | ![toml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toml.svg) | |
 | <sub>[toon](#toon)</sub> | <sub></sub> | ![toon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_toon.svg) | |
 | <sub>[tox](#tox)</sub> | <sub>**tox.ini**</sub> | ![tox_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tox.svg) | |
-| <sub>[travis](#travis)</sub> | <sub>**.travis.yml**</sub> | ![travis_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_travis.svg) | |
+| <sub>[travis](#travis)</sub> | <sub>**.travis.yml**</sub> | ![travis_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_travis.svg) | ![travis_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_travis.svg) |
 | <sub>[tree](#tree)</sub> | <sub>tree</sub> | ![tree_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tree.svg) | ![tree_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_tree.svg) |
 | <sub>[tres](#tres)</sub> | <sub>tres</sub> | ![tres_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_tres.svg) | |
 | <sub>[trivy](#trivy)</sub> | <sub>**.trivyignore**, **trivy.yaml**</sub> | ![trivy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_trivy.svg) | ![trivy_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_trivy.svg) |
