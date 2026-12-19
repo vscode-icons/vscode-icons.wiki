@@ -95,6 +95,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[bicep](#bicep)</sub> | <sub></sub> | ![bicep_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bicep.svg) | |
 | <sub>[biml](#biml)</sub> | <sub></sub> | ![biml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_biml.svg) | |
 | <sub>[binary](#binary)</sub> | <sub>a, app, bin, cmo, cmx, cma, cmxa, cmi, dll, exe, hl, ilk, lib, n, ndll, o, obj, pyc, pyd, pyo, pdb, scpt, scptd, so, `code-text-binary`</sub> | ![binary_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_binary.svg) | |
+| <sub>[binary_ninja](#binary_ninja)</sub> | <sub>bndb</sub> | ![binary_ninja_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_binary_ninja.svg) | |
 | <sub>[biome](#biome)</sub> | <sub></sub> | ![biome_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_biome.svg) | |
 | <sub>[bitbucketpipeline](#bitbucketpipeline)</sub> | <sub>**bitbucket-pipelines.yml**</sub> | ![bitbucketpipeline_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bitbucketpipeline.svg) | |
 | <sub>[bithound](#bithound)</sub> | <sub>**.bithoundrc**</sub> | ![bithound_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bithound.svg) | |
