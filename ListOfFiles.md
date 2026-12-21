@@ -609,6 +609,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[nearly](#nearly)</sub> | <sub></sub> | ![nearly_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nearly.svg) | |
 | <sub>[neo4j](#neo4j)</sub> | <sub></sub> | ![neo4j_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_neo4j.svg) | |
 | <sub>[neon](#neon)</sub> | <sub>**neon.ts**, **.neon**</sub> | ![neon_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_neon.svg) | |
+| <sub>[nes](#nes)</sub> | <sub>nes, fab, fds, nsf, nsfe, unf, unif</sub> | ![nes_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nes.svg) | |
 | <sub>[nest_adapter_js](#nest_adapter_js)</sub> | <sub>adapter.js</sub> | ![nest_adapter_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_adapter_js.svg) | |
 | <sub>[nest_adapter_ts](#nest_adapter_ts)</sub> | <sub>adapter.ts</sub> | ![nest_adapter_ts_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_adapter_ts.svg) | |
 | <sub>[nest_controller_js](#nest_controller_js)</sub> | <sub>controller.js</sub> | ![nest_controller_js_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_nest_controller_js.svg) | |
