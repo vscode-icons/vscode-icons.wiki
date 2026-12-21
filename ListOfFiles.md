@@ -35,6 +35,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[allcontributors](#allcontributors)</sub> | <sub>**.all-contributorsrc**</sub> | ![allcontributors_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_allcontributors.svg) | |
 | <sub>[alloy](#alloy)</sub> | <sub></sub> | ![alloy_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_alloy.svg) | |
 | <sub>[allure](#allure)</sub> | <sub></sub> | ![allure_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_allure.svg) | |
+| <sub>[amplify](#amplify)</sub> | <sub>**amplify_outputs.json**, **amplifyconfiguration.json**, **amplify-meta.json**, **amplify.state**, **aws-exports.js**, **amplify.jsonc**, **amplify.yml**</sub> | ![amplify_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_amplify.svg) | |
 | <sub>[android](#android)</sub> | <sub>apk, apks</sub> | ![android_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_android.svg) | |
 | <sub>[angular](#angular)</sub> | <sub></sub> | ![angular_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_angular.svg) | |
 | <sub>[ansible](#ansible)</sub> | <sub></sub> | ![ansible_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_ansible.svg) | |
