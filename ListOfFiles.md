@@ -1147,6 +1147,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[wolfram](#wolfram)</sub> | <sub></sub> | ![wolfram_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wolfram.svg) | |
 | <sub>[word](#word)</sub> | <sub>doc, docx, docm, dot, dotx, dotm, wll</sub> | ![word_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_word.svg) | |
 | <sub>[word2](#word2)</sub> | <sub>doc, docx, docm, dot, dotx, dotm, wll</sub> | ![word2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_word2.svg) | |
+| <sub>[wpcli](#wpcli)</sub> | <sub></sub> | ![wpcli_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wpcli.svg) | |
 | <sub>[wpml](#wpml)</sub> | <sub>**wpml-config.xml**</sub> | ![wpml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wpml.svg) | |
 | <sub>[wurst](#wurst)</sub> | <sub></sub> | ![wurst_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wurst.svg) | |
 | <sub>[wxml](#wxml)</sub> | <sub></sub> | ![wxml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_wxml.svg) | |
