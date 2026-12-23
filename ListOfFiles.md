@@ -172,7 +172,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[codeofconduct](#codeofconduct)</sub> | <sub></sub> | ![codeofconduct_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeofconduct.svg) | |
 | <sub>[codeowners](#codeowners)</sub> | <sub>**codeowners**</sub> | ![codeowners_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeowners.svg) | ![codeowners_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_codeowners.svg) |
 | <sub>[codeql](#codeql)</sub> | <sub></sub> | ![codeql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_codeql.svg) | |
-| <sub>[coderabbit](#coderabbit)</sub> | <sub>**.coderabbit.yaml**</sub> | ![coderabbit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coderabbit.svg) | |
+| <sub>[coderabbit](#coderabbit)</sub> | <sub>**.coderabbit.config.ts**, **.coderabbit.yaml**, **.coderabbit.yml**, **coderabbit.yaml**, **coderabbit.yml**</sub> | ![coderabbit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coderabbit.svg) | |
 | <sub>[coffeelint](#coffeelint)</sub> | <sub>**coffeelint.json**, **.coffeelintignore**</sub> | ![coffeelint_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeelint.svg) | |
 | <sub>[coffeescript](#coffeescript)</sub> | <sub></sub> | ![coffeescript_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_coffeescript.svg) | |
 | <sub>[commitizen](#commitizen)</sub> | <sub>**.czrc**, **.cz.json**</sub> | ![commitizen_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_commitizen.svg) | |
