@@ -333,6 +333,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[flyio](#flyio)</sub> | <sub>**fly.toml**</sub> | ![flyio_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_flyio.svg) | |
 | <sub>[fnox](#fnox)</sub> | <sub></sub> | ![fnox_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fnox.svg) | |
 | <sub>[font](#font)</sub> | <sub>woff, woff2, ttf, otf, eot, pfa, pfb, sfd</sub> | ![font_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_font.svg) | ![font_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_font.svg) |
+| <sub>[foreman](#foreman)</sub> | <sub>**foreman.toml**</sub> | ![foreman_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_foreman.svg) | |
 | <sub>[formkit](#formkit)</sub> | <sub></sub> | ![formkit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_formkit.svg) | |
 | <sub>[fortran](#fortran)</sub> | <sub></sub> | ![fortran_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fortran.svg) | |
 | <sub>[fossa](#fossa)</sub> | <sub>**.fossaignore**, **fossa-deps.json**, **.fossa.yml**, **.fossa.yaml**, **fossa-deps.yml**, **fossa-deps.yaml**</sub> | ![fossa_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_fossa.svg) | ![fossa_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_fossa.svg) |
