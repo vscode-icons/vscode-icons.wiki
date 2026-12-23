@@ -1094,6 +1094,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[vba](#vba)</sub> | <sub></sub> | ![vba_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vba.svg) | |
 | <sub>[vbhtml](#vbhtml)</sub> | <sub>vbhtml</sub> | ![vbhtml_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vbhtml.svg) | |
 | <sub>[vbproj](#vbproj)</sub> | <sub>vbproj</sub> | ![vbproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vbproj.svg) | |
+| <sub>[vcpkg](#vcpkg)</sub> | <sub></sub> | ![vcpkg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vcpkg.svg) | |
 | <sub>[vcxproj](#vcxproj)</sub> | <sub>vcxproj</sub> | ![vcxproj_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vcxproj.svg) | |
 | <sub>[velocity](#velocity)</sub> | <sub></sub> | ![velocity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_velocity.svg) | |
 | <sub>[vento](#vento)</sub> | <sub>vto, vento, `vento`</sub> | ![vento_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_vento.svg) | |
