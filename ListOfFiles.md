@@ -1005,6 +1005,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[svg](#svg)</sub> | <sub>svg, `svg`</sub> | ![svg_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svg.svg) | |
 | <sub>[svgo](#svgo)</sub> | <sub></sub> | ![svgo_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_svgo.svg) | |
 | <sub>[swagger](#swagger)</sub> | <sub></sub> | ![swagger_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swagger.svg) | |
+| <sub>[swan](#swan)</sub> | <sub></sub> | ![swan_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swan.svg) | |
 | <sub>[swc](#swc)</sub> | <sub>**.swcrc**</sub> | ![swc_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swc.svg) | |
 | <sub>[swift](#swift)</sub> | <sub>**package.pins**, **.swift-version**, `swift`</sub> | ![swift_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swift.svg) | |
 | <sub>[swig](#swig)</sub> | <sub></sub> | ![swig_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_swig.svg) | |
