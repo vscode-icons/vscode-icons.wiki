@@ -784,7 +784,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[plsql_package_spec](#plsql_package_spec)</sub> | <sub>pks</sub> | ![plsql_package_spec_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plsql_package_spec.svg) | |
 | <sub>[plumber](#plumber)</sub> | <sub>**.plumber.yaml**</sub> | ![plumber_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_plumber.svg) | |
 | <sub>[pm2](#pm2)</sub> | <sub></sub> | ![pm2_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pm2.svg) | |
-| <sub>[pnpm](#pnpm)</sub> | <sub>**.pnpmfile.cjs**, **pnpmfile.js**, **pnpm-lock.yaml**, **pnpm-workspace.yaml**</sub> | ![pnpm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pnpm.svg) | ![pnpm_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_pnpm.svg) |
+| <sub>[pnpm](#pnpm)</sub> | <sub>**.pnpmfile.cjs**, **.pnpmfile.mjs**, **pnpmfile.js**, **pnpm-lock.yaml**, **pnpm-workspace.yaml**</sub> | ![pnpm_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_pnpm.svg) | ![pnpm_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_pnpm.svg) |
 | <sub>[poedit](#poedit)</sub> | <sub>po, mo, `po`</sub> | ![poedit_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_poedit.svg) | |
 | <sub>[poetry](#poetry)</sub> | <sub></sub> | ![poetry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_poetry.svg) | |
 | <sub>[polyglot](#polyglot)</sub> | <sub></sub> | ![polyglot_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_polyglot.svg) | |
