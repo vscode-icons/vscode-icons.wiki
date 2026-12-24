@@ -974,6 +974,9 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[snyk](#snyk)</sub> | <sub>**.snyk**</sub> | ![snyk_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_snyk.svg) | |
 | <sub>[solidarity](#solidarity)</sub> | <sub>**.solidarity**, **.solidarity.json**</sub> | ![solidarity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_solidarity.svg) | |
 | <sub>[solidity](#solidity)</sub> | <sub></sub> | ![solidity_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_solidity.svg) | |
+| <sub>[sonarqube](#sonarqube)</sub> | <sub>**sonar-project.properties**, **SonarQube.Analysis.xml**, **.sonar-config.json**</sub> | ![sonarqube_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sonarqube.svg) | |
+| <sub>[sonarqubecloud](#sonarqubecloud)</sub> | <sub>**.sonarcloud.properties**</sub> | ![sonarqubecloud_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sonarqubecloud.svg) | |
+| <sub>[sonarqubeide](#sonarqubeide)</sub> | <sub>**sonarlint.xml**</sub> | ![sonarqubeide_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sonarqubeide.svg) | |
 | <sub>[source](#source)</sub> | <sub></sub> | ![source_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_source.svg) | |
 | <sub>[spacengine](#spacengine)</sub> | <sub>spe</sub> | ![spacengine_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_spacengine.svg) | |
 | <sub>[sparql](#sparql)</sub> | <sub></sub> | ![sparql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_sparql.svg) | |
