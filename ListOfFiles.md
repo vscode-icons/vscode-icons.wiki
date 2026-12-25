@@ -600,6 +600,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[monotone](#monotone)</sub> | <sub>**.mtn-ignore**</sub> | ![monotone_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_monotone.svg) | |
 | <sub>[motif](#motif)</sub> | <sub>**motif.json**</sub> | ![motif_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_motif.svg) | |
 | <sub>[mson](#mson)</sub> | <sub></sub> | ![mson_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mson.svg) | |
+| <sub>[mssql](#mssql)</sub> | <sub>**mssql.conf**</sub> | ![mssql_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mssql.svg) | |
 | <sub>[msw](#msw)</sub> | <sub>**mockServiceWorker.js**</sub> | ![msw_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_msw.svg) | |
 | <sub>[mustache](#mustache)</sub> | <sub></sub> | ![mustache_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mustache.svg) | |
 | <sub>[mvt](#mvt)</sub> | <sub></sub> | ![mvt_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_mvt.svg) | |
