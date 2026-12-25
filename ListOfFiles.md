@@ -878,6 +878,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[reason](#reason)</sub> | <sub></sub> | ![reason_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_reason.svg) | |
 | <sub>[rector](#rector)</sub> | <sub>**rector.php**</sub> | ![rector_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rector.svg) | |
 | <sub>[red](#red)</sub> | <sub></sub> | ![red_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_red.svg) | |
+| <sub>[redis](#redis)</sub> | <sub>**.redisclirc**, **.rediscli_history**, **redis.conf**, **redis-full.conf**</sub> | ![redis_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_redis.svg) | |
 | <sub>[registry](#registry)</sub> | <sub>reg</sub> | ![registry_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_registry.svg) | |
 | <sub>[rego](#rego)</sub> | <sub>rego</sub> | ![rego_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rego.svg) | |
 | <sub>[rehype](#rehype)</sub> | <sub>**.rehyperc**, **.rehypeignore**, **.rehyperc.cjs**, **.rehyperc.js**, **.rehyperc.json**, **.rehyperc.mjs**, **.rehyperc.yml**, **.rehyperc.yaml**</sub> | ![rehype_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_rehype.svg) | ![rehype_light](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_light_rehype.svg) |
