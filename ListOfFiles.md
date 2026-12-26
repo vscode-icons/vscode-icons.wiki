@@ -548,6 +548,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | <sub>[log](#log)</sub> | <sub>log, tlg, `log`</sub> | ![log_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_log.svg) | |
 | <sub>[log](#log)</sub> | <sub>log, tlg</sub> | ![log_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_log.svg) | |
 | <sub>[lolcode](#lolcode)</sub> | <sub></sub> | ![lolcode_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lolcode.svg) | |
+| <sub>[lottie](#lottie)</sub> | <sub>lottie, `lottie-json`</sub> | ![lottie_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lottie.svg) | |
 | <sub>[lsl](#lsl)</sub> | <sub></sub> | ![lsl_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lsl.svg) | |
 | <sub>[lua](#lua)</sub> | <sub></sub> | ![lua_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_lua.svg) | |
 | <sub>[luau](#luau)</sub> | <sub>luau</sub> | ![luau_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_luau.svg) | |
